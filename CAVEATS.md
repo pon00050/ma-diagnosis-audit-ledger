@@ -29,8 +29,8 @@
 9. **Scope is a rule, applied to each report's own Objective and sample design.** Fifteen candidates were read and
    excluded (`data/related.csv`), including eight 2021–2024 audits of 200 enrollees with any HCC, which test diagnosis
    codes in general rather than high-risk groups. A broader definition would add them.
-10. **Not yet issued.** OIG's work plan lists three active audits in these series with no report yet (A-06-24-05002,
-    A-02-24-01019, OAS-25-04-152). The ledger is complete for reports in OIG's listing on 2026-12-22.
+10. **Not yet issued.** OIG's work plan lists four active audits in these series with no report yet (A-06-24-05002,
+    A-02-24-01019, OAS-25-04-152, and OAS-26-04-139 in a new series announced 2026-12-10). The ledger is complete for reports in OIG's listing on 2026-12-22.
 11. **Extraction.** 38 reports were extracted by rule and 4 by hand from cited pages. A random sample of 3 automatic rows
     was checked against the PDFs. A text-extraction artefact could still mis-read a figure that happens to keep its
     report's sum intact; every group row cites its page so it can be checked.

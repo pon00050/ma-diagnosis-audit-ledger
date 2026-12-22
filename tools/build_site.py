@@ -42,55 +42,108 @@ def pdf_page(a, page):
 
 
 CSS = """
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f}
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}}
-:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a;color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
 main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
-nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
-nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600}
+nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
+nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600} nav a.brand{color:var(--fg);font-weight:700;margin-right:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 h1{font-size:1.9rem;line-height:1.2;margin:.6em 0 .2em} h2{font-size:1.3rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 h3{font-size:1.05rem;margin:1.4em 0 .4em}
 p,li{max-width:72ch} a{color:var(--accent)}
+.lede{font-size:1.05rem}
 .sub{color:var(--muted);font-size:.95rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
 .stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
 .stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
 .box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+.scroll.tall{max-height:80vh;overflow:auto}
 table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
+caption{text-align:left;font:600 13px/1.4 system-ui,sans-serif;color:var(--muted);padding:6px 8px}
 th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:var(--tint);position:sticky;top:0;cursor:pointer;white-space:nowrap}
+thead th{background:var(--tint);position:sticky;top:0;z-index:1;white-space:nowrap}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th button{all:inherit;cursor:pointer} th button::after{content:" \\2195";color:var(--muted)}
+th[aria-sort=ascending] button::after{content:" \\25B2";color:var(--fg)} th[aria-sort=descending] button::after{content:" \\25BC";color:var(--fg)}
+td a{display:inline-block;padding:2px 0;min-height:24px}
 .ok{color:var(--ok);font-weight:600} .warn{color:var(--warn);font-weight:600}
 details{margin:2px 0} summary{cursor:pointer;color:var(--accent)}
 .q{color:var(--muted);font-style:italic}
+.bar{display:inline-block;width:64px;height:.55em;margin-right:6px;vertical-align:middle;background:linear-gradient(90deg,var(--accent) var(--w),var(--line) 0)}
+tbody.audit tr.sum td,tbody.audit tr.sum th{border-bottom:0}
+table.audits thead th{white-space:normal;vertical-align:bottom} td.money{min-width:220px} td.money a{min-height:0;padding:0}
+tr.detail td{padding-top:0}
+.detail ul{margin:4px 0 8px;padding-left:20px} .mix{columns:2 220px;column-gap:24px}
+.filters{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:12px 0;font:13px/1.4 system-ui,sans-serif}
+.filters label{display:flex;flex-direction:column;gap:2px;color:var(--muted)}
+.filters input,.filters select,.filters button{font:14px system-ui,sans-serif;padding:5px 7px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:3px;min-height:32px}
+.filters button{cursor:pointer;color:var(--accent)}
+#count{font:600 13px system-ui,sans-serif;color:var(--fg);margin-left:auto}
 code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font:13px/1.5 system-ui,sans-serif;border-top:1px solid var(--line)}
+@media (max-width:640px){
+ .scroll.tall{max-height:none;overflow:visible;border:0}
+ table.audits,table.audits tbody,table.audits tr,table.audits td,table.audits th{display:block;width:100%}
+ table.audits thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.audits caption{display:block}
+ tbody.audit{border:1px solid var(--line);margin:0 0 12px;padding:4px 0}
+ tbody.audit[hidden]{display:none}
+ tbody.audit tr.sum td,tbody.audit tr.sum th{text-align:left;white-space:normal;padding:3px 10px}
+ tbody.audit [data-label]::before{content:attr(data-label);display:block;font-weight:600;color:var(--muted);font-size:12px}
+}
 """
 
 SORT_JS = """
 <script>
 document.querySelectorAll('table.sortable').forEach(function(t){
-  t.querySelectorAll('th').forEach(function(th,i){
-    th.addEventListener('click',function(){
-      var b=t.tBodies[0],r=Array.from(b.rows),asc=th.dataset.dir!=='asc';
-      t.querySelectorAll('th').forEach(function(x){delete x.dataset.dir});th.dataset.dir=asc?'asc':'desc';
-      r.sort(function(a,c){var x=a.cells[i].dataset.v||a.cells[i].textContent.trim(),y=c.cells[i].dataset.v||c.cells[i].textContent.trim();
-        var nx=parseFloat(x),ny=parseFloat(y);var k=(!isNaN(nx)&&!isNaN(ny))?nx-ny:x.localeCompare(y);return asc?k:-k});
-      r.forEach(function(x){b.appendChild(x)});
+  var ths=t.tHead.rows[0].cells;
+  Array.prototype.forEach.call(ths,function(th,i){
+    var b=th.querySelector('button'); if(!b) return;
+    b.addEventListener('click',function(){
+      var asc=th.getAttribute('aria-sort')!=='ascending';
+      Array.prototype.forEach.call(ths,function(x){x.removeAttribute('aria-sort')});
+      th.setAttribute('aria-sort',asc?'ascending':'descending');
+      var bodies=t.classList.contains('audits')?Array.from(t.tBodies):null;
+      var items=bodies||Array.from(t.tBodies[0].rows);
+      var key=function(it){var c=(bodies?it.rows[0]:it).cells[i];return c.dataset.v||c.textContent.trim()};
+      var num=/^-?\\d+(\\.\\d+)?$/;
+      items.sort(function(a,c){var x=key(a),y=key(c);var k=(num.test(x)&&num.test(y))?x-y:x.localeCompare(y);return asc?k:-k});
+      var parent=bodies?t:t.tBodies[0]; items.forEach(function(x){parent.appendChild(x)});
     });
   });
 });
 </script>"""
 
+FILTER_JS = """
+<script>
+(function(){
+  var f=document.getElementById('filters'); if(!f) return;
+  var bodies=Array.from(document.querySelectorAll('tbody.audit')),out=document.getElementById('count');
+  function run(){
+    var q=f.q.value.trim().toLowerCase(),g=f.g.value,y=f.y.value,r=f.r.value,s=f.s.value,ty=f.ty.value,n=0;
+    bodies.forEach(function(b){var d=b.dataset;
+      var ok=(!q||d.text.indexOf(q)>=0)&&(!g||d.groups.split('|').indexOf(g)>=0)&&(!y||d.year===y)&&(!r||d.resp===r)&&(!s||d.status===s)&&(!ty||d.type===ty);
+      b.hidden=!ok; if(ok) n++;});
+    out.textContent=n+' of '+bodies.length+' audits shown';
+  }
+  f.addEventListener('input',run); f.addEventListener('change',run);
+  f.addEventListener('reset',function(){setTimeout(run,0)}); f.addEventListener('submit',function(e){e.preventDefault()});
+  run();
+})();
+</script>"""
+
 GOAT = '<script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
-PAGES = [("index.html", "Ledger"), ("method.html", "Method"), ("corrections.html", "Corrections"), ("about.html", "About & disclosure")]
+PAGES = [("index.html", "Tables"), ("method.html", "Method"), ("corrections.html", "Corrections"), ("about.html", "About & disclosure")]
 
 
 def page(fname, title, desc, body):
-    nav = "".join(f'<a href="{f}"{" aria-current=\"page\"" if f == fname else ""}>{n}</a>' for f, n in PAGES)
-    nav += f'<a href="{REPO}">Data &amp; code</a>'
+    nav = '<a class=brand href="index.html">MA diagnosis-audit ledger</a>'
+    nav += "".join(f'<a href="{f}"{" aria-current=page" if f == fname else ""}>{n}</a>' for f, n in PAGES)
+    nav += f'<a href="{REPO}" rel="external">Data &amp; code ↗</a>'
     out = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
@@ -104,10 +157,20 @@ def page(fname, title, desc, body):
 </main>
 <footer>Built {BUILT} from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
 <code>python -I -B -X utf8 tools/check.py</code> in the <a href="{REPO}">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
-{SORT_JS if 'sortable' in body else ''}
+{SORT_JS if 'sortable' in body else ''}{FILTER_JS if 'id=filters' in body else ''}
 </body></html>
 """
     (ROOT / fname).write_text(out, encoding="utf-8")
+
+
+def excerpt(q):
+    """Mark a quote that starts or stops mid-sentence, so it reads as an excerpt."""
+    q = q.strip()
+    if not q:
+        return ""
+    pre = "" if (q[0].isupper() or q[0].isdigit() or q[0] in "$(“\"") else "…"
+    post = "" if q.endswith((".", "”", '"', ")", ";", ":")) else "…"
+    return pre + q + post
 
 
 # ------------------------------------------------------------------------------------------------- numbers
@@ -118,13 +181,30 @@ first, last = min(a["issued"] for a in audits), max(a["issued"] for a in audits)
 tot_s, tot_u = sum(int(a["sampled_total"]) for a in audits), sum(int(a["unsupported_total"]) for a in audits)
 auto = sum(a["extract_method"] == "auto" for a in audits)
 ra = {(r["filter"], r["toolkit_group"]): r for r in recon}
-tot_a = ra[("a", "TOTAL (8 groups)")]
+tot_a, tot_b = ra[("a", "TOTAL (8 groups)")], ra[("b", "TOTAL (8 groups)")]
 all_a = ra[("a", "ALL GROUPS vs 'approximately 70 percent'")]
 all_b = ra[("b", "ALL GROUPS vs 'approximately 70 percent'")]
 exact_a = sum(1 for r in recon if r["filter"] == "a" and r["result"] == "exact match" and not r["toolkit_group"].startswith(("TOTAL", "ALL")))
-open_all = sum(1 for a in audits if a["rec_status"] and all(p.startswith("Open") for p in a["rec_status"].split("; ")))
-closed_all = sum(1 for a in audits if a["rec_status"] and all(p.startswith("Closed") for p in a["rec_status"].split("; ")))
-blank_status = sum(1 for a in audits if not a["rec_status"])
+
+
+def pyears(a):
+    return [int(y) for y in re.findall(r"\d{4}", a["payment_years"])]
+
+
+late_n = sum(1 for a in audits if a["issued"] > "2023-11-30" and pyears(a) and max(pyears(a)) <= 2019)
+
+
+def status_of(a):
+    st = a["rec_status"]
+    if not st:
+        return "none"
+    parts = st.split("; ")
+    return "open" if all(p.startswith("Open") for p in parts) else ("closed" if all(p.startswith("Closed") for p in parts) else "mixed")
+
+
+open_all = sum(status_of(a) == "open" for a in audits)
+closed_all = sum(status_of(a) == "closed" for a in audits)
+blank_status = sum(status_of(a) == "none" for a in audits)
 rates = sorted(100 * int(a["unsupported_total"]) / int(a["sampled_total"]) for a in audits)
 med = (rates[N // 2] + rates[(N - 1) // 2]) / 2
 
@@ -142,9 +222,9 @@ for g in groups:
     mix.setdefault(g["report_no"], []).append(g)
 
 
-def audit_row(a):
+def audit_body(a):
     gs = mix.get(a["report_no"], [])
-    gm = "".join(f"<li>{E(g['norm'])}: {g['unsupported']}/{g['sampled']}</li>" for g in gs)
+    gm = "".join(f"<li>{E(g['norm'])}: {g['unsupported']} of {g['sampled']}</li>" for g in gs)
     org = E(a["organization"] or "")
     ctr = E(a["contracts"].replace(";", ", "))
     money = []
@@ -154,44 +234,78 @@ def audit_row(a):
         money.append(f"Estimate: {E(a['estimated_overpayment'])}, {E(a['estimate_kind'])} ({pdf_page(a, a['estimate_page'])})")
     if a["refund_recommended"]:
         money.append(f"Refund recommended: {E(a['refund_recommended'])} ({pdf_page(a, a['refund_page'])})")
-    quotes = []
-    for lab, q, p in (("Headline", a["headline_quote"], a["verified_by"]), ("Sample overpayment", a["sample_overpayment_quote"], a["sample_overpayment_page"]),
-                      ("Estimate", a["estimate_quote"], a["estimate_page"]), ("Refund", a["refund_quote"], a["refund_page"])):
-        if q:
-            quotes.append(f"<li>{lab} ({pdf_page(a, p)}): <span class=q>“{E(q)}”</span></li>")
+    quotes = [f"<li>{lab} ({pdf_page(a, p)}): <span class=q>“{E(excerpt(q))}”</span></li>"
+              for lab, q, p in (("Headline", a["headline_quote"], a["verified_by"]),
+                                ("Sample overpayment", a["sample_overpayment_quote"], a["sample_overpayment_page"]),
+                                ("Estimate", a["estimate_quote"], a["estimate_page"]), ("Refund", a["refund_quote"], a["refund_page"])) if q]
     notes = [x for x in (a["lookback_note"], a["partial_credit_note"], a["notes"]) if x]
     rate = 100 * int(a["unsupported_total"]) / int(a["sampled_total"])
-    return f"""<tr>
-<td data-v="{a['issued']}">{a['issued']}</td>
-<td><a href="{E(a['page_url'])}">{E(a['report_no'])}</a><br><span class=sub>{E(a['audit_type'])}</span></td>
-<td>{org}{'<br><span class=sub>' + ctr + '</span>' if ctr else ''}</td>
-<td>{E(a['payment_years'].replace(';', ', '))}</td>
-<td class=n data-v="{a['unsupported_total']}">{fmt(a['unsupported_total'])} / {fmt(a['sampled_total'])}<br><span class=sub>{E(a['unit'])}s · {pdf_page(a, a['verified_by'])}</span></td>
-<td class=n data-v="{rate:.2f}">{rate:.1f}%</td>
-<td><details><summary>{len(gs)} groups</summary><ul>{gm}</ul></details></td>
-<td>{'<br>'.join(money)}{'<details><summary>quotes</summary><ul>' + ''.join(quotes) + '</ul></details>' if quotes else ''}</td>
-<td><b>{E(a['plan_response'])}</b> ({pdf_page(a, a['plan_response_page'])})<br><span class=q>“{E(a['plan_response_quote'][:260])}”</span></td>
-<td>{E(a['rec_status'] or 'not shown')}</td>
-<td>{E(a['extract_method'])}{'<details><summary>notes</summary>' + E('; '.join(notes)) + '</details>' if notes else ''}</td>
-</tr>"""
+    text = " ".join([a["organization"], a["report_no"], a["contracts"].replace(";", " ")]).lower()
+    return f"""<tbody class=audit data-year="{a['issued'][:4]}" data-groups="{E('|'.join(g['norm'] for g in gs))}" data-resp="{E(a['plan_response'])}"
+ data-status="{status_of(a)}" data-type="{E(a['audit_type'])}" data-text="{E(text)}">
+<tr class=sum>
+<td data-label="Issued" data-v="{a['issued']}">{a['issued']}</td>
+<th scope=row data-label="Organization" data-v="{org.lower()}">{org}<br><span class=sub><a href="{E(a['page_url'])}">{E(a['report_no'])}</a>{' · ' + ctr if ctr else ''} · {E(a['audit_type'])}</span></th>
+<td data-label="Payment years">{E(a['payment_years'].replace(';', ', '))}</td>
+<td class=n data-label="Unsupported of sampled">{fmt(a['unsupported_total'])} of {fmt(a['sampled_total'])} {E(a['unit'])}s<br><span class=sub>{rate:.1f}% · {pdf_page(a, a['verified_by'])}</span></td>
+<td class=money data-label="Money, as stated">{'<br>'.join(money) or '—'}</td>
+<td data-label="Plan's response"><b>{E(a['plan_response'])}</b> ({pdf_page(a, a['plan_response_page'])})</td>
+<td data-label="Recommendation status">{E(a['rec_status'] or 'not shown')}</td>
+</tr>
+<tr class=detail><td colspan=7><details><summary>Group mix ({len(gs)} groups), quotes and notes</summary>
+<ul class=mix>{gm}</ul>
+<p><b>Response ({pdf_page(a, a['plan_response_page'])}):</b> <span class=q>“{E(excerpt(a['plan_response_quote']))}”</span></p>
+<ul>{''.join(quotes)}</ul>
+<p class=sub>Extracted: {E(a['extract_method'])}{'. ' + E('; '.join(notes)) if notes else ''}</p>
+</details></td></tr>
+</tbody>"""
 
 
 recon_rows = "".join(
-    f"<tr><td>{E(r['toolkit_group'])}</td><td class=n>{fmt(r['toolkit_unsupported'])} / {fmt(r['toolkit_sampled'])}</td>"
-    f"<td class=n>{fmt(r['ledger_unsupported'])} / {fmt(r['ledger_sampled'])}</td>"
+    f"<tr><th scope=row>{E(r['toolkit_group'])}</th><td class=n>{fmt(r['toolkit_unsupported'])} of {fmt(r['toolkit_sampled'])}</td>"
+    f"<td class=n>{fmt(r['ledger_unsupported'])} of {fmt(r['ledger_sampled'])}</td>"
     f"<td class='{'ok' if r['result'] == 'exact match' else 'warn'}'>{E(r['result'])}</td></tr>"
     for r in recon if r["filter"] == "a" and not r["toolkit_group"].startswith("ALL"))
 
 grp_html = "".join(
-    f"<tr><td>{E(k)}</td><td class=n>{len(v['r'])}</td><td class=n data-v='{v['s']}'>{fmt(v['s'])}</td><td class=n data-v='{v['u']}'>{fmt(v['u'])}</td>"
-    f"<td class=n data-v='{100 * v['u'] / v['s']:.2f}'>{pct(v['u'], v['s'])}</td><td>{E(tk_of.get(k) or '—')}</td></tr>"
+    f"<tr><th scope=row>{E(k)}</th><td class=n>{len(v['r'])}</td><td class=n data-v='{v['s']}'>{fmt(v['s'])}</td><td class=n data-v='{v['u']}'>{fmt(v['u'])}</td>"
+    f"<td class=n data-v='{100 * v['u'] / v['s']:.2f}'><span class=bar aria-hidden=true style='--w:{100 * v['u'] / v['s']:.1f}%'></span>{pct(v['u'], v['s'])}</td>"
+    f"<td>{'yes' if tk_of.get(k) else 'no'}</td></tr>"
     for k, v in group_rows)
+
+
+def opts(values, labels=None):
+    return "".join(f'<option value="{E(v)}">{E((labels or {}).get(v, v))}</option>' for v in values)
+
+
+g_opts = opts(sorted(bg))
+y_opts = opts(sorted({a["issued"][:4] for a in audits}))
+r_opts = opts(sorted({a["plan_response"] for a in audits}))
+s_opts = opts([s for s in ("open", "mixed", "closed", "none") if any(status_of(a) == s for a in audits)],
+              {"open": "all open", "mixed": "some open", "closed": "all closed", "none": "not shown"})
+t_opts = opts(sorted({a["audit_type"] for a in audits}))
+
+
+def sth(label, cls="", sort=True):
+    c = f" class={cls}" if cls else ""
+    return f"<th scope=col{c}>{'<button type=button>' + label + '</button>' if sort else label}</th>"
+
 
 body = f"""
 <h1>Medicare Advantage diagnosis-audit ledger</h1>
-<p class=sub>Every HHS-OIG audit that tested Medicare Advantage organizations' high-risk diagnosis codes against medical
+<p class=lede>Every HHS-OIG audit that tested Medicare Advantage organizations' high-risk diagnosis codes against medical
 records, in one table: how often the codes were unsupported, by high-risk group and by audit, what OIG recommended, and
 whether those recommendations are still open.</p>
+
+<div class=box><b>Reconciled with OIG's own figure.</b> OIG's December 2023 toolkit (A-07-23-01213, p.3) gives one cross-audit
+figure: 8 high-risk groups, {fmt(tot_a['toolkit_unsupported'])} errors in {fmt(tot_a['toolkit_sampled'])} sampled codes "as of November 2023". Rebuilt from the
+individual reports issued by 2023-11-30 (filter a), the ledger reproduces it <b class=ok>exactly in all {exact_a} groups and in total</b>.
+Across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}, beside the toolkit's "approximately 70 percent".
+The second filter fixed in advance, payment years 2019 or earlier (filter b), <b class=warn>does not match</b>: it gives
+{fmt(tot_b['ledger_unsupported'])} of {fmt(tot_b['ledger_sampled'])}, because it admits {late_n} reports issued after November 2023; across all groups it gives
+{all_b['result'].split(' - ')[0]}, outside the 65–75% band. <a href="method.html#reconciliation">Both filters, with causes</a>.
+<details><summary>Show the 8 groups (filter a)</summary><div class=scroll><table><caption>Toolkit figure vs ledger, reports issued by 2023-11-30</caption>
+<thead><tr>{sth('Toolkit group', sort=False)}{sth('Toolkit', 'n', False)}{sth('Ledger', 'n', False)}{sth('Result', sort=False)}</tr></thead><tbody>{recon_rows}</tbody></table></div></details></div>
 
 <div class=stats>
 <div class=stat><b>{N}</b><span>OIG audits in scope, issued {first} to {last} ({len(single)} single-plan, {len(nat)} national)</span></div>
@@ -200,26 +314,31 @@ whether those recommendations are still open.</p>
 <div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all show "Open" on OIG's report page (checked {BUILT}); {closed_all} all closed; {blank_status} show no status</span></div>
 </div>
 
-<div class=box><b>Reconciled with OIG's own figure.</b> OIG's December 2023 toolkit (A-07-23-01213, p.3) gives one cross-audit
-figure: 8 high-risk groups, {fmt(tot_a['toolkit_unsupported'])} errors in {fmt(tot_a['toolkit_sampled'])} sampled codes "as of November 2023". Rebuilt from the
-individual reports issued by 2023-11-30, the ledger reproduces it <b class=ok>exactly in all {exact_a} groups and in total</b>.
-Across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}, beside the toolkit's "approximately 70 percent".
-<a href="method.html#reconciliation">Both filters, in full</a>.</div>
-
 <h2 id="groups">By high-risk group</h2>
-<p>All {N} audits pooled by group. A group's rate pools audits of different plans and years; it describes OIG's samples,
-which OIG drew from codes that its data mining had already flagged as likely wrong.</p>
-<div class=scroll><table class=sortable><thead><tr><th>High-risk group</th><th class=n>Audits</th><th class=n>Sampled</th><th class=n>Unsupported</th><th class=n>Rate</th><th>Toolkit group</th></tr></thead>
+<p>All {N} audits pooled by group, ordered by sample size (click a column heading to re-sort). A group's rate pools audits of different
+plans and years; it describes OIG's samples, which OIG drew from codes that its data mining had already flagged as likely wrong.</p>
+<div class=scroll><table class=sortable><caption>Unsupported high-risk codes by group, all {N} audits pooled</caption>
+<thead><tr>{sth('High-risk group')}{sth('Audits', 'n')}{sth('Sampled', 'n')}{sth('Unsupported', 'n')}{sth('Rate', 'n')}{sth("In OIG toolkit's 8 groups")}</tr></thead>
 <tbody>{grp_html}</tbody></table></div>
 
 <h2 id="audits">By audit</h2>
-<p>Sorted by issue date (click a column to re-sort). Money figures are exactly as each report states them, with the PDF page.
-They are never added up across reports: OIG's estimates are mostly lower confidence bounds, some refunds are limited by a
-lookback rule, and nothing here says what was repaid. Each plan's response is quoted from the report.</p>
-<div class=scroll><table class=sortable><thead><tr>
-<th>Issued</th><th>Report</th><th>Organization (contract)</th><th>Payment years</th><th class=n>Unsupported / sampled</th><th class=n>Rate</th>
-<th>Group mix</th><th>Money, as stated</th><th>Plan's response</th><th>Recommendation status</th><th>Extracted</th></tr></thead>
-<tbody>{''.join(audit_row(a) for a in audits)}</tbody></table></div>
+<p>Sorted by issue date. It can be re-sorted by date, organization or payment years, but not by rate, because rates are not comparable
+across plans. Money figures are exactly as each report states them, with the PDF page. They are never added up across reports: OIG's
+estimates are mostly lower confidence bounds, some refunds are limited by a lookback rule, and nothing here says what was repaid.
+Open a row's details for its group mix, the plan's full response, and the quotes behind each figure.</p>
+<form id=filters class=filters role=search aria-label="Filter the audits">
+<label>Plan, report or contract<input name=q type=search placeholder="e.g. Humana, H2649, A-07-20" autocomplete=off></label>
+<label>Tested this group<select name=g><option value="">any</option>{g_opts}</select></label>
+<label>Year issued<select name=y><option value="">any</option>{y_opts}</select></label>
+<label>Plan's response<select name=r><option value="">any</option>{r_opts}</select></label>
+<label>Recommendations<select name=s><option value="">any</option>{s_opts}</select></label>
+<label>Audit type<select name=ty><option value="">any</option>{t_opts}</select></label>
+<button type=reset>Clear</button>
+<output id=count aria-live=polite>{N} of {N} audits shown</output>
+</form>
+<div class="scroll tall"><table class="sortable audits"><caption>The {N} audits, by issue date</caption><thead><tr>
+{sth('Issued')}{sth('Organization (report · contract)')}{sth('Payment years')}{sth('Unsupported of sampled', 'n', False)}{sth('Money, as stated', sort=False)}{sth("Plan's response", sort=False)}{sth('Recommendation status', sort=False)}</tr></thead>
+{''.join(audit_body(a) for a in audits)}</table></div>
 
 <h2 id="limits">What this does and does not show</h2>
 <ul>
@@ -227,9 +346,9 @@ lookback rule, and nothing here says what was repaid. Each plan's response is qu
 legal question. OIG notes that many errors are real conditions coded at the wrong status, such as a history of stroke coded as an acute stroke.</li>
 <li><b>These are not error rates for Medicare Advantage coding in general.</b> OIG chose the codes by data mining because they were
 likely to be wrong, then sampled within those groups.</li>
-<li><b>Headline rates are not comparable across plans.</b> Each audit tested a different mix of groups (see "Group mix"), and some
+<li><b>Headline rates are not comparable across plans.</b> Each audit tested a different mix of groups (see each row's details), and some
 groups (acute stroke, breast cancer) run near 100% while others (major depressive disorder, vascular claudication) run far lower.
-The table is sorted by date, not by rate, for that reason.</li>
+The table is sorted by date and cannot be sorted by rate, for that reason.</li>
 <li><b>Plans usually disputed the findings or the method.</b> Only {sum(a['plan_response'] == 'agreed' for a in audits)} of the {N} responses agree outright; each row quotes the response.</li>
 <li><b>"Open" or "closed" in OIG's tracker is not money recovered</b>, unless the source says so. Nothing on this page reports repayment.</li>
 <li><b>Money is never summed.</b> Estimates are mostly the lower limit of a 90% confidence interval, and refunds after a 2023 CMS rule
@@ -239,7 +358,7 @@ The toolkit says "diagnosis codes". The exact reconciliation shows its counts ar
 </ul>
 
 <h2 id="related">Related, not in the ledger</h2>
-<p>Read and excluded by the scope test (an Objective naming selected or high-risk codes <i>and</i> a sample drawn by high-risk group):</p>
+<p>Read and excluded by the scope test (an Objective naming selected or high-risk codes <i>and</i> a sample drawn by high-risk group), and audits not yet issued:</p>
 <ul>{''.join(f"<li>{('<a href=' + chr(34) + E(r['url']) + chr(34) + '>' + E(r['report_no']) + '</a>') if r['url'] else E(r['report_no'])} {E(r['issued'])}: {E(r['title'])}. <span class=sub>{E(r['decision'])}: {E(r['reason'])}</span></li>" for r in related)}</ul>
 """
 page("index.html", "MA diagnosis-audit ledger", f"{N} HHS-OIG audits of Medicare Advantage high-risk diagnosis codes in one table, reconciled exactly with OIG's own toolkit figure.", body)
@@ -247,8 +366,8 @@ page("index.html", "MA diagnosis-audit ledger", f"{N} HHS-OIG audits of Medicare
 # ------------------------------------------------------------------------------------------------- method
 def recon_table(f):
     return "".join(
-        f"<tr><td>{E(r['toolkit_group'])}</td><td class=n>{E(r['toolkit_unsupported'])} / {E(r['toolkit_sampled'])}</td>"
-        f"<td class=n>{fmt(r['ledger_unsupported'])} / {fmt(r['ledger_sampled'])}</td><td class=n>{E(r['ledger_reports'])}</td>"
+        f"<tr><th scope=row>{E(r['toolkit_group'])}</th><td class=n>{(E(r['toolkit_unsupported']) + ' of ' + E(r['toolkit_sampled'])) if r['toolkit_sampled'] else '—'}</td>"
+        f"<td class=n>{fmt(r['ledger_unsupported'])} of {fmt(r['ledger_sampled'])}</td><td class=n>{E(r['ledger_reports'])}</td>"
         f"<td class='{'ok' if r['result'].startswith(('exact', ) ) or 'inside' in r['result'] else 'warn'}'>{E(r['result'])}</td>"
         f"<td>{E(r['cause'])}{('<br><span class=sub>' + E(r['cause_test']) + '</span>') if r['cause_test'] and r['result'] == 'mismatch' else ''}</td></tr>"
         for r in recon if r["filter"] == f)
@@ -274,7 +393,7 @@ this design exists; older reports back to 1990 are in the listing.</li>
 OIG really does hold 1990 reports; the control's assumption was wrong. It is recorded as failed, not re-specified. Supplementary
 nulls (CMS 1970–1979, a 2030 date range, an agency value not in the form) each return 0.</li>
 <li><b>Second paths:</b> the listing's own <code>managed-care</code> filter (the same 51 candidates), OIG's three work-plan series pages
-(every completed project is in the ledger; 3 active projects have no report yet), and a <code>site:oig.hhs.gov</code> search. No report was found only by a second path.</li>
+(every completed project is in the ledger; 4 active projects have no report yet), and a <code>site:oig.hhs.gov</code> search. No report was found only by a second path.</li>
 </ul>
 <p>Full log: <a href="{REPO}/blob/main/data/enumeration_log.md"><code>data/enumeration_log.md</code></a>.</p>
 
@@ -306,9 +425,9 @@ checked against the PDF pages; all matched. Money is quoted exactly as stated, w
 <p>Only an exact match counts as a pass. Two filters were fixed before the data was seen: (a) reports issued on or before 2023-11-30;
 (b) reports whose payment years are all 2019 or earlier. The 65–75% band for "approximately 70 percent" was also fixed in advance.</p>
 <h3>Filter (a): issued on or before 2023-11-30</h3>
-<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody>{recon_table('a')}</tbody></table></div>
+<div class=scroll><table><caption>Toolkit figure vs ledger, filter (a): reports issued by 2023-11-30</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead><tbody>{recon_table('a')}</tbody></table></div>
 <h3>Filter (b): payment years all ≤ 2019</h3>
-<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody>{recon_table('b')}</tbody></table></div>
+<div class=scroll><table><caption>Toolkit figure vs ledger, filter (b): payment years all 2019 or earlier</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead><tbody>{recon_table('b')}</tbody></table></div>
 <p>The toolkit's footnote 2 says its audits span payment years 2013–2019. The reports issued by 2023-11-30 cover 2013–2018 only.
 That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked {BUILT}).</p>
 
@@ -324,7 +443,11 @@ cbody = f"""
 <p>Any error found after publication is listed here, with the date, the old and new values, and the cause. Report one by opening an
 issue at <a href="{REPO}/issues">{REPO.replace('https://', '')}/issues</a>.</p>
 <h2>Since publication</h2>
-<p>None.</p>
+<ul>
+<li><b>2026-12-22, update, no figure changed.</b> A later search found OIG work-plan series SRS-A-27-004 (announced 2026-12-10), with one
+active audit, OAS-26-04-139. It is added to "not yet issued". The About page now credits two earlier partial compilations by vendors.
+The page layout was revised after a design review.</li>
+</ul>
 <h2>Found and fixed before publication ({BUILT})</h2>
 <ul>
 <li><b>A group name carried footnote text.</b> In WellCare (A-04-19-07084) a footnote prints between table rows, and the parser read it
@@ -353,6 +476,19 @@ plan named here.</p>
 <p>The code that fetches, extracts and checks the reports was written with an AI coding assistant (Claude, by Anthropic). The assistant does
 not read or summarize the reports for the data: every figure is taken from OIG's PDF text by stated rules, or by hand from a cited page, and
 is checked by <code>tools/check.py</code>. The method page lists every step and control.</p>
+<h2>Earlier compilations</h2>
+<p>As of 2026-12-22 we found no complete compilation of these audits, by OIG or anyone else. Two vendor pages tabulate parts of the series:</p>
+<ul>
+<li><a href="https://www.vbcriskanalytics.com/insights/insights-radv-audit-findings-diagnosis-code-validation">VBC Risk Analytics</a> (updated 2026-06-10)
+tabulates 10 audits published in 2024–2025, with per-plan rates, estimates and per-category tables. It includes two audits this ledger excludes
+by its scope test (MMM Healthcare and EmblemHealth, whose samples are not drawn by high-risk group).</li>
+<li><a href="https://www.raapidinc.com/blogs/high-risk-diagnosis-codes-oig-audits-acute-stroke-acute-mi-active-cancer/">RAAPID</a> (2026-09-09)
+gives one plan's group table (Priority Health), the national stroke audit's record outcomes, and the toolkit's totals.</li>
+</ul>
+<p>Both sell risk-adjustment software. This ledger differs in covering all 42 audits from 2019 to 2026, citing the PDF page for every figure,
+quoting each plan's response, recording recommendation status, and reconciling the reports exactly with OIG's toolkit figure.
+A search of KFF, MedPAC, Health Affairs, JAMA and working papers found no comparable table; a search can miss things.
+If you know of an earlier compilation, please open an issue and we will credit it here.</p>
 <h2>Sources and licence</h2>
 <p>All findings are HHS-OIG's, from its public reports, which are works of the U.S. Government. Each row links its report. The compiled data and
 code are in the <a href="{REPO}">repository</a>; see its LICENSE file.</p>

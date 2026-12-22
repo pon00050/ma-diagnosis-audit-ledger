@@ -3,35 +3,63 @@
 <title>About and disclosure · MA diagnosis-audit ledger</title><meta name="description" content="Who made the Medicare Advantage diagnosis-audit ledger, how, and what the site records.">
 <link rel="canonical" href="https://pon00050.github.io/ma-diagnosis-audit-ledger/about.html">
 <style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f}
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}}
-:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a;color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
 main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
-nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
-nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600}
+nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
+nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600} nav a.brand{color:var(--fg);font-weight:700;margin-right:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 h1{font-size:1.9rem;line-height:1.2;margin:.6em 0 .2em} h2{font-size:1.3rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 h3{font-size:1.05rem;margin:1.4em 0 .4em}
 p,li{max-width:72ch} a{color:var(--accent)}
+.lede{font-size:1.05rem}
 .sub{color:var(--muted);font-size:.95rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
 .stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
 .stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
 .box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+.scroll.tall{max-height:80vh;overflow:auto}
 table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
+caption{text-align:left;font:600 13px/1.4 system-ui,sans-serif;color:var(--muted);padding:6px 8px}
 th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:var(--tint);position:sticky;top:0;cursor:pointer;white-space:nowrap}
+thead th{background:var(--tint);position:sticky;top:0;z-index:1;white-space:nowrap}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th button{all:inherit;cursor:pointer} th button::after{content:" \2195";color:var(--muted)}
+th[aria-sort=ascending] button::after{content:" \25B2";color:var(--fg)} th[aria-sort=descending] button::after{content:" \25BC";color:var(--fg)}
+td a{display:inline-block;padding:2px 0;min-height:24px}
 .ok{color:var(--ok);font-weight:600} .warn{color:var(--warn);font-weight:600}
 details{margin:2px 0} summary{cursor:pointer;color:var(--accent)}
 .q{color:var(--muted);font-style:italic}
+.bar{display:inline-block;width:64px;height:.55em;margin-right:6px;vertical-align:middle;background:linear-gradient(90deg,var(--accent) var(--w),var(--line) 0)}
+tbody.audit tr.sum td,tbody.audit tr.sum th{border-bottom:0}
+table.audits thead th{white-space:normal;vertical-align:bottom} td.money{min-width:220px} td.money a{min-height:0;padding:0}
+tr.detail td{padding-top:0}
+.detail ul{margin:4px 0 8px;padding-left:20px} .mix{columns:2 220px;column-gap:24px}
+.filters{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:12px 0;font:13px/1.4 system-ui,sans-serif}
+.filters label{display:flex;flex-direction:column;gap:2px;color:var(--muted)}
+.filters input,.filters select,.filters button{font:14px system-ui,sans-serif;padding:5px 7px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:3px;min-height:32px}
+.filters button{cursor:pointer;color:var(--accent)}
+#count{font:600 13px system-ui,sans-serif;color:var(--fg);margin-left:auto}
 code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font:13px/1.5 system-ui,sans-serif;border-top:1px solid var(--line)}
+@media (max-width:640px){
+ .scroll.tall{max-height:none;overflow:visible;border:0}
+ table.audits,table.audits tbody,table.audits tr,table.audits td,table.audits th{display:block;width:100%}
+ table.audits thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.audits caption{display:block}
+ tbody.audit{border:1px solid var(--line);margin:0 0 12px;padding:4px 0}
+ tbody.audit[hidden]{display:none}
+ tbody.audit tr.sum td,tbody.audit tr.sum th{text-align:left;white-space:normal;padding:3px 10px}
+ tbody.audit [data-label]::before{content:attr(data-label);display:block;font-weight:600;color:var(--muted);font-size:12px}
+}
 </style>
 <script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
-<nav aria-label="Site"><a href="index.html">Ledger</a><a href="method.html">Method</a><a href="corrections.html">Corrections</a><a href="about.html" aria-current="page">About & disclosure</a><a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">Data &amp; code</a></nav>
+<nav aria-label="Site"><a class=brand href="index.html">MA diagnosis-audit ledger</a><a href="index.html">Tables</a><a href="method.html">Method</a><a href="corrections.html">Corrections</a><a href="about.html" aria-current=page>About & disclosure</a><a href="https://github.com/pon00050/ma-diagnosis-audit-ledger" rel="external">Data &amp; code ↗</a></nav>
 <main>
 
 <h1>About &amp; disclosure</h1>
@@ -43,6 +71,19 @@ plan named here.</p>
 <p>The code that fetches, extracts and checks the reports was written with an AI coding assistant (Claude, by Anthropic). The assistant does
 not read or summarize the reports for the data: every figure is taken from OIG's PDF text by stated rules, or by hand from a cited page, and
 is checked by <code>tools/check.py</code>. The method page lists every step and control.</p>
+<h2>Earlier compilations</h2>
+<p>As of 2026-12-22 we found no complete compilation of these audits, by OIG or anyone else. Two vendor pages tabulate parts of the series:</p>
+<ul>
+<li><a href="https://www.vbcriskanalytics.com/insights/insights-radv-audit-findings-diagnosis-code-validation">VBC Risk Analytics</a> (updated 2026-06-10)
+tabulates 10 audits published in 2024–2025, with per-plan rates, estimates and per-category tables. It includes two audits this ledger excludes
+by its scope test (MMM Healthcare and EmblemHealth, whose samples are not drawn by high-risk group).</li>
+<li><a href="https://www.raapidinc.com/blogs/high-risk-diagnosis-codes-oig-audits-acute-stroke-acute-mi-active-cancer/">RAAPID</a> (2026-09-09)
+gives one plan's group table (Priority Health), the national stroke audit's record outcomes, and the toolkit's totals.</li>
+</ul>
+<p>Both sell risk-adjustment software. This ledger differs in covering all 42 audits from 2019 to 2026, citing the PDF page for every figure,
+quoting each plan's response, recording recommendation status, and reconciling the reports exactly with OIG's toolkit figure.
+A search of KFF, MedPAC, Health Affairs, JAMA and working papers found no comparable table; a search can miss things.
+If you know of an earlier compilation, please open an issue and we will credit it here.</p>
 <h2>Sources and licence</h2>
 <p>All findings are HHS-OIG's, from its public reports, which are works of the U.S. Government. Each row links its report. The compiled data and
 code are in the <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">repository</a>; see its LICENSE file.</p>

@@ -63,17 +63,22 @@ code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:va
 <main>
 
 <h1>Medicare Advantage diagnosis-audit ledger</h1>
-<p class=lede>Every HHS-OIG audit that tested Medicare Advantage organizations' high-risk diagnosis codes against medical
-records, in one table: how often the codes were unsupported, by high-risk group and by audit, what OIG recommended, and
-whether those recommendations are still open.</p>
+<p class=lede>A verified, quote-linked table of every HHS-OIG audit that tested Medicare Advantage organizations' high-risk
+diagnosis codes against medical records. It reproduces both of OIG's own cross-audit figures exactly and links every number to
+the PDF page it came from. It records what OIG's tracker shows about each recommendation since, so a reporter, compliance auditor
+or policy analyst can cite any figure here and check it.</p>
 
-<div class=box><b>Reconciled with OIG's own figure.</b> OIG's December 2023 toolkit (A-07-23-01213, p.3) gives one cross-audit
-figure: 8 high-risk groups, 4,081 errors in 4,543 sampled codes "as of November 2023". Rebuilt from the
+<div class=box><b>Reconciled with both of OIG's own cross-audit figures.</b>
+<p style="margin:.4em 0"><b>1. Acute stroke, May 2026.</b> OIG's national audit (A-02-23-01020, p.8) says its 34 single-plan reports issued by
+September 2025 found 1,146 of 1,185 acute-stroke codes unsupported. The ledger's single-plan reports issued by
+2025-09-30 give 1,146 of 1,185, from 34 reports: <b class=ok>exact match</b>.</p>
+<p style="margin:.4em 0"><b>2. Eight groups, December 2023.</b> OIG's toolkit (A-07-23-01213, p.3) gives
+8 high-risk groups, 4,081 errors in 4,543 sampled codes "as of November 2023". Rebuilt from the
 individual reports issued by 2023-11-30 (filter a), the ledger reproduces it <b class=ok>exactly in all 8 groups and in total</b>.
 Across all groups in those reports the rate is 71.8%, beside the toolkit's "approximately 70 percent".
 The second filter fixed in advance, payment years 2019 or earlier (filter b), <b class=warn>does not match</b>: it gives
 6,472 of 7,111, because it admits 12 reports issued after November 2023; across all groups it gives
-76.3%, outside the 65–75% band. <a href="method.html#reconciliation">Both filters, with causes</a>.
+76.3%, outside the 65–75% band. <a href="method.html#reconciliation">Both filters, with causes</a>.</p>
 <details><summary>Show the 8 groups (filter a)</summary><div class=scroll><table><caption>Toolkit figure vs ledger, reports issued by 2023-11-30</caption>
 <thead><tr><th scope=col>Toolkit group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col>Result</th></tr></thead><tbody><tr><th scope=row>Acute stroke</th><td class=n>908 of 945</td><td class=n>908 of 945</td><td class='ok'>exact match</td></tr><tr><th scope=row>Acute heart attack</th><td class=n>751 of 791</td><td class=n>751 of 791</td><td class='ok'>exact match</td></tr><tr><th scope=row>Embolism</th><td class=n>593 of 754</td><td class=n>593 of 754</td><td class='ok'>exact match</td></tr><tr><th scope=row>Lung cancer</th><td class=n>345 of 391</td><td class=n>345 of 391</td><td class='ok'>exact match</td></tr><tr><th scope=row>Breast cancer</th><td class=n>373 of 390</td><td class=n>373 of 390</td><td class='ok'>exact match</td></tr><tr><th scope=row>Colon cancer</th><td class=n>368 of 390</td><td class=n>368 of 390</td><td class='ok'>exact match</td></tr><tr><th scope=row>Prostate cancer</th><td class=n>322 of 360</td><td class=n>322 of 360</td><td class='ok'>exact match</td></tr><tr><th scope=row>Potentially mis-keyed diagnosis codes</th><td class=n>421 of 522</td><td class=n>421 of 522</td><td class='ok'>exact match</td></tr><tr><th scope=row>TOTAL (8 groups)</th><td class=n>4,081 of 4,543</td><td class=n>4,081 of 4,543</td><td class='ok'>exact match</td></tr></tbody></table></div></details></div>
 
@@ -81,7 +86,8 @@ The second filter fixed in advance, payment years 2019 or earlier (filter b), <b
 <div class=stat><b>42</b><span>OIG audits in scope, issued 2019-04-30 to 2026-09-23 (41 single-plan, 1 national)</span></div>
 <div class=stat><b>7,895 of 10,322</b><span>sampled enrollee-years (or enrollees) whose high-risk codes the medical records did not support. Pooled; not an MA-wide error rate</span></div>
 <div class=stat><b>34%–97%</b><span>range of the per-audit unsupported rates (median 76%). Not comparable across plans: each audit tested a different mix of groups</span></div>
-<div class=stat><b>41 of 42</b><span>audits whose recommendations all show "Open" on OIG's report page (checked 2026-12-22); 1 all closed; 0 show no status</span></div>
+<div class=stat><b>41 of 42</b><span>audits whose recommendations all still show "Open" on OIG's report pages (checked 2026-12-22; 1 all closed).
+"Open" does not mean money was not recovered: CMS decides any overpayment through its own audit and appeal process (<a href="#next">why</a>)</span></div>
 </div>
 
 <h2 id="groups">By high-risk group</h2>
@@ -134,7 +140,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">188 of 248 enrollee-years<br><span class=sub>75.8% · <a href="https://oig.hhs.gov/documents/audit/6460/A-02-18-01028-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $14.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6460/A-02-18-01028-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $14.5 million (<a href="https://oig.hhs.gov/documents/audit/6460/A-02-18-01028-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>agreed</b> (<a href="https://oig.hhs.gov/documents/audit/6460/A-02-18-01028-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update was due 2026-10-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 56 of 56</li><li>Acute heart attack: 28 of 30</li><li>Acute stroke/acute heart attack combination: 24 of 24</li><li>Embolism: 19 of 30</li><li>Vascular claudication: 7 of 30</li><li>Major depressive disorder: 16 of 30</li><li>Potentially mis-keyed diagnosis codes: 38 of 48</li></ul>
@@ -151,7 +157,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">123 of 203 enrollee-years<br><span class=sub>60.6% · <a href="https://oig.hhs.gov/documents/audit/8985/A-07-19-01187-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $354,016 (<a href="https://oig.hhs.gov/documents/audit/8985/A-07-19-01187-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $3.47 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8985/A-07-19-01187-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $3.47 million (<a href="https://oig.hhs.gov/documents/audit/8985/A-07-19-01187-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/8985/A-07-19-01187-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 26 of 30</li><li>Acute heart attack: 25 of 30</li><li>Acute stroke/acute heart attack combination: 9 of 9</li><li>Embolism: 19 of 30</li><li>Vascular claudication: 8 of 30</li><li>Major depressive disorder: 6 of 30</li><li>Potentially mis-keyed diagnosis codes: 30 of 44</li></ul>
@@ -168,7 +174,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">226 of 275 enrollee-years<br><span class=sub>82.2% · <a href="https://oig.hhs.gov/documents/audit/8835/A-07-17-01173-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Refund recommended: $548,852 (<a href="https://oig.hhs.gov/documents/audit/8835/A-07-17-01173-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>concurred in part</b> (<a href="https://oig.hhs.gov/documents/audit/8835/A-07-17-01173-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (6 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 96 of 98</li><li>Acute heart attack: 69 of 71</li><li>Embolism: 28 of 34</li><li>Vascular claudication: 6 of 30</li><li>Major depressive disorder: 3 of 12</li><li>Potentially mis-keyed diagnosis codes: 24 of 30</li></ul>
@@ -185,7 +191,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">194 of 280 enrollee-years<br><span class=sub>69.3% · <a href="https://oig.hhs.gov/documents/audit/8987/A-07-19-01188-Complete%20Report.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $681,099 (<a href="https://oig.hhs.gov/documents/audit/8987/A-07-19-01188-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $6.4 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8987/A-07-19-01188-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $6.4 million (<a href="https://oig.hhs.gov/documents/audit/8987/A-07-19-01188-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/8987/A-07-19-01188-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 28 of 30</li><li>Acute heart attack: 26 of 30</li><li>Acute stroke/acute heart attack combination: 6 of 6</li><li>Major depressive disorder: 5 of 30</li><li>Embolism: 14 of 30</li><li>Vascular claudication: 7 of 30</li><li>Lung cancer: 26 of 30</li><li>Breast cancer: 28 of 30</li><li>Colon cancer: 28 of 30</li><li>Potentially mis-keyed diagnosis codes: 26 of 34</li></ul>
@@ -202,7 +208,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">155 of 240 enrollee-years<br><span class=sub>64.6% · <a href="https://oig.hhs.gov/documents/audit/6462/A-02-18-01029-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $5.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6462/A-02-18-01029-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $5.2 million (<a href="https://oig.hhs.gov/documents/audit/6462/A-02-18-01029-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/6462/A-02-18-01029-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-04-07</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 49 of 49</li><li>Acute heart attack: 30 of 30</li><li>Acute stroke/acute heart attack combination: 11 of 11</li><li>Embolism: 27 of 30</li><li>Vascular claudication: 4 of 35</li><li>Major depressive disorder: 4 of 45</li><li>Potentially mis-keyed diagnosis codes: 30 of 40</li></ul>
@@ -219,7 +225,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">154 of 212 enrollee-years<br><span class=sub>72.6% · <a href="https://oig.hhs.gov/documents/audit/5873/A-01-19-00500-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $3.7 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/5873/A-01-19-00500-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $3.7 million (<a href="https://oig.hhs.gov/documents/audit/5873/A-01-19-00500-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/5873/A-01-19-00500-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-09</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 24 of 30</li><li>Acute heart attack: 27 of 30</li><li>Acute stroke/acute heart attack combination: 3 of 4</li><li>Embolism: 23 of 30</li><li>Vascular claudication: 8 of 30</li><li>Major depressive disorder: 16 of 30</li><li>Potentially mis-keyed diagnosis codes: 53 of 58</li></ul>
@@ -236,7 +242,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">144 of 242 enrollee-years<br><span class=sub>59.5% · <a href="https://oig.hhs.gov/documents/audit/8246/A-06-18-05002-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $412,938 (<a href="https://oig.hhs.gov/documents/audit/8246/A-06-18-05002-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $3.3 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8246/A-06-18-05002-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $3.3 million (<a href="https://oig.hhs.gov/documents/audit/8246/A-06-18-05002-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/8246/A-06-18-05002-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-20</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 52 of 54</li><li>Acute heart attack: 26 of 30</li><li>Acute stroke/acute heart attack combination: 18 of 18</li><li>Major depressive disorder: 1 of 30</li><li>Embolism: 22 of 30</li><li>Vascular claudication: 9 of 58</li><li>Potentially mis-keyed diagnosis codes: 16 of 22</li></ul>
@@ -253,7 +259,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">206 of 270 enrollee-years<br><span class=sub>76.3% · <a href="https://oig.hhs.gov/documents/audit/6506/A-02-20-01009-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $9.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6506/A-02-20-01009-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $9.2 million (<a href="https://oig.hhs.gov/documents/audit/6506/A-02-20-01009-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/6506/A-02-20-01009-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-07</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 23 of 30</li><li>Vascular claudication: 7 of 30</li><li>Lung cancer: 29 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 28 of 30</li><li>Prostate cancer: 29 of 30</li><li>Major depressive disorder: 1 of 30</li></ul>
@@ -270,7 +276,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">153 of 250 enrollee-years<br><span class=sub>61.2% · <a href="https://oig.hhs.gov/documents/audit/7346/A-04-19-07084-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $3.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/7346/A-04-19-07084-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $3.5 million (<a href="https://oig.hhs.gov/documents/audit/7346/A-04-19-07084-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/7346/A-04-19-07084-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-19</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Major depressive disorder: 13 of 71</li><li>Acute stroke: 28 of 30</li><li>Acute heart attack: 28 of 30</li><li>Acute stroke/acute heart attack combination: 9 of 9</li><li>Vascular claudication: 13 of 30</li><li>Embolism: 23 of 30</li><li>Potentially mis-keyed diagnosis codes: 39 of 50</li></ul>
@@ -287,7 +293,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">111 of 179 enrollee-years<br><span class=sub>62.0% · <a href="https://oig.hhs.gov/documents/audit/9600/A-09-20-03009-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $1.8 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9600/A-09-20-03009-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $1.8 million (<a href="https://oig.hhs.gov/documents/audit/9600/A-09-20-03009-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/9600/A-09-20-03009-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-06</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 34 of 36</li><li>Acute heart attack: 30 of 30</li><li>Acute stroke/acute heart attack combination: 4 of 4</li><li>Embolism: 21 of 30</li><li>Vascular claudication: 7 of 30</li><li>Major depressive disorder: 2 of 30</li><li>Potentially mis-keyed diagnosis codes: 13 of 19</li></ul>
@@ -304,7 +310,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">160 of 226 enrollee-years<br><span class=sub>70.8% · <a href="https://oig.hhs.gov/documents/audit/6839/A-03-19-00001-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $6.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6839/A-03-19-00001-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $6.2 million (<a href="https://oig.hhs.gov/documents/audit/6839/A-03-19-00001-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/6839/A-03-19-00001-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-13</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (6 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 23 of 30</li><li>Vascular claudication: 8 of 30</li><li>Major depressive disorder: 8 of 30</li><li>Potentially mis-keyed diagnosis codes: 62 of 76</li></ul>
@@ -321,7 +327,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">210 of 270 enrollee-years<br><span class=sub>77.8% · <a href="https://oig.hhs.gov/documents/audit/8993/A-07-19-01195-Complete%20Report.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $491,269 (<a href="https://oig.hhs.gov/documents/audit/8993/A-07-19-01195-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $7,784,540, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8993/A-07-19-01195-Complete%20Report.pdf#page=15">p.15</a>)<br>Refund recommended: $7.8 million (<a href="https://oig.hhs.gov/documents/audit/8993/A-07-19-01195-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>concurred in part</b> (<a href="https://oig.hhs.gov/documents/audit/8993/A-07-19-01195-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-16</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 28 of 30</li><li>Vascular claudication: 5 of 30</li><li>Major depressive disorder: 7 of 30</li><li>Lung cancer: 26 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 28 of 30</li><li>Prostate cancer: 27 of 30</li></ul>
@@ -338,7 +344,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">207 of 270 enrollee-years<br><span class=sub>76.7% · <a href="https://oig.hhs.gov/documents/audit/7873/A-05-19-00039-Complete%20Report.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $574,430 (<a href="https://oig.hhs.gov/documents/audit/7873/A-05-19-00039-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $34.4 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/7873/A-05-19-00039-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $34.4 million (<a href="https://oig.hhs.gov/documents/audit/7873/A-05-19-00039-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/7873/A-05-19-00039-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-08</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Major depressive disorder: 2 of 30</li><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 28 of 30</li><li>Embolism: 27 of 30</li><li>Vascular claudication: 4 of 30</li><li>Lung cancer: 29 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 28 of 30</li></ul>
@@ -355,7 +361,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">117 of 196 enrollee-years<br><span class=sub>59.7% · <a href="https://oig.hhs.gov/documents/audit/9561/A-09-19-03001-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9561/A-09-19-03001-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $2 million (<a href="https://oig.hhs.gov/documents/audit/9561/A-09-19-03001-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/9561/A-09-19-03001-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 28 of 30</li><li>Acute heart attack: 23 of 30</li><li>Acute stroke/acute heart attack combination: 9 of 9</li><li>Embolism: 25 of 30</li><li>Vascular claudication: 7 of 30</li><li>Major depressive disorder: 2 of 41</li><li>Potentially mis-keyed diagnosis codes: 23 of 26</li></ul>
@@ -372,7 +378,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">212 of 270 enrollee-years<br><span class=sub>78.5% · <a href="https://oig.hhs.gov/documents/audit/5891/A-01-20-00500-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $4.8 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/5891/A-01-20-00500-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $4.8 million (<a href="https://oig.hhs.gov/documents/audit/5891/A-01-20-00500-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>concurred in part</b> (<a href="https://oig.hhs.gov/documents/audit/5891/A-01-20-00500-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-09</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 27 of 30</li><li>Major depressive disorder: 9 of 30</li><li>Embolism: 28 of 30</li><li>Vascular claudication: 7 of 30</li><li>Lung cancer: 27 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 28 of 30</li><li>Prostate cancer: 26 of 30</li></ul>
@@ -389,7 +395,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">195 of 279 enrollee-years<br><span class=sub>69.9% · <a href="https://oig.hhs.gov/documents/audit/8991/A-07-19-01193-Complete%20Report.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $509,194 (<a href="https://oig.hhs.gov/documents/audit/8991/A-07-19-01193-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $5.9 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8991/A-07-19-01193-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $5.9 million (<a href="https://oig.hhs.gov/documents/audit/8991/A-07-19-01193-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/8991/A-07-19-01193-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-16</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 26 of 30</li><li>Acute heart attack: 29 of 30</li><li>Acute stroke/acute heart attack combination: 9 of 9</li><li>Major depressive disorder: 1 of 30</li><li>Embolism: 25 of 30</li><li>Vascular claudication: 3 of 30</li><li>Lung cancer: 23 of 30</li><li>Breast cancer: 27 of 30</li><li>Colon cancer: 27 of 30</li><li>Prostate cancer: 25 of 30</li></ul>
@@ -406,7 +412,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">224 of 270 enrollee-years<br><span class=sub>83.0% · <a href="https://oig.hhs.gov/documents/audit/9630/A-09-21-03011-Complete%20Report.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $566,476 (<a href="https://oig.hhs.gov/documents/audit/9630/A-09-21-03011-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $6.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9630/A-09-21-03011-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $566,476 (<a href="https://oig.hhs.gov/documents/audit/9630/A-09-21-03011-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/9630/A-09-21-03011-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-06</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 27 of 30</li><li>Vascular claudication: 14 of 30</li><li>Major depressive disorder: 8 of 30</li><li>Lung cancer: 27 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 29 of 30</li></ul>
@@ -423,7 +429,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">183 of 280 enrollee-years<br><span class=sub>65.4% · <a href="https://oig.hhs.gov/documents/audit/6504/A-02-20-01008-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $220,577 (<a href="https://oig.hhs.gov/documents/audit/6504/A-02-20-01008-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $6.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6504/A-02-20-01008-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $220,577 (<a href="https://oig.hhs.gov/documents/audit/6504/A-02-20-01008-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/6504/A-02-20-01008-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-06</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Major depressive disorder: 4 of 40</li><li>Acute stroke: 28 of 30</li><li>Vascular claudication: 6 of 30</li><li>Breast cancer: 25 of 30</li><li>Colon cancer: 26 of 30</li><li>Prostate cancer: 21 of 30</li><li>Lung cancer: 22 of 30</li><li>Acute heart attack: 29 of 30</li><li>Embolism: 22 of 30</li></ul>
@@ -440,7 +446,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">200 of 300 enrollee-years<br><span class=sub>66.7% · <a href="https://oig.hhs.gov/documents/audit/8989/A-07-19-01192-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $468,372 (<a href="https://oig.hhs.gov/documents/audit/8989/A-07-19-01192-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $6.24 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8989/A-07-19-01192-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $468,372 (<a href="https://oig.hhs.gov/documents/audit/8989/A-07-19-01192-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/8989/A-07-19-01192-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-16</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 29 of 30</li><li>Major depressive disorder: 3 of 60</li><li>Embolism: 22 of 30</li><li>Vascular claudication: 7 of 30</li><li>Lung cancer: 28 of 30</li><li>Breast cancer: 28 of 30</li><li>Colon cancer: 28 of 30</li><li>Prostate cancer: 26 of 30</li></ul>
@@ -457,7 +463,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">157 of 210 enrollee-years<br><span class=sub>74.8% · <a href="https://oig.hhs.gov/documents/audit/7849/A-05-19-00013-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $480,295 (<a href="https://oig.hhs.gov/documents/audit/7849/A-05-19-00013-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $27.3 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/7849/A-05-19-00013-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $480,295 (<a href="https://oig.hhs.gov/documents/audit/7849/A-05-19-00013-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/7849/A-05-19-00013-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-08</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 29 of 30</li><li>Acute stroke/acute heart attack combination: 30 of 30</li><li>Embolism: 25 of 30</li><li>Vascular claudication: 6 of 30</li><li>Major depressive disorder: 10 of 30</li><li>Potentially mis-keyed diagnosis codes: 27 of 30</li></ul>
@@ -474,7 +480,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">205 of 270 enrollee-years<br><span class=sub>75.9% · <a href="https://oig.hhs.gov/documents/audit/6851/A-03-20-00001-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $550,391 (<a href="https://oig.hhs.gov/documents/audit/6851/A-03-20-00001-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $11.3 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/6851/A-03-20-00001-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $550,391 (<a href="https://oig.hhs.gov/documents/audit/6851/A-03-20-00001-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>concurred in part</b> (<a href="https://oig.hhs.gov/documents/audit/6851/A-03-20-00001-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-04-13</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 22 of 30</li><li>Vascular claudication: 1 of 30</li><li>Lung cancer: 27 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 29 of 30</li><li>Major depressive disorder: 6 of 30</li></ul>
@@ -491,7 +497,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">202 of 210 enrollee-years<br><span class=sub>96.2% · <a href="https://oig.hhs.gov/documents/audit/9049/A-07-20-01202-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $479,487 (<a href="https://oig.hhs.gov/documents/audit/9049/A-07-20-01202-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $5,373,270, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9049/A-07-20-01202-Complete%20Report.pdf#page=13">p.13</a>)<br>Refund recommended: $3.1 million (<a href="https://oig.hhs.gov/documents/audit/9049/A-07-20-01202-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/9049/A-07-20-01202-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 27 of 30</li><li>Lung cancer: 28 of 30</li><li>Breast cancer: 29 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 28 of 30</li></ul>
@@ -508,7 +514,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">198 of 211 enrollee-years<br><span class=sub>93.8% · <a href="https://oig.hhs.gov/documents/audit/9045/A-07-20-01197-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $442,454 (<a href="https://oig.hhs.gov/documents/audit/9045/A-07-20-01197-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $2.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9045/A-07-20-01197-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $1.3 million (<a href="https://oig.hhs.gov/documents/audit/9045/A-07-20-01197-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/9045/A-07-20-01197-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-16</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 25 of 30</li><li>Lung cancer: 29 of 31</li><li>Breast cancer: 29 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 26 of 30</li></ul>
@@ -525,7 +531,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">155 of 210 enrollee-years<br><span class=sub>73.8% · <a href="https://oig.hhs.gov/documents/audit/5851/A-01-18-00504-Complete%20Report.pdf#page=15">p.15</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $632,070 (<a href="https://oig.hhs.gov/documents/audit/5851/A-01-18-00504-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $25.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/5851/A-01-18-00504-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $632,070 (<a href="https://oig.hhs.gov/documents/audit/5851/A-01-18-00504-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/5851/A-01-18-00504-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-04-15</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Acute stroke/acute heart attack combination: 30 of 30</li><li>Embolism: 24 of 30</li><li>Vascular claudication: 7 of 30</li><li>Major depressive disorder: 6 of 30</li><li>Potentially mis-keyed diagnosis codes: 28 of 30</li></ul>
@@ -542,7 +548,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">220 of 285 enrollee-years<br><span class=sub>77.2% · <a href="https://oig.hhs.gov/documents/audit/8264/A-06-19-05002-Complete%20Report.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $5.1 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/8264/A-06-19-05002-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $482,601 (<a href="https://oig.hhs.gov/documents/audit/8264/A-06-19-05002-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/8264/A-06-19-05002-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-20</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 28 of 30</li><li>Major depressive disorder: 8 of 30</li><li>Embolism: 24 of 30</li><li>Vascular claudication: 12 of 30</li><li>Lung cancer: 24 of 30</li><li>Breast cancer: 27 of 30</li><li>Colon cancer: 28 of 30</li><li>Prostate cancer: 28 of 30</li><li>Potentially mis-keyed diagnosis codes: 12 of 15</li></ul>
@@ -559,7 +565,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">189 of 210 enrollee-years<br><span class=sub>90.0% · <a href="https://oig.hhs.gov/documents/audit/9047/A-07-20-01198-Complete%20Report.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $469,907 (<a href="https://oig.hhs.gov/documents/audit/9047/A-07-20-01198-Complete%20Report.pdf#page=4">p.4</a>)<br>Estimate: $3.7 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9047/A-07-20-01198-Complete%20Report.pdf#page=4">p.4</a>)<br>Refund recommended: $2.2 million (<a href="https://oig.hhs.gov/documents/audit/9047/A-07-20-01198-Complete%20Report.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/9047/A-07-20-01198-Complete%20Report.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 29 of 30</li><li>Embolism: 20 of 30</li><li>Lung cancer: 28 of 30</li><li>Breast cancer: 28 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 24 of 30</li></ul>
@@ -576,7 +582,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">230 of 247 enrollee-years<br><span class=sub>93.1% · <a href="https://oig.hhs.gov/documents/audit/9922/A-07-19-01194.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $646,217 (<a href="https://oig.hhs.gov/documents/audit/9922/A-07-19-01194.pdf#page=4">p.4</a>)<br>Estimate: $7.0 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/9922/A-07-19-01194.pdf#page=4">p.4</a>)<br>Refund recommended: $646,217 (<a href="https://oig.hhs.gov/documents/audit/9922/A-07-19-01194.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/9922/A-07-19-01194.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (8 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 29 of 30</li><li>Embolism: 27 of 30</li><li>Lung cancer: 30 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 28 of 30</li><li>Potentially mis-keyed diagnosis codes: 27 of 37</li></ul>
@@ -593,7 +599,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">202 of 240 enrollee-years<br><span class=sub>84.2% · <a href="https://oig.hhs.gov/documents/audit/10008/A-02-22-01001.pdf#page=4">p.4</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $497,225 (<a href="https://oig.hhs.gov/documents/audit/10008/A-02-22-01001.pdf#page=4">p.4</a>)<br>Estimate: $13.1 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10008/A-02-22-01001.pdf#page=4">p.4</a>)<br>Refund recommended: $6.8 million (<a href="https://oig.hhs.gov/documents/audit/10008/A-02-22-01001.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/10008/A-02-22-01001.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (8 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 25 of 30</li><li>Sepsis: 9 of 30</li><li>Lung cancer: 26 of 30</li><li>Breast cancer: 27 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 26 of 30</li></ul>
@@ -610,7 +616,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">222 of 269 enrollee-years<br><span class=sub>82.5% · <a href="https://oig.hhs.gov/documents/audit/10006/A-05-22-00020.pdf#page=16">p.16</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $657,744 (<a href="https://oig.hhs.gov/documents/audit/10006/A-05-22-00020.pdf#page=4">p.4</a>)<br>Estimate: $4.2 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10006/A-05-22-00020.pdf#page=4">p.4</a>)<br>Refund recommended: $4.2 million (<a href="https://oig.hhs.gov/documents/audit/10006/A-05-22-00020.pdf#page=4">p.4</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/10006/A-05-22-00020.pdf#page=4">p.4</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 28 of 30</li><li>Embolism: 26 of 30</li><li>Lung cancer: 26 of 30</li><li>Breast cancer: 29 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 28 of 30</li><li>Sepsis: 17 of 30</li><li>Pressure ulcer: 9 of 29</li></ul>
@@ -627,7 +633,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">204 of 281 enrollee-years<br><span class=sub>72.6% · <a href="https://oig.hhs.gov/documents/audit/10138/A-04-21-07095.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $296,758 (<a href="https://oig.hhs.gov/documents/audit/10138/A-04-21-07095.pdf#page=2">p.2</a>)<br>Estimate: $2.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10138/A-04-21-07095.pdf#page=12">p.12</a>)<br>Refund recommended: $296,758 (<a href="https://oig.hhs.gov/documents/audit/10138/A-04-21-07095.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/10138/A-04-21-07095.pdf#page=22">p.22</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-19</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Major depressive disorder: 1 of 30</li><li>Vascular claudication: 3 of 30</li><li>Acute stroke: 30 of 30</li><li>Colon cancer: 27 of 30</li><li>Breast cancer: 27 of 30</li><li>Prostate cancer: 24 of 30</li><li>Acute heart attack: 29 of 30</li><li>Embolism: 26 of 30</li><li>Lung cancer: 37 of 41</li></ul>
@@ -644,7 +650,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">192 of 210 enrollee-years<br><span class=sub>91.4% · <a href="https://oig.hhs.gov/documents/audit/10144/A-06-20-02000.pdf#page=12">p.12</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $542,164 (<a href="https://oig.hhs.gov/documents/audit/10144/A-06-20-02000.pdf#page=2">p.2</a>)<br>Estimate: $6.4 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10144/A-06-20-02000.pdf#page=2">p.2</a>)<br>Refund recommended: $3.4 million (<a href="https://oig.hhs.gov/documents/audit/10144/A-06-20-02000.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed</b> (<a href="https://oig.hhs.gov/documents/audit/10144/A-06-20-02000.pdf#page=21">p.21</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-07</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (7 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 28 of 30</li><li>Embolism: 24 of 30</li><li>Lung cancer: 29 of 30</li><li>Breast cancer: 28 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 23 of 30</li></ul>
@@ -661,7 +667,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">254 of 294 enrollee-years<br><span class=sub>86.4% · <a href="https://oig.hhs.gov/documents/audit/10142/A-07-22-01209.pdf#page=14">p.14</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $869,498 (<a href="https://oig.hhs.gov/documents/audit/10142/A-07-22-01209.pdf#page=2">p.2</a>)<br>Estimate: $4.7 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10142/A-07-22-01209.pdf#page=2">p.2</a>)<br>Refund recommended: $4.7 million (<a href="https://oig.hhs.gov/documents/audit/10142/A-07-22-01209.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/10142/A-07-22-01209.pdf#page=24">p.24</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 25 of 30</li><li>Lung cancer: 29 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 29 of 30</li><li>Ovarian cancer: 29 of 30</li><li>Sepsis: 13 of 30</li><li>Pressure ulcer: 9 of 24</li></ul>
@@ -678,7 +684,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">249 of 300 enrollee-years<br><span class=sub>83.0% · <a href="https://oig.hhs.gov/documents/audit/10329/A-02-22-01020.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $752,587 (<a href="https://oig.hhs.gov/documents/audit/10329/A-02-22-01020.pdf#page=2">p.2</a>)<br>Estimate: $6.9 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/10329/A-02-22-01020.pdf#page=2">p.2</a>)<br>Refund recommended: $6.9 million (<a href="https://oig.hhs.gov/documents/audit/10329/A-02-22-01020.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/10329/A-02-22-01020.pdf#page=23">p.23</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-05</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 28 of 30</li><li>Embolism: 26 of 30</li><li>Sepsis: 14 of 30</li><li>Pressure ulcer: 11 of 30</li><li>Lung cancer: 24 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 29 of 30</li><li>Ovarian cancer: 29 of 30</li></ul>
@@ -695,7 +701,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">218 of 240 enrollee-years<br><span class=sub>90.8% · <a href="https://oig.hhs.gov/documents/audit/11315/A-06-21-02001.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $553,049 (<a href="https://oig.hhs.gov/documents/audit/11315/A-06-21-02001.pdf#page=2">p.2</a>)<br>Estimate: $10.5 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11315/A-06-21-02001.pdf#page=2">p.2</a>)<br>Refund recommended: $5.5 million (<a href="https://oig.hhs.gov/documents/audit/11315/A-06-21-02001.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11315/A-06-21-02001.pdf#page=22">p.22</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-05-10</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (8 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 29 of 30</li><li>Embolism: 28 of 30</li><li>Sepsis: 17 of 30</li><li>Lung cancer: 29 of 30</li><li>Breast cancer: 29 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 27 of 30</li></ul>
@@ -712,7 +718,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">247 of 271 enrollee-years<br><span class=sub>91.1% · <a href="https://oig.hhs.gov/documents/audit/11518/A-07-22-01207.pdf#page=12">p.12</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $769,195 (<a href="https://oig.hhs.gov/documents/audit/11518/A-07-22-01207.pdf#page=2">p.2</a>)<br>Estimate: $7 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11518/A-07-22-01207.pdf#page=2">p.2</a>)<br>Refund recommended: $7 million (<a href="https://oig.hhs.gov/documents/audit/11518/A-07-22-01207.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11518/A-07-22-01207.pdf#page=21">p.21</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (9 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 29 of 30</li><li>Lung cancer: 30 of 30</li><li>Breast cancer: 28 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 30 of 30</li><li>Sepsis: 27 of 30</li><li>Pressure ulcer: 14 of 31</li></ul>
@@ -729,7 +735,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">232 of 286 enrollee-years<br><span class=sub>81.1% · <a href="https://oig.hhs.gov/documents/audit/11522/A-03-22-00004.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $830,334 (<a href="https://oig.hhs.gov/documents/audit/11522/A-03-22-00004.pdf#page=2">p.2</a>)<br>Estimate: $4.3 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11522/A-03-22-00004.pdf#page=2">p.2</a>)<br>Refund recommended: $4.3 million (<a href="https://oig.hhs.gov/documents/audit/11522/A-03-22-00004.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11522/A-03-22-00004.pdf#page=24">p.24</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-13</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 29 of 30</li><li>Acute heart attack: 30 of 30</li><li>Embolism: 26 of 30</li><li>Sepsis: 15 of 30</li><li>Pressure ulcer: 11 of 30</li><li>Lung cancer: 23 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 30 of 30</li><li>Prostate cancer: 23 of 30</li><li>Ovarian cancer: 15 of 16</li></ul>
@@ -746,7 +752,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">252 of 300 enrollee-years<br><span class=sub>84.0% · <a href="https://oig.hhs.gov/documents/audit/11567/A-07-22-01208.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $828,010 (<a href="https://oig.hhs.gov/documents/audit/11567/A-07-22-01208.pdf#page=2">p.2</a>)<br>Estimate: $4.4 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11567/A-07-22-01208.pdf#page=2">p.2</a>)<br>Refund recommended: $4.4 million (<a href="https://oig.hhs.gov/documents/audit/11567/A-07-22-01208.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11567/A-07-22-01208.pdf#page=22">p.22</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 3</td>
+<td data-label="Recommendation status">Open Unimplemented: 3<br><span class=sub>OIG tracker: next update expected by 2027-04-14</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (10 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 30 of 30</li><li>Acute heart attack: 27 of 30</li><li>Embolism: 26 of 30</li><li>Lung cancer: 27 of 30</li><li>Breast cancer: 30 of 30</li><li>Colon cancer: 29 of 30</li><li>Prostate cancer: 26 of 30</li><li>Ovarian cancer: 28 of 30</li><li>Sepsis: 14 of 30</li><li>Pressure ulcer: 15 of 30</li></ul>
@@ -763,7 +769,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">97 of 100 enrollees<br><span class=sub>97.0% · <a href="https://oig.hhs.gov/documents/audit/11676/A-02-23-01020.pdf#page=8">p.8</a></span></td>
 <td class=money data-label="Money, as stated">Estimate: $461,958,186, point estimate (lower limit $442,231,839, 90% CI) (<a href="https://oig.hhs.gov/documents/audit/11676/A-02-23-01020.pdf#page=20">p.20</a>)<br>Refund recommended: none (the recommendation is to CMS: a procedure to prevent such overpayments) (<a href="https://oig.hhs.gov/documents/audit/11676/A-02-23-01020.pdf#page=13">p.13</a>)</td>
 <td data-label="Plan's response"><b>CMS: no position</b> (<a href="https://oig.hhs.gov/documents/audit/11676/A-02-23-01020.pdf#page=14">p.14</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 1</td>
+<td data-label="Recommendation status">Open Unimplemented: 1<br><span class=sub>OIG tracker: next update was due 2026-11-27</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (1 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 97 of 100</li></ul>
@@ -780,7 +786,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">178 of 220 enrollee-years<br><span class=sub>80.9% · <a href="https://oig.hhs.gov/documents/audit/11894/A-05-24-00010.pdf#page=23">p.23</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $669,237 (<a href="https://oig.hhs.gov/documents/audit/11894/A-05-24-00010.pdf#page=2">p.2</a>)<br>Estimate: $130.9 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11894/A-05-24-00010.pdf#page=2">p.2</a>)<br>Refund recommended: $130.9 million (<a href="https://oig.hhs.gov/documents/audit/11894/A-05-24-00010.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11894/A-05-24-00010.pdf#page=25">p.25</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-03-25</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (11 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 20 of 20</li><li>Acute heart attack: 19 of 20</li><li>Embolism: 16 of 20</li><li>Lung cancer: 18 of 20</li><li>Breast cancer: 19 of 20</li><li>Colon cancer: 19 of 20</li><li>Prostate cancer: 16 of 20</li><li>Ovarian cancer: 19 of 20</li><li>Sepsis: 13 of 20</li><li>Pressure ulcer: 9 of 20</li><li>Potentially mis-keyed diagnosis codes: 10 of 20</li></ul>
@@ -797,7 +803,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">183 of 250 enrollee-years<br><span class=sub>73.2% · <a href="https://oig.hhs.gov/documents/audit/11890/A-07-24-01214.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $722,280 (<a href="https://oig.hhs.gov/documents/audit/11890/A-07-24-01214.pdf#page=2">p.2</a>)<br>Estimate: $46.9 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11890/A-07-24-01214.pdf#page=2">p.2</a>)<br>Refund recommended: $46.9 million (<a href="https://oig.hhs.gov/documents/audit/11890/A-07-24-01214.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11890/A-07-24-01214.pdf#page=24">p.24</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-03-25</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (11 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 19 of 20</li><li>Acute heart attack: 19 of 20</li><li>Embolism: 16 of 20</li><li>Lung cancer: 15 of 20</li><li>Breast cancer: 20 of 20</li><li>Colon cancer: 20 of 20</li><li>Prostate cancer: 18 of 20</li><li>Ovarian cancer: 19 of 20</li><li>Sepsis: 6 of 20</li><li>Pressure ulcer: 9 of 20</li><li>Potentially mis-keyed diagnosis codes: 22 of 50</li></ul>
@@ -814,7 +820,7 @@ Open a row's details for its group mix, the plan's full response, and the quotes
 <td class=n data-label="Unsupported of sampled">172 of 230 enrollee-years<br><span class=sub>74.8% · <a href="https://oig.hhs.gov/documents/audit/11917/A-07-24-01215.pdf#page=13">p.13</a></span></td>
 <td class=money data-label="Money, as stated">Sample: $622,927 (<a href="https://oig.hhs.gov/documents/audit/11917/A-07-24-01215.pdf#page=2">p.2</a>)<br>Estimate: $24.4 million, lower limit of 90% CI (<a href="https://oig.hhs.gov/documents/audit/11917/A-07-24-01215.pdf#page=2">p.2</a>)<br>Refund recommended: $24.4 million (<a href="https://oig.hhs.gov/documents/audit/11917/A-07-24-01215.pdf#page=2">p.2</a>)</td>
 <td data-label="Plan's response"><b>disagreed in part</b> (<a href="https://oig.hhs.gov/documents/audit/11917/A-07-24-01215.pdf#page=24">p.24</a>)</td>
-<td data-label="Recommendation status">Open Unimplemented: 4</td>
+<td data-label="Recommendation status">Open Unimplemented: 4<br><span class=sub>OIG tracker: next update expected by 2027-04-15</span></td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix (11 groups), quotes and notes</summary>
 <ul class=mix><li>Acute stroke: 19 of 20</li><li>Acute heart attack: 17 of 20</li><li>Embolism: 15 of 20</li><li>Lung cancer: 18 of 20</li><li>Breast cancer: 18 of 20</li><li>Colon cancer: 18 of 20</li><li>Prostate cancer: 19 of 20</li><li>Ovarian cancer: 18 of 20</li><li>Sepsis: 7 of 20</li><li>Pressure ulcer: 5 of 20</li><li>Potentially mis-keyed diagnosis codes: 18 of 30</li></ul>
@@ -844,6 +850,44 @@ The toolkit says "diagnosis codes". The exact reconciliation shows its counts ar
 <h2 id="related">Related, not in the ledger</h2>
 <p>Read and excluded by the scope test (an Objective naming selected or high-risk codes <i>and</i> a sample drawn by high-risk group), and audits not yet issued:</p>
 <ul><li><a href="https://oig.hhs.gov/reports/all/2012/risk-adjustment-data-validation-of-payments-made-to-pacificare-of-texas-for-calendar-year-2007-contract-number-h4590/">A-06-09-00012</a> 05/30/2012: Risk Adjustment Data Validation of Payments Made to PacifiCare of Texas for Calendar Year 2007 (Contract Number H4590). <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2012/risk-adjustment-data-validation-of-payments-made-to-paramount-care-inc-for-calendar-year-2007-contract-number-h3653/">A-05-09-00044</a> 09/25/2012: Risk Adjustment Data Validation of Payments Made to Paramount Care, Inc., for Calendar Year 2007 (Contract Number H3653). <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2012/risk-adjustment-data-validation-of-payments-made-to-excellus-health-plan-inc-for-calendar-year-2007-contract-number-h3351/">A-02-09-01014</a> 10/05/2012: Risk Adjustment Data Validation of Payments Made to Excellus Health Plan, Inc., for Calendar Year 2007 (Contract Number H3351). <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2012/risk-adjustment-data-validation-of-payments-made-to-pacificare-of-california-for-calendar-year-2007-contract-number-h0543/">A-09-09-00045</a> 11/30/2012: Risk Adjustment Data Validation of Payments Made to PacifiCare of California for Calendar Year 2007 (Contract Number H0543). <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2013/cigna-healthcare-of-arizona-inc-contract-h0354-submitted-many-diagnoses-to-the-centers-for-medicare-medicaid-services-that-did-not-comply-with-federal-requirements-for-calendar-year-2007/">A-07-10-01082</a> 05/01/2013: CIGNA Healthcare of Arizona, Inc. (Contract H0354), Submitted Many Diagnoses to the Centers for Medicare &amp; Medicaid Services That Did Not Comply With Federal Requirements for Calendar Year 2007. <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2013/bravo-health-pennsylvania-inc-contract-h3949-submitted-many-diagnoses-to-the-centers-for-medicare-medicaid-services-that-did-not-comply-with-federal-requirements-for-calendar-year-2007/">A-03-09-00003</a> 09/17/2013: Bravo Health Pennsylvania, Inc. (Contract H3949), Submitted Many Diagnoses to the Centers for Medicare &amp; Medicaid Services That Did Not Comply With Federal Requirements for Calendar Year 2007. <span class=sub>related: Objective: whether &#x27;the diagnoses&#x27; submitted complied (no specific or high-risk codes named); random sample of beneficiaries, not split by high-risk group (risk-adjustment-validation design)</span></li><li><a href="https://oig.hhs.gov/reports/all/2020/incorrect-acute-stroke-diagnosis-codes-submitted-by-traditional-medicare-providers-resulted-in-millions-of-dollars-in-increased-payments-to-medicare-advantage-organizations/">A-07-17-01176</a> 09/16/2020: Incorrect Acute Stroke Diagnosis Codes Submitted by Traditional Medicare Providers Resulted in Millions of Dollars in Increased Payments to Medicare Advantage Organizations. <span class=sub>related: Objective: acute stroke codes submitted by physicians under traditional Medicare (fee-for-service), not codes submitted by an MA organization</span></li><li><a href="https://oig.hhs.gov/reports/all/2021/medicare-advantage-compliance-audit-of-diagnosis-codes-that-humana-inc-contract-h1036-submitted-to-cms/">A-07-16-01165</a> 04/19/2021: Medicare Advantage Compliance Audit of Diagnosis Codes That Humana, Inc., (Contract H1036) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-diagnosis-codes-that-scan-health-plan-contract-h5425-submitted-to-cms/">A-07-17-01169</a> 02/03/2022: Medicare Advantage Compliance Audit of Diagnosis Codes That SCAN Health Plan (Contract H5425) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-diagnosis-codes-that-cigna-healthspring-of-florida-inc-contract-h5410-submitted-to-cms/">A-03-18-00002</a> 08/19/2022: Medicare Advantage Compliance Audit of Diagnosis Codes That Cigna HealthSpring of Florida, Inc. (Contract H5410) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-diagnosis-codes-that-inter-valley-health-plan-inc-contract-h0545-submitted-to-cms/">A-05-18-00020</a> 09/26/2022: Medicare Advantage Compliance Audit of Diagnosis Codes That Inter Valley Health Plan, Inc. (Contract H0545), Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-diagnosis-codes-that-health-net-of-california-inc-contract-h0562-submitted-to-cms/">A-09-18-03007</a> 09/22/2023: Medicare Advantage Compliance Audit of Diagnosis Codes That Health Net of California, Inc. (Contract H0562) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-diagnosis-codes-that-careplus-health-plans-inc-contract-h1019-submitted-to-cms/">A-04-19-07082</a> 10/26/2023: Medicare Advantage Compliance Audit of Diagnosis Codes That CarePlus Health Plans, Inc. (Contract H1019) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2023/toolkit-to-help-decrease-improper-payments-in-medicare-advantage-through-the-identification-of-high-risk-diagnosis-codes/">A-07-23-01213</a> 12/14/2023: Toolkit: To Help Decrease Improper Payments in Medicare Advantage Through the Identification of High-Risk Diagnosis Codes. <span class=sub>reference: Toolkit: no sample of its own; the source of the known-answer figure</span></li><li><a href="https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-diagnosis-codes-that-mmm-healthcare-llc-contract-h4003-submitted-to-cms/">A-04-20-07090</a> 08/13/2024: Medicare Advantage Compliance Audit of Diagnosis Codes That MMM Healthcare, LLC, (Contract H4003) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li><a href="https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-diagnosis-codes-that-emblemhealth-contract-h3330-submitted-to-cms/">A-06-18-02001</a> 09/24/2024: Medicare Advantage Compliance Audit of Diagnosis Codes That EmblemHealth (Contract H3330) Submitted to CMS. <span class=sub>related: Objective: whether the plan &#x27;submitted diagnosis codes ... in accordance with Federal requirements&#x27; (no specific or high-risk codes named); sample of 200 enrollees with at least 1 HCC, stratified by payment, not by high-risk group</span></li><li>OEI-03-17-00471 : OEI evaluation of health risk assessments (named in PLAN.md). <span class=sub>related: OEI evaluation, different method (not an audit of diagnosis codes against medical records); not fetched</span></li><li>OEI-03-23-00380 : OEI evaluation of health risk assessments (named in PLAN.md). <span class=sub>related: OEI evaluation, different method; not fetched</span></li><li><a href="https://oig.hhs.gov/reports/work-plan/browse-work-plan-projects/srs-a-25-017/">A-06-24-05002</a> : (unpublished; work-plan series SRS-A-25-017, announced 2024-01-29). <span class=sub>not yet issued: active audit in the same series; no report yet</span></li><li><a href="https://oig.hhs.gov/reports/work-plan/browse-work-plan-projects/srs-a-25-017/">A-02-24-01019</a> : (unpublished; work-plan series SRS-A-25-017, announced 2024-09-11). <span class=sub>not yet issued: active audit in the same series; no report yet</span></li><li><a href="https://oig.hhs.gov/reports/work-plan/browse-work-plan-projects/srs-a-25-021/">OAS-25-04-152</a> : (unpublished; work-plan series SRS-A-25-021 nationwide high-risk codes, announced 2025-10-07). <span class=sub>not yet issued: active national audit; no report yet</span></li><li><a href="https://oig.hhs.gov/reports/work-plan/browse-work-plan-projects/series-compliance-audits-of-medicare-advantage-risk-adjustment-data-that-ma-organizations-submitted-to-cms/">OAS-26-04-139</a> : (unpublished; work-plan series SRS-A-27-004 &quot;Compliance Audits of Medicare Advantage Risk Adjustment Data That MA Organizations Submitted to CMS&quot;, announced 2026-12-10). <span class=sub>not yet issued: active audit in a new series (est. completion FY2029); no report yet</span></li></ul>
+
+<h2 id="next">Open questions and next steps</h2>
+<p>Each item below is here because it could produce something people other than the maintainer would use. An adversarial review
+on 2026-12-22 tested each one. Status is kept current with the weekly check.</p>
+<ol>
+<li><b>Error types within each group, across all audits.</b> For each group, each report says how many unsupported codes were
+a past condition coded as current (e.g. a history of stroke coded as an acute stroke), how many had no support in the records, and
+how many had records that could not be found. OIG's toolkit already names the code that should usually have been used. Summing these subtotals across the 41 single-plan reports, with a
+rule-based parser whose subtotals must add up to each group's unsupported count, would put numbers on OIG's explanation. It cannot show
+intent. <i>Users:</i> MA coding-compliance and chart-review staff; CMS and MedPAC analysts of coding guidance. <i>Cost:</i> about an hour, no
+language model. <i>Status:</i> planned.</li>
+<li><b>Why the recommendations stay open.</b> CMS, not OIG, decides whether an overpayment exists and recovers it. Plans can appeal
+(42 CFR 422.311, cited in 37 of the 42 reports). The 2023 rule allowing CMS to extrapolate audit findings was vacated by a federal court on
+2025-09-25 (N.D. Tex.); the government's appeal (5th Cir. No. 25-11293) was pending when last checked. OIG's tracker gives an
+expected-update date for each open recommendation, now shown in each row: the latest dates run from 2026-10-14 to 2027-05-10
+(2 of them had already passed on 2026-12-22). Every
+status change is recorded with its date in <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/blob/main/data/status_history.csv"><code>data/status_history.csv</code></a>
+(none yet). <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
+<li><b>CMS's response to the national stroke recommendation.</b> OIG recommended that CMS put in place a procedure to prevent
+overpayments when an acute-stroke code is submitted on a physician record and the enrollee has no acute-stroke diagnosis on a hospital
+record that year (A-02-23-01020, p.13). CMS took no position (p.14). The weekly check will show when OIG's tracker records CMS action.
+<i>Users:</i> policy staff. <i>Status:</i> running weekly.</li>
+<li><b>CMS's own audits of the same contracts.</b> CMS publishes a total overpayment for each contract it audited for payment years 2011–2015,
+and lists of the contracts it audited for 2018–2024. Most of this ledger's contracts appear in those files. The two programs sample
+differently: CMS takes random enrollees with any condition, while OIG takes codes it had already flagged as likely wrong. So a side-by-side
+comparison is context, not a comparison of error rates. The weekly check opens an issue when CMS posts new results. <i>Users:</i> researchers.
+<i>Status:</i> watching.</li>
+<li><b>What CMS actually collected.</b> Only CMS's records can say whether money was recovered on these 42 audits. A FOIA request is
+the route; it is slow and uncertain, and it has not been filed. <i>Users:</i> reporters, oversight staff. <i>Status:</i> not started.</li>
+</ol>
+<p class=sub>Considered and dropped after review:</p>
+<ul class=sub>
+<li>Audit-to-enforcement timelines: the 2026 False Claims Act settlements with Aetna and Independence Blue Cross concern other programs
+and years than OIG's audits.</li>
+<li>A language model to extract error types: the reports' wording is regular enough for rules.</li>
+<li>A collections base rate taken from a 2022 OIG review: that review covered other Medicare audits.</li>
+</ul>
+<p class=sub>Suggestions are welcome as <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/issues">issues</a>.</p>
 
 </main>
 <footer>Last checked against OIG's sources 2026-12-22; re-checked weekly by an automated job. Built from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:

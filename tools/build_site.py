@@ -163,7 +163,7 @@ def page(fname, title, desc, body):
 {SORT_JS if 'sortable' in body else ''}{FILTER_JS if 'id=filters' in body else ''}
 </body></html>
 """
-    (ROOT / fname).write_text(out, encoding="utf-8")
+    (ROOT / fname).write_text(out, encoding="utf-8", newline="\n")
 
 
 def excerpt(q):
@@ -217,6 +217,11 @@ for g in groups:
     d = bg.setdefault(g["norm"], {"s": 0, "u": 0, "r": set()})
     d["s"] += int(g["sampled"]); d["u"] += int(g["unsupported"]); d["r"].add(g["report_no"])
 tk_of = {m["normalized_group"]: m["toolkit_group"] for m in gmap}
+NU = {r["report_no"]: r.get("next_update", "") for r in rows("rec_status.csv")}
+nu_dates = sorted(v for v in NU.values() if v)
+nu_first, nu_last = (nu_dates[0], nu_dates[-1]) if nu_dates else ("—", "—")
+n_311 = sum(1 for a in audits if "422.311" in (ROOT / "sources" / f"{re.sub(r'[^A-Za-z0-9-]', '_', a['report_no'])}.txt").read_text(encoding="utf-8", errors="replace"))
+stk = ra[("s", "Acute stroke (OIG national audit, p.8)")]
 group_rows = sorted(bg.items(), key=lambda kv: -kv[1]["s"])
 
 # ------------------------------------------------------------------------------------------------- index
@@ -253,7 +258,7 @@ def audit_body(a):
 <td class=n data-label="Unsupported of sampled">{fmt(a['unsupported_total'])} of {fmt(a['sampled_total'])} {E(a['unit'])}s<br><span class=sub>{rate:.1f}% · {pdf_page(a, a['verified_by'])}</span></td>
 <td class=money data-label="Money, as stated">{'<br>'.join(money) or '—'}</td>
 <td data-label="Plan's response"><b>{E(a['plan_response'])}</b> ({pdf_page(a, a['plan_response_page'])})</td>
-<td data-label="Recommendation status">{E(a['rec_status'] or 'not shown')}</td>
+<td data-label="Recommendation status">{E(a['rec_status'] or 'not shown')}{('<br><span class=sub>OIG tracker: next update ' + ('was due ' if NU[a['report_no']] < CHECKED else 'expected by ') + NU[a['report_no']] + '</span>') if NU.get(a['report_no']) else ''}</td>
 </tr>
 <tr class=detail><td colspan=7><details><summary>Group mix ({len(gs)} groups), quotes and notes</summary>
 <ul class=mix>{gm}</ul>
@@ -296,17 +301,22 @@ def sth(label, cls="", sort=True):
 
 body = f"""
 <h1>Medicare Advantage diagnosis-audit ledger</h1>
-<p class=lede>Every HHS-OIG audit that tested Medicare Advantage organizations' high-risk diagnosis codes against medical
-records, in one table: how often the codes were unsupported, by high-risk group and by audit, what OIG recommended, and
-whether those recommendations are still open.</p>
+<p class=lede>A verified, quote-linked table of every HHS-OIG audit that tested Medicare Advantage organizations' high-risk
+diagnosis codes against medical records. It reproduces both of OIG's own cross-audit figures exactly and links every number to
+the PDF page it came from. It records what OIG's tracker shows about each recommendation since, so a reporter, compliance auditor
+or policy analyst can cite any figure here and check it.</p>
 
-<div class=box><b>Reconciled with OIG's own figure.</b> OIG's December 2023 toolkit (A-07-23-01213, p.3) gives one cross-audit
-figure: 8 high-risk groups, {fmt(tot_a['toolkit_unsupported'])} errors in {fmt(tot_a['toolkit_sampled'])} sampled codes "as of November 2023". Rebuilt from the
+<div class=box><b>Reconciled with both of OIG's own cross-audit figures.</b>
+<p style="margin:.4em 0"><b>1. Acute stroke, May 2026.</b> OIG's national audit (A-02-23-01020, p.8) says its {stk['ledger_reports']} single-plan reports issued by
+September 2025 found {fmt(stk['toolkit_unsupported'])} of {fmt(stk['toolkit_sampled'])} acute-stroke codes unsupported. The ledger's single-plan reports issued by
+2025-09-30 give {fmt(stk['ledger_unsupported'])} of {fmt(stk['ledger_sampled'])}, from {stk['ledger_reports']} reports: <b class={'ok' if stk['result'] == 'exact match' else 'warn'}>{E(stk['result'])}</b>.</p>
+<p style="margin:.4em 0"><b>2. Eight groups, December 2023.</b> OIG's toolkit (A-07-23-01213, p.3) gives
+8 high-risk groups, {fmt(tot_a['toolkit_unsupported'])} errors in {fmt(tot_a['toolkit_sampled'])} sampled codes "as of November 2023". Rebuilt from the
 individual reports issued by 2023-11-30 (filter a), the ledger reproduces it <b class=ok>exactly in all {exact_a} groups and in total</b>.
 Across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}, beside the toolkit's "approximately 70 percent".
 The second filter fixed in advance, payment years 2019 or earlier (filter b), <b class=warn>does not match</b>: it gives
 {fmt(tot_b['ledger_unsupported'])} of {fmt(tot_b['ledger_sampled'])}, because it admits {late_n} reports issued after November 2023; across all groups it gives
-{all_b['result'].split(' - ')[0]}, outside the 65–75% band. <a href="method.html#reconciliation">Both filters, with causes</a>.
+{all_b['result'].split(' - ')[0]}, outside the 65–75% band. <a href="method.html#reconciliation">Both filters, with causes</a>.</p>
 <details><summary>Show the 8 groups (filter a)</summary><div class=scroll><table><caption>Toolkit figure vs ledger, reports issued by 2023-11-30</caption>
 <thead><tr>{sth('Toolkit group', sort=False)}{sth('Toolkit', 'n', False)}{sth('Ledger', 'n', False)}{sth('Result', sort=False)}</tr></thead><tbody>{recon_rows}</tbody></table></div></details></div>
 
@@ -314,7 +324,8 @@ The second filter fixed in advance, payment years 2019 or earlier (filter b), <b
 <div class=stat><b>{N}</b><span>OIG audits in scope, issued {first} to {last} ({len(single)} single-plan, {len(nat)} national)</span></div>
 <div class=stat><b>{fmt(tot_u)} of {fmt(tot_s)}</b><span>sampled enrollee-years (or enrollees) whose high-risk codes the medical records did not support. Pooled; not an MA-wide error rate</span></div>
 <div class=stat><b>{rates[0]:.0f}%–{rates[-1]:.0f}%</b><span>range of the per-audit unsupported rates (median {med:.0f}%). Not comparable across plans: each audit tested a different mix of groups</span></div>
-<div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all show "Open" on OIG's report page (checked {CHECKED}); {closed_all} all closed; {blank_status} show no status</span></div>
+<div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all still show "Open" on OIG's report pages (checked {CHECKED}; {closed_all} all closed).
+"Open" does not mean money was not recovered: CMS decides any overpayment through its own audit and appeal process (<a href="#next">why</a>)</span></div>
 </div>
 
 <h2 id="groups">By high-risk group</h2>
@@ -363,6 +374,45 @@ The toolkit says "diagnosis codes". The exact reconciliation shows its counts ar
 <h2 id="related">Related, not in the ledger</h2>
 <p>Read and excluded by the scope test (an Objective naming selected or high-risk codes <i>and</i> a sample drawn by high-risk group), and audits not yet issued:</p>
 <ul>{''.join(f"<li>{('<a href=' + chr(34) + E(r['url']) + chr(34) + '>' + E(r['report_no']) + '</a>') if r['url'] else E(r['report_no'])} {E(r['issued'])}: {E(r['title'])}. <span class=sub>{E(r['decision'])}: {E(r['reason'])}</span></li>" for r in related)}</ul>
+"""
+body += f"""
+<h2 id="next">Open questions and next steps</h2>
+<p>Each item below is here because it could produce something people other than the maintainer would use. An adversarial review
+on 2026-12-22 tested each one. Status is kept current with the weekly check.</p>
+<ol>
+<li><b>Error types within each group, across all audits.</b> For each group, each report says how many unsupported codes were
+a past condition coded as current (e.g. a history of stroke coded as an acute stroke), how many had no support in the records, and
+how many had records that could not be found. OIG's toolkit already names the code that should usually have been used. Summing these subtotals across the 41 single-plan reports, with a
+rule-based parser whose subtotals must add up to each group's unsupported count, would put numbers on OIG's explanation. It cannot show
+intent. <i>Users:</i> MA coding-compliance and chart-review staff; CMS and MedPAC analysts of coding guidance. <i>Cost:</i> about an hour, no
+language model. <i>Status:</i> planned.</li>
+<li><b>Why the recommendations stay open.</b> CMS, not OIG, decides whether an overpayment exists and recovers it. Plans can appeal
+(42 CFR 422.311, cited in {n_311} of the {N} reports). The 2023 rule allowing CMS to extrapolate audit findings was vacated by a federal court on
+2025-09-25 (N.D. Tex.); the government's appeal (5th Cir. No. 25-11293) was pending when last checked. OIG's tracker gives an
+expected-update date for each open recommendation, now shown in each row: the latest dates run from {nu_first} to {nu_last}
+({sum(1 for v in NU.values() if v and v < CHECKED)} of them had already passed on {CHECKED}). Every
+status change is recorded with its date in <a href="{REPO}/blob/main/data/status_history.csv"><code>data/status_history.csv</code></a>
+(none yet). <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
+<li><b>CMS's response to the national stroke recommendation.</b> OIG recommended that CMS put in place a procedure to prevent
+overpayments when an acute-stroke code is submitted on a physician record and the enrollee has no acute-stroke diagnosis on a hospital
+record that year (A-02-23-01020, p.13). CMS took no position (p.14). The weekly check will show when OIG's tracker records CMS action.
+<i>Users:</i> policy staff. <i>Status:</i> running weekly.</li>
+<li><b>CMS's own audits of the same contracts.</b> CMS publishes a total overpayment for each contract it audited for payment years 2011–2015,
+and lists of the contracts it audited for 2018–2024. Most of this ledger's contracts appear in those files. The two programs sample
+differently: CMS takes random enrollees with any condition, while OIG takes codes it had already flagged as likely wrong. So a side-by-side
+comparison is context, not a comparison of error rates. The weekly check opens an issue when CMS posts new results. <i>Users:</i> researchers.
+<i>Status:</i> watching.</li>
+<li><b>What CMS actually collected.</b> Only CMS's records can say whether money was recovered on these 42 audits. A FOIA request is
+the route; it is slow and uncertain, and it has not been filed. <i>Users:</i> reporters, oversight staff. <i>Status:</i> not started.</li>
+</ol>
+<p class=sub>Considered and dropped after review:</p>
+<ul class=sub>
+<li>Audit-to-enforcement timelines: the 2026 False Claims Act settlements with Aetna and Independence Blue Cross concern other programs
+and years than OIG's audits.</li>
+<li>A language model to extract error types: the reports' wording is regular enough for rules.</li>
+<li>A collections base rate taken from a 2022 OIG review: that review covered other Medicare audits.</li>
+</ul>
+<p class=sub>Suggestions are welcome as <a href="{REPO}/issues">issues</a>.</p>
 """
 page("index.html", "MA diagnosis-audit ledger", f"{N} HHS-OIG audits of Medicare Advantage high-risk diagnosis codes in one table, reconciled exactly with OIG's own toolkit figure.", body)
 
@@ -431,6 +481,13 @@ checked against the PDF pages; all matched. Money is quoted exactly as stated, w
 <div class=scroll><table><caption>Toolkit figure vs ledger, filter (a): reports issued by 2023-11-30</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead><tbody>{recon_table('a')}</tbody></table></div>
 <h3>Filter (b): payment years all ≤ 2019</h3>
 <div class=scroll><table><caption>Toolkit figure vs ledger, filter (b): payment years all 2019 or earlier</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead><tbody>{recon_table('b')}</tbody></table></div>
+<h3>Second benchmark: OIG's stroke total (A-02-23-01020, p.8)</h3>
+<p>OIG's national stroke audit says that, as of September 2025, its 34 single-plan reports found 1,146 of 1,185 acute-stroke codes unsupported.
+The rule applied is OIG's own wording: single-plan reports issued on or before 2025-09-30, in the acute-stroke group. It was written down on 2026-12-22,
+after an adversarial review had already computed the match, so it was not fixed in advance the way filters (a) and (b) were.</p>
+<div class=scroll><table><caption>OIG's stroke figure vs ledger</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>OIG</th>
+<th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead>
+<tbody>{recon_table('s')}</tbody></table></div>
 <p>The toolkit's footnote 2 says its audits span payment years 2013–2019. The reports issued by 2023-11-30 cover 2013–2018 only.
 That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked {CHECKED}).</p>
 
@@ -450,7 +507,9 @@ reviews it in a pull request. On the 57 reports already classified by hand, the 
 reports, so it remains a proposal.</li>
 <li>A changed PDF, a new OIG toolkit, or a work-plan project marked completed but not found in the listing opens an issue for a person.</li>
 </ul>
-<p>Last check: {CHECKED}.</p>
+<p>The same job watches <a href="https://www.cms.gov/data-research/monitoring-programs/medicare-advantage-risk-adjustment-data-validation-radv-program/radv-documents-data">CMS's
+RADV documents page</a> and opens an issue when CMS posts a new file. A new results file matters most, because it would let readers set
+CMS's findings for the same contracts beside OIG's. Last check: {CHECKED}.</p>
 """
 page("method.html", "Method · MA diagnosis-audit ledger", "How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG's toolkit.", mbody)
 
@@ -464,6 +523,9 @@ issue at <a href="{REPO}/issues">{REPO.replace('https://', '')}/issues</a>.</p>
 <li><b>2026-12-22, update, no figure changed.</b> A later search found OIG work-plan series SRS-A-27-004 (announced 2026-12-10), with one
 active audit, OAS-26-04-139. It is added to "not yet issued". The About page now credits two earlier partial compilations by vendors.
 The page layout was revised after a design review.</li>
+<li><b>2026-12-22, wording corrected.</b> The README called OIG's 2023 toolkit "OIG's only cross-audit figure". OIG published a second one,
+in its May 2026 national stroke audit (A-02-23-01020, p.8): 1,146 of 1,185 acute-stroke codes across 34 reports. An adversarial review
+found it. The ledger reproduces it exactly, and both figures are now shown on the front page.</li>
 </ul>
 <h2>Found and fixed before publication ({PUBLISHED})</h2>
 <ul>
@@ -526,7 +588,8 @@ answer = f"""1. **{N} OIG audits** are in scope, issued {first} to {last}: {len(
 2. In those audits, the medical records did not support the sampled high-risk codes for **{fmt(tot_u)} of {fmt(tot_s)}**
    sampled enrollee-years (or enrollees). That pools very different samples, and it is **not** an MA-wide error rate: OIG
    chose these codes because data mining flagged them as likely wrong.
-3. **The ledger reproduces OIG's only cross-audit figure exactly.** The December 2023 toolkit (A-07-23-01213) gives
+3. **The ledger reproduces both of OIG's own cross-audit figures exactly.** OIG's May 2026 stroke audit counts
+   {fmt(stk['toolkit_unsupported'])} of {fmt(stk['toolkit_sampled'])} acute-stroke codes unsupported across its single-plan reports, and the ledger gives the same. The December 2023 toolkit (A-07-23-01213) gives
    **{fmt(tot_a['toolkit_unsupported'])} of {fmt(tot_a['toolkit_sampled'])}** for 8 groups "as of November 2023". Rebuilt from the reports issued by 2023-11-30, the ledger
    matches it in every group and in total; across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}.
 4. Per-audit rates run from {rates[0]:.0f}% to {rates[-1]:.0f}%. **They are not comparable across plans**, because each audit tested a
@@ -534,11 +597,11 @@ answer = f"""1. **{N} OIG audits** are in scope, issued {first} to {last}: {len(
 5. Money is quoted exactly as each report states it, with the page, and is **never added up**. On {CHECKED}, OIG's
    report pages showed every recommendation still "Open" for {open_all} of the {N} audits."""
 rd = ROOT / "README.md"
-rt = rd.read_text(encoding="utf-8")
+rt = rd.read_text(encoding="utf-8")                # universal newlines: any CRLF becomes LF on the way in
 rt = re.sub(r"(<!-- answer:start[^>]*-->\n).*?(<!-- answer:end -->)", lambda m: m.group(1) + answer + "\n" + m.group(2), rt, flags=re.S)
-rd.write_text(rt, encoding="utf-8")
+rd.write_text(rt, encoding="utf-8", newline="\n")
 
 # ------------------------------------------------------------------------------------------------- sitemap
 sm = "".join(f"<url><loc>{BASE}{'' if f == 'index.html' else f}</loc><lastmod>{CHANGED}</lastmod></url>" for f, _ in PAGES)
-(ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n', encoding="utf-8")
+(ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n', encoding="utf-8", newline="\n")
 print("wrote", ", ".join(f for f, _ in PAGES), "sitemap.xml")

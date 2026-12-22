@@ -184,6 +184,13 @@ def parse_rec_status(page_html):
     return "; ".join(f"{k}: {v}" for k, v in sorted(c.items()))
 
 
+def parse_rec_updates(page_html):
+    """The latest "Update expected on MM/DD/YYYY" date OIG's tracker shows for a report's open recommendations (ISO), or ""."""
+    t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page_html)))
+    ds = sorted(f"{y}-{m}-{d}" for m, d, y in re.findall(r"Update expected on (\d\d)/(\d\d)/(\d{4})", t))
+    return ds[-1] if ds else ""
+
+
 def rec_status(no):
     """Status lives in data/rec_status.csv, written by tools/monitor.py from a fresh read of each report page, so a
     rebuild never depends on a local cache. -> (status, date checked)."""

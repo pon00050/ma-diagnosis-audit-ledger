@@ -16,7 +16,8 @@ Site: https://pon00050.github.io/ma-diagnosis-audit-ledger/
 2. In those audits, the medical records did not support the sampled high-risk codes for **7,895 of 10,322**
    sampled enrollee-years (or enrollees). That pools very different samples, and it is **not** an MA-wide error rate: OIG
    chose these codes because data mining flagged them as likely wrong.
-3. **The ledger reproduces OIG's only cross-audit figure exactly.** The December 2023 toolkit (A-07-23-01213) gives
+3. **The ledger reproduces both of OIG's own cross-audit figures exactly.** OIG's May 2026 stroke audit counts
+   1,146 of 1,185 acute-stroke codes unsupported across its single-plan reports, and the ledger gives the same. The December 2023 toolkit (A-07-23-01213) gives
    **4,081 of 4,543** for 8 groups "as of November 2023". Rebuilt from the reports issued by 2023-11-30, the ledger
    matches it in every group and in total; across all groups in those reports the rate is 71.8%.
 4. Per-audit rates run from 34% to 97%. **They are not comparable across plans**, because each audit tested a

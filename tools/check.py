@@ -212,7 +212,7 @@ def release_files():
 
 def write_sums():
     lines = [f"{sha(ROOT / r)}  {r}" for r in release_files()]
-    (ROOT / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote SHA256SUMS: {len(lines)} files")
 
 
@@ -269,6 +269,18 @@ def reconcile(audits, groups, gmap):
                     "ledger_reports": len(inset), "diff_sampled": "", "diff_unsupported": "",
                     "result": f"{r:.1f}% - {'inside' if 65 <= r <= 75 else 'outside'} the 65-75% band",
                     "cause": "" if 65 <= r <= 75 else causes.get((fk, "ALL"), "NOT YET DIAGNOSED")})
+    # second benchmark: OIG's own stroke total across its single-plan reports (A-02-23-01020, p.8)
+    nmap = {m["group_as_written"].strip().lower(): m["normalized_group"] for m in gmap}
+    for b in rows("stroke_figure.csv") if (D / "stroke_figure.csv").exists() else []:
+        inset = {n for n, a in aud.items() if a["audit_type"] == "single-plan" and a["issued"] <= "2025-09-30"}
+        gs = [g for g in groups if g["report_no"] in inset and nmap.get(g["group_as_written"].strip().lower()) == "Acute stroke"]
+        s_, u_, n_ = sum(int(g["sampled"]) for g in gs), sum(int(g["unsupported"]) for g in gs), len({g["report_no"] for g in gs})
+        ok = (s_, u_, n_) == (int(b["sampled"]), int(b["unsupported"]), int(b["reports"]))
+        out.append({"cause_test": "", "filter": "s", "filter_rule": b["rule"], "toolkit_group": "Acute stroke (OIG national audit, p.8)",
+                    "toolkit_sampled": b["sampled"], "toolkit_unsupported": b["unsupported"], "ledger_sampled": s_,
+                    "ledger_unsupported": u_, "ledger_reports": n_, "diff_sampled": s_ - int(b["sampled"]),
+                    "diff_unsupported": u_ - int(b["unsupported"]), "result": "exact match" if ok else "mismatch",
+                    "cause": "" if ok else causes.get(("s", "Acute stroke"), "NOT YET DIAGNOSED")})
     with open(D / "reconciliation.csv", "w", newline="", encoding="utf-8") as f:
         cols = ["filter", "filter_rule", "toolkit_group", "toolkit_sampled", "toolkit_unsupported", "ledger_sampled",
                 "ledger_unsupported", "ledger_reports", "diff_sampled", "diff_unsupported", "result", "cause", "cause_test"]

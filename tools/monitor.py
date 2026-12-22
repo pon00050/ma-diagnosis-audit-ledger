@@ -21,7 +21,7 @@ import csv, datetime, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from fetch_index import BASE, get, head, parse_listing, last_page, listing_url   # noqa: E402
-from extract import parse_rec_status                                              # noqa: E402
+from extract import parse_rec_status, parse_rec_updates                           # noqa: E402
 
 D, OUT = ROOT / "data", ROOT / "cache" / "monitor"
 TODAY = datetime.date.today()
@@ -89,10 +89,11 @@ def check():
     # 2. recommendation status, read fresh from each report page; published automatically, with history
     audits = rows("audits.csv")
     st = {r["report_no"]: r for r in rows("rec_status.csv")}
-    new_st, changes, lost = {}, [], []
+    new_st, changes, lost, upd = {}, [], [], {}
     for a in audits:
         h, _ = get(a["page_url"], sub="pages", fresh=True)
         s = parse_rec_status(h)
+        upd[a["report_no"]] = parse_rec_updates(h) or st.get(a["report_no"], {}).get("next_update", "")
         old = st.get(a["report_no"], {}).get("rec_status", "")
         if old and not s:
             lost.append(a["report_no"])
@@ -109,8 +110,9 @@ def check():
         alerts.append({"key": f"status-unreadable-{no}", "title": f"Monitor: status unreadable for {no}",
                        "body": f"The recommendation status on {no}'s report page could not be read on {TODAY}. The last known status is kept."})
     write("rec_status.csv", [{"report_no": k, "rec_status": v,
-                              "checked": TODAY.isoformat() if k not in lost else st.get(k, {}).get("checked", "")}
-                             for k, v in new_st.items()], ["report_no", "rec_status", "checked"])
+                              "checked": TODAY.isoformat() if k not in lost else st.get(k, {}).get("checked", ""),
+                              "next_update": upd.get(k, "")}
+                             for k, v in new_st.items()], ["report_no", "rec_status", "checked", "next_update"])
     if changes:
         hist = rows("status_history.csv") + [{"date": TODAY.isoformat(), "report_no": n, "old_status": o, "new_status": s}
                                              for n, o, s in changes]
@@ -158,7 +160,7 @@ def check():
     for no in missing:
         alerts.append({"key": f"completed-not-listed-{no}", "title": f"Monitor: work-plan project {no} completed but not found",
                        "body": f"OIG's work plan marks {no} completed, but it is neither in the ledger nor in the listing since {since}. Find its report from OIG's own listing."})
-    (OUT / "new_reports.json").write_text(json.dumps(new, indent=1), encoding="utf-8")
+    (OUT / "new_reports.json").write_text(json.dumps(new, indent=1), encoding="utf-8", newline="\n")
     log.append(f"Listing {since} to {TODAY}: {len(recent)} CMS audits; {len(new)} new report(s) to review"
                + ("".join(f"\n  - {c['number']} ({c['issued']}): {c['title']}" for c in new)))
 
@@ -180,21 +182,56 @@ def check():
                        "body": f"{d} on {TODAY}. OIG may have revised the report; re-check its figures before replacing sources/."})
     log.append(f"PDF sizes: {len(audits) - nolen} compared, {len(drift)} changed, {nolen} without a size.")
 
+    # 6. CMS's own RADV audit files: a new file (above all, contract-level results for payment year 2018 onward) opens an
+    #    issue, because it would allow the first like-for-like comparison of the two federal audit programs
+    try:
+        cms_new = cms_radv_files()
+        for f in cms_new:
+            alerts.append({"key": f"cms-radv-{f['url']}", "title": f"Monitor: CMS posted RADV file: {f['title'][:90]}",
+                           "body": f"New on CMS's RADV documents page ({CMS_RADV}) on {TODAY}: [{f['title']}]({f['url']}).\n\n"
+                                   "If it holds contract-level results for a payment year that an OIG audit in this ledger also covers, "
+                                   "the two federal audits of the same contract-year can be compared (see the site's Open questions)."})
+        log.append(f"CMS RADV page: {len(cms_new)} new file(s) since the last run.")
+    except Exception as e:                              # CMS is a second source: its outage must not stop the OIG checks
+        alerts.append({"key": "cms-radv-unreadable", "title": "Monitor: CMS RADV page not readable",
+                       "body": f"{CMS_RADV} could not be read on {TODAY}: {e}"})
+        log.append(f"CMS RADV page: not readable ({e}).")
+
     prev_changed = last.get("content_changed", TODAY.isoformat())
     changed = bool(changes or added)
     rec = {"date": TODAY.isoformat(), "content_changed": TODAY.isoformat() if changed else prev_changed,
            "status_changes": len(changes), "workplan_added": added, "new_reports": len(new), "alerts": len(alerts)}
-    (D / "last_checked.json").write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
-    (OUT / "alerts.json").write_text(json.dumps(alerts, indent=1), encoding="utf-8")
-    (OUT / "summary.md").write_text(f"# Monitor run {TODAY}\n\n" + "\n".join(log) + f"\n\nAlerts: {len(alerts)}\n", encoding="utf-8")
+    (D / "last_checked.json").write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (OUT / "alerts.json").write_text(json.dumps(alerts, indent=1), encoding="utf-8", newline="\n")
+    (OUT / "summary.md").write_text(f"# Monitor run {TODAY}\n\n" + "\n".join(log) + f"\n\nAlerts: {len(alerts)}\n", encoding="utf-8", newline="\n")
     print("\n".join(log))
     print(f"alerts: {len(alerts)}")
+
+
+CMS_RADV = "https://www.cms.gov/data-research/monitoring-programs/medicare-advantage-risk-adjustment-data-validation-radv-program/radv-documents-data"
+
+
+def cms_radv_files():
+    """Every document link on CMS's RADV documents page, compared with data/cms_radv_files.csv. Returns the new ones and
+    rewrites the snapshot. A page that yields fewer than 10 links is treated as unreadable, never as 'nothing new'."""
+    import html as H
+    h, _ = get(CMS_RADV, sub="cms", fresh=True)
+    found = {}
+    for url, label in re.findall(r'<a[^>]+href="([^"]+\.(?:xlsx|pdf|zip|csv))"[^>]*>(.*?)</a>', h, re.S | re.I):
+        u = url if url.startswith("http") else "https://www.cms.gov" + url
+        found[u] = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", label))).strip()
+    if len(found) < 10:
+        raise RuntimeError(f"only {len(found)} document links found")
+    snap = D / "cms_radv_files.csv"
+    old = {r["url"] for r in csv.DictReader(open(snap, encoding="utf-8"))} if snap.exists() else set(found)
+    write("cms_radv_files.csv", [{"title": t, "url": u} for u, t in sorted(found.items(), key=lambda kv: kv[1])], ["title", "url"])
+    return [{"title": t, "url": u} for u, t in found.items() if u not in old]
 
 
 def fail(log, why):
     OUT.mkdir(parents=True, exist_ok=True)
     log.append("FAILED: " + why)
-    (OUT / "summary.md").write_text(f"# Monitor run {TODAY}: FAILED\n\n" + "\n".join(log) + "\n", encoding="utf-8")
+    (OUT / "summary.md").write_text(f"# Monitor run {TODAY}: FAILED\n\n" + "\n".join(log) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(log))
     sys.exit(1)
 
@@ -241,7 +278,8 @@ def ingest():
         sc = propose_scope(c["number"], c["title"])
         sc["issued"] = c["issued"]
         scope.append(sc)
-        status.append({"report_no": c["number"], "rec_status": parse_rec_status(h), "checked": TODAY.isoformat()})
+        status.append({"report_no": c["number"], "rec_status": parse_rec_status(h), "checked": TODAY.isoformat(),
+                       "next_update": parse_rec_updates(h)})
         if sc["decision"] != "in":
             related.append({"report_no": c["number"], "issued": c["issued"], "title": c["title"], "decision": "related",
                             "reason": sc["inclusion_reason"], "url": BASE + c["path"]})
@@ -249,7 +287,7 @@ def ingest():
     write("candidates.csv", cand, ["path", "title", "type", "number", "agency", "issued"])
     write("candidates_fetched.csv", fetched, ["path", "title", "type", "number", "agency", "issued", "pdf_url", "status"])
     write("scope.csv", scope, ["report_no", "issued", "title", "decision", "audit_type", "inclusion_reason"])
-    write("rec_status.csv", status, ["report_no", "rec_status", "checked"])
+    write("rec_status.csv", status, ["report_no", "rec_status", "checked", "next_update"])
     write("related.csv", related, ["report_no", "issued", "title", "decision", "reason", "url"])
 
 

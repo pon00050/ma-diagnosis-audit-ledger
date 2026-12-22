@@ -316,7 +316,7 @@ That difference is reported, not resolved. No later revision of the toolkit was 
 <p>Read from each report's own page on {BUILT} ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
 A status is not evidence that money was or was not recovered. {blank_status} reports show no status.</p>
 """
-page("method.html", "Method", "How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG's toolkit.", mbody)
+page("method.html", "Method · MA diagnosis-audit ledger", "How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG's toolkit.", mbody)
 
 # ------------------------------------------------------------------------------------------------- corrections
 cbody = f"""
@@ -340,7 +340,7 @@ was read by hand: the prose says 28 of 30, and the headline confirms it.</li>
 <li><b>The pre-registered null control failed as specified</b> (see <a href="method.html">method</a>, §1). It is kept as failed.</li>
 </ul>
 """
-page("corrections.html", "Corrections", "Corrections to the Medicare Advantage diagnosis-audit ledger, with dates and causes.", cbody)
+page("corrections.html", "Corrections · MA diagnosis-audit ledger", "Corrections to the Medicare Advantage diagnosis-audit ledger, with dates and causes.", cbody)
 
 # ------------------------------------------------------------------------------------------------- about
 abody = f"""
@@ -364,7 +364,7 @@ not an allegation of fraud.</p>
 and screen size, and a country derived from the IP address. It sets no cookies and does not store IP addresses. The counts are used only to see which
 pages are read.</p>
 """
-page("about.html", "About and disclosure", "Who made the Medicare Advantage diagnosis-audit ledger, how, and what the site records.", abody)
+page("about.html", "About and disclosure · MA diagnosis-audit ledger", "Who made the Medicare Advantage diagnosis-audit ledger, how, and what the site records.", abody)
 
 # ------------------------------------------------------------------------------------------------- sitemap
 sm = "".join(f"<url><loc>{BASE}{'' if f == 'index.html' else f}</loc><lastmod>{BUILT}</lastmod></url>" for f, _ in PAGES)

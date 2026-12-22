@@ -184,6 +184,38 @@ def parse_rec_status(page_html):
     return "; ".join(f"{k}: {v}" for k, v in sorted(c.items()))
 
 
+REC_RE = re.compile(r"(\d\d-A-\d\d-\d{3}\.\d\d) to (\w+) - (Open Unimplemented|Closed Implemented|Closed Unimplemented|Open|Closed)"
+                    r"(?: (Update expected on|Closed on) (\d\d)/(\d\d)/(\d{4}))? (.*?)(?= \d\d-A-\d\d-\d{3}\.\d\d to | View in Recommendation Tracker|$)")
+
+
+def rec_kind(text):
+    t = text.lower()
+    if "similar instances" in t or "instances of noncompliance" in t:      # checked before "refund": these also say refund
+        return "identify similar noncompliance"
+    if "did not review" in t or "not reviewed" in t:
+        return "review the enrollee-years OIG did not review"            # "determine, for the 212 enrollee-years ... refund"
+    if "compliance procedures" in t or "policies and procedures" in t or "compliance program" in t:
+        return "compliance procedures"                                    # these also say "identify areas"
+    if "refund" in t:
+        return "refund"
+    if t.startswith("we recommend that cms"):
+        return "CMS procedure"
+    return "other"
+
+
+def parse_recommendations(page_html):
+    """Each recommendation on a report page, with OIG's own ID: [{rec_id, to, status, date_kind, date, kind, text}]."""
+    t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page_html)))
+    out = []
+    for m in REC_RE.finditer(t):
+        rid, to, st, dk, mm, dd, yy, text = m.groups()
+        out.append({"rec_id": rid, "to": to, "status": st,
+                    "next_update": f"{yy}-{mm}-{dd}" if dk == "Update expected on" else "",
+                    "closed_on": f"{yy}-{mm}-{dd}" if dk == "Closed on" else "",
+                    "kind": rec_kind(text), "text": text.strip()})
+    return out
+
+
 def parse_rec_updates(page_html):
     """The latest "Update expected on MM/DD/YYYY" date OIG's tracker shows for a report's open recommendations (ISO), or ""."""
     t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page_html)))

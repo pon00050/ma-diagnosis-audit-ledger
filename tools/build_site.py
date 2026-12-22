@@ -224,6 +224,40 @@ nu_first, nu_last = (nu_dates[0], nu_dates[-1]) if nu_dates else ("—", "—")
 n_311 = sum(1 for a in audits if "422.311" in (ROOT / "sources" / f"{re.sub(r'[^A-Za-z0-9-]', '_', a['report_no'])}.txt").read_text(encoding="utf-8", errors="replace"))
 stk = ra[("s", "Acute stroke (OIG national audit, p.8)")]
 
+# why the acute-stroke codes were unsupported (data/error_types.csv, written by tools/error_types.py)
+ET = rows("error_types.csv")
+ET_BY = {}
+for r in ET:
+    ET_BY.setdefault(r["report_no"], []).append(r)
+ET_TOT = {}
+for r in ET:
+    ET_TOT[r["category"]] = ET_TOT.get(r["category"], 0) + int(r["count"])
+ET_N = sum(ET_TOT.values())
+ET_ORDER = ["past condition coded as current", "not supported by the records", "records not located", "a different HCC was supported",
+            "record not from an acceptable source", "other (wording not matched)", "reason not stated"]
+_shares = sorted(100 * sum(int(r["count"]) for r in v if r["category"] == "past condition coded as current") / sum(int(r["count"]) for r in v)
+                 for v in ET_BY.values())
+ET_MIN, ET_MAX = _shares[0], _shares[-1]
+ET_MED = (_shares[len(_shares) // 2] + _shares[(len(_shares) - 1) // 2]) / 2
+ET_FULL = sum(1 for v in ET_BY.values() if not any(r["category"] == "reason not stated" for r in v))
+
+
+def selection_page(no):
+    """First page after the front matter where the report describes choosing codes by data mining."""
+    pg = (ROOT / "sources" / f"{re.sub(r'[^A-Za-z0-9-]', '_', no)}.txt").read_text(encoding="utf-8", errors="replace").split("\f")
+    return next((i for i, t in enumerate(pg, 1) if i > 3 and "....." not in t and re.search(r"data mining", t, re.I)), "")
+
+
+SEL = {a["report_no"]: selection_page(a["report_no"]) for a in audits}
+RAW = "https://raw.githubusercontent.com/pon00050/ma-diagnosis-audit-ledger/main/"
+DATA_FILES = [("data/audits.csv", "one row per audit: counts, money as stated with page and quote, plan response, scope reason"),
+              ("data/groups.csv", "one row per audit and high-risk group: sampled, unsupported, PDF page"),
+              ("data/error_types.csv", "acute stroke: why codes were unsupported, per audit, with quote and page"),
+              ("data/recommendations.csv", "every OIG recommendation by its own ID: kind, status, expected update or closing date"),
+              ("data/recommendation_history.csv", "a dated row whenever a recommendation is first seen or changes"),
+              ("data/check_log.csv", "every weekly check, so an absent change means 'unchanged at each listed check'"),
+              ("data/reconciliation.csv", "the ledger against OIG's two cross-audit figures")]
+
 # the plain-language example on the front page quotes OIG; refuse to build if the quote is not on the cited page
 EX_NO, EX_PAGE = "A-02-23-01020", 8
 EX_QUOTE = "a diagnosis of history of stroke (which does not map to an HCC) typically should have been used"
@@ -272,6 +306,8 @@ def audit_body(a):
 <ul class=mix>{gm}</ul>
 <p><b>Response ({pdf_page(a, a['plan_response_page'])}):</b> <span class=q>“{E(excerpt(a['plan_response_quote']))}”</span></p>
 <ul>{''.join(quotes)}</ul>
+{('<p><b>Acute stroke, why unsupported:</b> ' + '; '.join(E(r['category']) + ' ' + r['count'] + ((' (' + pdf_page(a, r['page']) + ')') if r['page'] else '') for r in ET_BY.get(a['report_no'], [])) + '</p>') if ET_BY.get(a['report_no']) else ''}
+{('<p class=sub>How OIG chose the codes it tested: ' + pdf_page(a, SEL[a['report_no']]) + '.</p>') if SEL.get(a['report_no']) else ''}
 <p class=sub>Extracted: {E(a['extract_method'])}{'. ' + E('; '.join(notes)) if notes else ''}</p>
 </details></td></tr>
 </tbody>"""
@@ -342,12 +378,31 @@ The second filter fixed in advance, payment years 2019 or earlier (filter b), <b
 "Open" does not mean money was not recovered: CMS decides any overpayment through its own audit and appeal process (<a href="#next">why</a>)</span></div>
 </div>
 
+<div class=box><b>Data.</b> Every table here is a CSV file you can download and cite. Each figure carries its PDF page;
+<code>tools/check.py</code> re-verifies them.<ul style="margin:.3em 0 0">
+{''.join(f'<li><a href="{RAW}{f}">{f.split("/")[1]}</a>: {E(d)}</li>' for f, d in DATA_FILES)}</ul></div>
+
 <h2 id="groups">By high-risk group</h2>
 <p>All {N} audits pooled by group, ordered by sample size (click a column heading to re-sort). A group's rate pools audits of different
 plans and years; it describes OIG's samples, which OIG drew from codes that its data mining had already flagged as likely wrong.</p>
 <div class=scroll><table class=sortable><caption>Unsupported high-risk codes by group, all {N} audits pooled</caption>
 <thead><tr>{sth('High-risk group')}{sth('Audits', 'n')}{sth('Sampled', 'n')}{sth('Unsupported', 'n')}{sth('Rate', 'n')}{sth("In OIG toolkit's 8 groups")}</tr></thead>
 <tbody>{grp_html}</tbody></table></div>
+
+<h2 id="why-stroke">Why the acute-stroke codes were unsupported</h2>
+<p>Every report breaks down its unsupported acute-stroke codes in prose, e.g. "For 21 enrollee-years, the medical records indicated
+in each case that the individual had previously had a stroke". Summed across all {len(ET_BY)} audits that tested acute stroke
+({fmt(ET_N)} unsupported codes), by the wording of each finding:</p>
+<div class=scroll><table><caption>Reasons OIG states for unsupported acute-stroke codes, {len(ET_BY)} audits pooled</caption>
+<thead><tr><th scope=col>Reason, as OIG words it</th><th scope=col class=n>Codes</th><th scope=col class=n>Share</th></tr></thead><tbody>
+{''.join(f"<tr><th scope=row>{E(c)}</th><td class=n>{fmt(ET_TOT[c])}</td><td class=n><span class=bar aria-hidden=true style='--w:{100 * ET_TOT[c] / ET_N:.1f}%'></span>{100 * ET_TOT[c] / ET_N:.1f}%</td></tr>" for c in ET_ORDER if ET_TOT.get(c))}
+</tbody></table></div>
+<p><b>How consistently it can be measured:</b> in {ET_FULL} of {len(ET_BY)} audits the stated reasons add up exactly to the report's
+unsupported count, so nothing is left as "reason not stated". The share coded as a past stroke ranges from {ET_MIN:.0f}% to {ET_MAX:.0f}%
+across audits (median {ET_MED:.0f}%). Each audit's breakdown is in its row below.</p>
+<p class=sub>These are OIG's stated reasons, sorted by rules and not by judgment
+(<a href="{RAW}tools/error_types.py">tools/error_types.py</a>). "Not supported by the records" covers several kinds of finding, including
+insufficient documentation. A medical-record review cannot show intent. Other groups are not yet broken down.</p>
 
 <h2 id="audits">By audit</h2>
 <p>Sorted by issue date. It can be re-sorted by date, organization or payment years, but not by rate, because rates are not comparable
@@ -394,19 +449,23 @@ body += f"""
 <p>Each item below is here because it could produce something people other than the maintainer would use. An adversarial review
 on 2026-12-22 tested each one. Status is kept current with the weekly check.</p>
 <ol>
-<li><b>Error types within each group, across all audits.</b> For each group, each report says how many unsupported codes were
+<li><b>Error types within each group, across all audits.</b> <i>Done for acute stroke</i>
+(<a href="#why-stroke">above</a>): {100 * ET_TOT.get("past condition coded as current", 0) / ET_N:.0f}% of unsupported acute-stroke codes were a past stroke coded as current.
+<i>Next:</i> the other groups, with the same rules and the same sum check. For each group, each report says how many unsupported codes were
 a past condition coded as current (e.g. a history of stroke coded as an acute stroke), how many had no support in the records, and
 how many had records that could not be found. OIG's toolkit already names the code that should usually have been used. Summing these subtotals across the 41 single-plan reports, with a
 rule-based parser whose subtotals must add up to each group's unsupported count, would put numbers on OIG's explanation. It cannot show
 intent. <i>Users:</i> MA coding-compliance and chart-review staff; CMS and MedPAC analysts of coding guidance. <i>Cost:</i> about an hour, no
-language model. <i>Status:</i> planned.</li>
+language model. <i>Status:</i> done for acute stroke; other groups not started.</li>
 <li><b>Why the recommendations stay open.</b> CMS, not OIG, decides whether an overpayment exists and recovers it. Plans can appeal
 (42 CFR 422.311, cited in {n_311} of the {N} reports). The 2023 rule allowing CMS to extrapolate audit findings was vacated by a federal court on
 2025-09-25 (N.D. Tex.); the government's appeal (5th Cir. No. 25-11293) was pending when last checked. OIG's tracker gives an
 expected-update date for each open recommendation, now shown in each row: the latest dates run from {nu_first} to {nu_last}
-({sum(1 for v in NU.values() if v and v < CHECKED)} of them had already passed on {CHECKED}). Every
-status change is recorded with its date in <a href="{REPO}/blob/main/data/status_history.csv"><code>data/status_history.csv</code></a>
-(none yet). <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
+({sum(1 for v in NU.values() if v and v < CHECKED)} of them had already passed on {CHECKED}). Each recommendation is recorded by OIG's own ID (e.g. 24-A-07-044.01) in
+<a href="{RAW}data/recommendations.csv"><code>recommendations.csv</code></a>. Every change is recorded with its date in
+<a href="{RAW}data/recommendation_history.csv"><code>recommendation_history.csv</code></a>, and every weekly check in
+<a href="{RAW}data/check_log.csv"><code>check_log.csv</code></a>. Closed recommendations carry OIG's closing date. Only one audit's
+recommendations have closed so far, so how long recommendations stay open cannot yet be analysed. <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
 <li><b>CMS's response to the national stroke recommendation.</b> OIG recommended that CMS put in place a procedure to prevent
 overpayments when an acute-stroke code is submitted on a physician record and the enrollee has no acute-stroke diagnosis on a hospital
 record that year (A-02-23-01020, p.13). CMS took no position (p.14). The weekly check will show when OIG's tracker records CMS action.

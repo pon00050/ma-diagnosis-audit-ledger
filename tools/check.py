@@ -17,7 +17,8 @@ HARD checks (any failure exits non-zero):
   5. every group name in data/groups.csv appears in data/group_map.csv;
   6. every file listed in SHA256SUMS matches, when SHA256SUMS exists;
   7. the headline numbers in README.md equal the numbers recomputed from data/audits.csv;
-  8. no published authored file carries a local path or a personal mail address.
+  8. no published authored file carries a local path or a personal mail address;
+  9. the acute-stroke error types (data/error_types.csv) add up to each report's unsupported count, quotes on their pages.
 
 RECONCILIATION (always exits 0): the toolkit's "Errors in High-Risk Groups as of November 2023" figure is compared
 with the ledger under two filters fixed in advance (PLAN.md, change 3):
@@ -169,6 +170,30 @@ def step_release_sums():
     check(not bad, "every file in SHA256SUMS matches", str(bad[:5]))
 
 
+def step_error_types(audits, groups, gmap):
+    print("[9] acute-stroke error types: categories + reason not stated = unsupported, quotes on their pages")
+    if not (D / "error_types.csv").exists():
+        check(False, "data/error_types.csv exists (run tools/error_types.py)")
+        return
+    et = rows("error_types.csv")
+    nmap = {m["group_as_written"].strip().lower(): m["normalized_group"] for m in gmap}
+    want = {g["report_no"]: int(g["unsupported"]) for g in groups if nmap[g["group_as_written"].strip().lower()] == "Acute stroke"}
+    got = {}
+    for r in et:
+        got[r["report_no"]] = got.get(r["report_no"], 0) + int(r["count"])
+    bad = [f"{n}: {got.get(n)} vs {u}" for n, u in want.items() if got.get(n) != u]
+    check(not bad and set(got) == set(want), f"{len(want)} reports: error-type counts add up to each report's unsupported acute-stroke count", "; ".join(bad[:5]))
+    check(all(int(r["count"]) > 0 for r in et), "no zero or negative error-type count")
+    miss = []
+    for r in et:
+        if r["category"] == "reason not stated":
+            continue
+        pg = pages(S / f"{safe(r['report_no'])}.txt")
+        if not r["page"].isdigit() or norm(r["quote"])[:60] not in norm(pg[int(r["page"]) - 1]):
+            miss.append(f"{r['report_no']} p.{r['page']}")
+    check(not miss, "every error-type quote is found on its cited page", "; ".join(miss[:5]))
+
+
 def step_hygiene():
     print("[8] path and mail hygiene in authored files")
     pat = re.compile(r"([A-Za-z]:[\\/]Users|/c/Users|[\w.+-]+@(?:gmail|outlook|yahoo)\.com)", re.I)
@@ -309,6 +334,7 @@ if __name__ == "__main__":
     step_release_sums()
     step_readme(audits)
     step_hygiene()
+    step_error_types(audits, groups, gmap)
     reconcile(audits, groups, gmap)
     print()
     if FAIL:

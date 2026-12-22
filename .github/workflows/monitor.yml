@@ -37,6 +37,7 @@ jobs:
         run: |
           set -e
           python -I -B -X utf8 tools/extract.py run
+          python -I -B -X utf8 tools/error_types.py
           python -I -B -X utf8 tools/check.py > /dev/null || true      # writes data/reconciliation.csv
           python -I -B -X utf8 tools/build_site.py
           python -I -B -X utf8 tools/check.py --sums
@@ -62,6 +63,7 @@ jobs:
           git checkout -q -b "$b"
           python -I -B -X utf8 tools/monitor.py ingest
           python -I -B -X utf8 tools/extract.py run
+          python -I -B -X utf8 tools/error_types.py
           python -I -B -X utf8 tools/fetch_pdfs.py manifest
           python -I -B -X utf8 tools/check.py > /dev/null || true
           python -I -B -X utf8 tools/build_site.py

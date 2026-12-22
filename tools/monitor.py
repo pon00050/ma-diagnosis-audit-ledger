@@ -21,7 +21,7 @@ import csv, datetime, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from fetch_index import BASE, get, head, parse_listing, last_page, listing_url   # noqa: E402
-from extract import parse_rec_status, parse_rec_updates                           # noqa: E402
+from extract import parse_rec_status, parse_rec_updates, parse_recommendations   # noqa: E402
 
 D, OUT = ROOT / "data", ROOT / "cache" / "monitor"
 TODAY = datetime.date.today()
@@ -89,10 +89,11 @@ def check():
     # 2. recommendation status, read fresh from each report page; published automatically, with history
     audits = rows("audits.csv")
     st = {r["report_no"]: r for r in rows("rec_status.csv")}
-    new_st, changes, lost, upd = {}, [], [], {}
+    new_st, changes, lost, upd, recs = {}, [], [], {}, []
     for a in audits:
         h, _ = get(a["page_url"], sub="pages", fresh=True)
         s = parse_rec_status(h)
+        recs += [{"report_no": a["report_no"], **r} for r in parse_recommendations(h)]
         upd[a["report_no"]] = parse_rec_updates(h) or st.get(a["report_no"], {}).get("next_update", "")
         old = st.get(a["report_no"], {}).get("rec_status", "")
         if old and not s:
@@ -113,6 +114,8 @@ def check():
                               "checked": TODAY.isoformat() if k not in lost else st.get(k, {}).get("checked", ""),
                               "next_update": upd.get(k, "")}
                              for k, v in new_st.items()], ["report_no", "rec_status", "checked", "next_update"])
+    rec_changes = record_recommendations(recs, {a["report_no"] for a in audits} - set(lost))
+    log.append(f"Recommendations: {len(recs)} read by OIG ID; {rec_changes} changed status or dates.")
     if changes:
         hist = rows("status_history.csv") + [{"date": TODAY.isoformat(), "report_no": n, "old_status": o, "new_status": s}
                                              for n, o, s in changes]
@@ -206,6 +209,37 @@ def check():
     (OUT / "summary.md").write_text(f"# Monitor run {TODAY}\n\n" + "\n".join(log) + f"\n\nAlerts: {len(alerts)}\n", encoding="utf-8", newline="\n")
     print("\n".join(log))
     print(f"alerts: {len(alerts)}")
+
+
+REC_FIELDS = ["report_no", "rec_id", "to", "kind", "status", "next_update", "closed_on", "first_seen", "checked", "text"]
+HIST_FIELDS = ["date", "rec_id", "report_no", "status", "next_update", "closed_on"]
+
+
+def record_recommendations(recs, readable):
+    """data/recommendations.csv: every recommendation by OIG's own ID, as of this check.
+    data/recommendation_history.csv: one row the first time an ID is seen and one each time its status or dates change.
+    data/check_log.csv: one row per run, so 'no row in the history' can be read as 'unchanged at every listed check'.
+    Reports whose page could not be read keep their previous rows. -> number of IDs whose status or dates changed."""
+    old = {r["rec_id"]: r for r in rows("recommendations.csv")} if (D / "recommendations.csv").exists() else {}
+    hist = rows("recommendation_history.csv") if (D / "recommendation_history.csv").exists() else []
+    cur, changed = {}, 0
+    for r in recs:
+        o = old.get(r["rec_id"])
+        cur[r["rec_id"]] = {**r, "first_seen": o["first_seen"] if o else TODAY.isoformat(), "checked": TODAY.isoformat()}
+        key = (r["status"], r["next_update"], r["closed_on"])
+        if not o or key != (o["status"], o["next_update"], o["closed_on"]):
+            hist.append({"date": TODAY.isoformat(), "rec_id": r["rec_id"], "report_no": r["report_no"],
+                         "status": r["status"], "next_update": r["next_update"], "closed_on": r["closed_on"]})
+            changed += bool(o)
+    for rid, o in old.items():                         # unreadable this week: keep, do not drop
+        if rid not in cur and o["report_no"] not in readable:
+            cur[rid] = o
+    write("recommendations.csv", sorted(cur.values(), key=lambda r: r["rec_id"]), REC_FIELDS)
+    write("recommendation_history.csv", hist, HIST_FIELDS)
+    log_rows = rows("check_log.csv") if (D / "check_log.csv").exists() else []
+    log_rows.append({"date": TODAY.isoformat(), "reports_read": len(readable), "recommendations": len(recs), "changed": changed})
+    write("check_log.csv", log_rows, ["date", "reports_read", "recommendations", "changed"])
+    return changed
 
 
 CMS_RADV = "https://www.cms.gov/data-research/monitoring-programs/medicare-advantage-risk-adjustment-data-validation-radv-program/radv-documents-data"

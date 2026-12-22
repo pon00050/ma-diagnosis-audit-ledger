@@ -64,6 +64,7 @@ p,li{max-width:72ch} a{color:var(--accent)}
 .stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
 .stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
 .box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
+.example{border-left:4px solid var(--muted);padding:6px 14px;margin:16px 0}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
 .scroll.tall{max-height:80vh;overflow:auto}
 table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
@@ -222,6 +223,13 @@ nu_dates = sorted(v for v in NU.values() if v)
 nu_first, nu_last = (nu_dates[0], nu_dates[-1]) if nu_dates else ("—", "—")
 n_311 = sum(1 for a in audits if "422.311" in (ROOT / "sources" / f"{re.sub(r'[^A-Za-z0-9-]', '_', a['report_no'])}.txt").read_text(encoding="utf-8", errors="replace"))
 stk = ra[("s", "Acute stroke (OIG national audit, p.8)")]
+
+# the plain-language example on the front page quotes OIG; refuse to build if the quote is not on the cited page
+EX_NO, EX_PAGE = "A-02-23-01020", 8
+EX_QUOTE = "a diagnosis of history of stroke (which does not map to an HCC) typically should have been used"
+_ex_text = (ROOT / "sources" / f"{EX_NO}.txt").read_text(encoding="utf-8", errors="replace").split("\f")[EX_PAGE - 1]
+assert EX_QUOTE in re.sub(r"\s+", " ", _ex_text.replace("’", "'")), f"example quote not found on {EX_NO} p.{EX_PAGE}"
+ex_pdf = next(a["pdf_url"] for a in audits if a["report_no"] == EX_NO)
 group_rows = sorted(bg.items(), key=lambda kv: -kv[1]["s"])
 
 # ------------------------------------------------------------------------------------------------- index
@@ -305,6 +313,12 @@ body = f"""
 diagnosis codes against medical records. It reproduces both of OIG's own cross-audit figures exactly and links every number to
 the PDF page it came from. It records what OIG's tracker shows about each recommendation since, so a reporter, compliance auditor
 or policy analyst can cite any figure here and check it.</p>
+
+<div class=example><b>What an unsupported code looks like.</b> For example, a patient's records show a stroke in the past, but the
+plan submits a code for an <i>acute</i> (current) stroke. An acute-stroke code raises Medicare's risk-adjusted payment for that patient;
+a code for a past stroke does not. OIG's audits target this pattern: an acute-stroke code on a doctor's record with no hospital stay
+for a stroke, where, in OIG's words, "{EX_QUOTE}" (<a href="{E(ex_pdf)}#page={EX_PAGE}">{EX_NO}, p.{EX_PAGE}</a>). A finding means
+the medical record did not support the code; it says nothing about intent.</div>
 
 <div class=box><b>Reconciled with both of OIG's own cross-audit figures.</b>
 <p style="margin:.4em 0"><b>1. Acute stroke, May 2026.</b> OIG's national audit (A-02-23-01020, p.8) says its {stk['ledger_reports']} single-plan reports issued by

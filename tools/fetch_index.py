@@ -21,13 +21,14 @@ UA = "ma-diagnosis-audit-ledger/1.0 (public-interest research; https://github.co
 _last = [0.0]
 
 
-def get(url, sub="index", binary=False):
-    """Fetch url once, ever: cached by sha256 of the URL. Returns (bytes or str, from_cache)."""
+def get(url, sub="index", binary=False, fresh=False):
+    """Fetch url once, ever: cached by sha256 of the URL. Returns (bytes or str, from_cache).
+    fresh=True always refetches (and refreshes the cache): tools/monitor.py needs today's page, not the first one seen."""
     key = hashlib.sha256(url.encode()).hexdigest()[:24]
     d = CACHE / sub
     d.mkdir(parents=True, exist_ok=True)
     p = d / (key + (".bin" if binary else ".html"))
-    if p.exists():
+    if p.exists() and not fresh:
         b = p.read_bytes()
         return (b if binary else b.decode("utf-8", "replace")), True
     wait = 1.0 - (time.time() - _last[0])
@@ -49,6 +50,21 @@ def get(url, sub="index", binary=False):
     p.write_bytes(b)
     (d / (key + ".url")).write_text(url, encoding="utf-8")
     return (b if binary else b.decode("utf-8", "replace")), False
+
+
+def head(url):
+    """HTTP HEAD, same politeness rules: -> (status, headers dict)."""
+    wait = 1.0 - (time.time() - _last[0])
+    if wait > 0:
+        time.sleep(wait)
+    req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status, dict(r.headers)
+    except urllib.error.HTTPError as e:
+        return e.code, {}
+    finally:
+        _last[0] = time.time()
 
 
 CARD = re.compile(r'<li class="usa-card.*?</li>', re.S)

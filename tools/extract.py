@@ -171,21 +171,29 @@ def money_quote(pg, pat):
     return "", "", ""
 
 
-def rec_status(path):
-    """Per-recommendation status as shown on the report's own landing page (cached)."""
-    from hashlib import sha256
-    url = "https://oig.hhs.gov" + path
-    f = P / (sha256(url.encode()).hexdigest()[:24] + ".html")
-    if not f.exists():
-        return ""
-    t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", f.read_text(encoding="utf-8", errors="replace"))))
-    st = re.findall(r"\d\d-A-\d\d-\d{3}\.\d\d to CMS - (Open Unimplemented|Closed Implemented|Closed Unimplemented|Open|Closed[A-Za-z ]*?)(?= Update| We| Closed| [A-Z]|$)", t)
-    if not st:
-        return ""
+STATUS_RE = re.compile(r"\d\d-A-\d\d-\d{3}\.\d\d to CMS - (Open Unimplemented|Closed Implemented|Closed Unimplemented|Open|"
+                       r"Closed[A-Za-z ]*?)(?= Update| We| Closed| [A-Z]|$)")
+
+
+def parse_rec_status(page_html):
+    """Per-recommendation status as OIG's report page shows it ("Recommendation Details"), counted by status."""
+    t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page_html)))
     c = {}
-    for s in st:
-        c[s] = c.get(s, 0) + 1
+    for s_ in STATUS_RE.findall(t):
+        c[s_] = c.get(s_, 0) + 1
     return "; ".join(f"{k}: {v}" for k, v in sorted(c.items()))
+
+
+def rec_status(no):
+    """Status lives in data/rec_status.csv, written by tools/monitor.py from a fresh read of each report page, so a
+    rebuild never depends on a local cache. -> (status, date checked)."""
+    f = D / "rec_status.csv"
+    if not f.exists():
+        return "", ""
+    for r in csv.DictReader(open(f, encoding="utf-8")):
+        if r["report_no"] == no:
+            return r["rec_status"], r["checked"]
+    return "", ""
 
 
 def payment_years(t):
@@ -225,7 +233,7 @@ def build(no, meta, scope):
                pdf_url=meta["pdf_url"], organization=organization(meta["title"]) or scope.get("organization", ""),
                contracts=";".join(sorted(set(re.findall(r"\b([HR]\d{4})\b", meta["title"] + " " + t[:6000])))),
                payment_years=payment_years(t), audit_type=scope["audit_type"], inclusion_reason=scope["inclusion_reason"],
-               rec_status=rec_status(meta["path"]), rec_status_checked="2026-12-22")
+               rec_status=rec_status(no)[0], rec_status_checked=rec_status(no)[1])
     hl = headline(pg)
     problems = []
     if hl:

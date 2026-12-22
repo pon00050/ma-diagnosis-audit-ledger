@@ -6,14 +6,17 @@ except prose; every number is read from data/*.csv at build time.
 
 Run tools/check.py first: it writes data/reconciliation.csv, which the pages show.
 """
-import csv, html, pathlib, re
+import csv, html, json, pathlib, re
 from collections import OrderedDict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 BASE = "https://pon00050.github.io/ma-diagnosis-audit-ledger/"
 REPO = "https://github.com/pon00050/ma-diagnosis-audit-ledger"
-BUILT = "2026-12-22"
+PUBLISHED = "2026-12-22"
+_lc = json.loads((D / "last_checked.json").read_text(encoding="utf-8")) if (D / "last_checked.json").exists() else {}
+CHECKED = _lc.get("date", PUBLISHED)              # last run of tools/monitor.py against OIG's sources
+CHANGED = _lc.get("content_changed", PUBLISHED)   # last date the published content changed (sitemap lastmod)
 E = html.escape
 
 
@@ -155,7 +158,7 @@ def page(fname, title, desc, body):
 <main>
 {body}
 </main>
-<footer>Built {BUILT} from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<footer>Last checked against OIG's sources {CHECKED}; re-checked weekly by an automated job. Built from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
 <code>python -I -B -X utf8 tools/check.py</code> in the <a href="{REPO}">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
 {SORT_JS if 'sortable' in body else ''}{FILTER_JS if 'id=filters' in body else ''}
 </body></html>
@@ -311,7 +314,7 @@ The second filter fixed in advance, payment years 2019 or earlier (filter b), <b
 <div class=stat><b>{N}</b><span>OIG audits in scope, issued {first} to {last} ({len(single)} single-plan, {len(nat)} national)</span></div>
 <div class=stat><b>{fmt(tot_u)} of {fmt(tot_s)}</b><span>sampled enrollee-years (or enrollees) whose high-risk codes the medical records did not support. Pooled; not an MA-wide error rate</span></div>
 <div class=stat><b>{rates[0]:.0f}%–{rates[-1]:.0f}%</b><span>range of the per-audit unsupported rates (median {med:.0f}%). Not comparable across plans: each audit tested a different mix of groups</span></div>
-<div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all show "Open" on OIG's report page (checked {BUILT}); {closed_all} all closed; {blank_status} show no status</span></div>
+<div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all show "Open" on OIG's report page (checked {CHECKED}); {closed_all} all closed; {blank_status} show no status</span></div>
 </div>
 
 <h2 id="groups">By high-risk group</h2>
@@ -429,11 +432,25 @@ checked against the PDF pages; all matched. Money is quoted exactly as stated, w
 <h3>Filter (b): payment years all ≤ 2019</h3>
 <div class=scroll><table><caption>Toolkit figure vs ledger, filter (b): payment years all 2019 or earlier</caption><thead><tr><th scope=col>Group</th><th scope=col class=n>Toolkit</th><th scope=col class=n>Ledger</th><th scope=col class=n>Reports</th><th scope=col>Result</th><th scope=col>Cause</th></tr></thead><tbody>{recon_table('b')}</tbody></table></div>
 <p>The toolkit's footnote 2 says its audits span payment years 2013–2019. The reports issued by 2023-11-30 cover 2013–2018 only.
-That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked {BUILT}).</p>
+That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked {CHECKED}).</p>
 
 <h2>6. Recommendation status</h2>
-<p>Read from each report's own page on {BUILT} ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
+<p>Read from each report's own page, most recently on {CHECKED} ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
 A status is not evidence that money was or was not recovered. {blank_status} reports show no status.</p>
+
+<h2 id="kept-current">7. Kept current</h2>
+<p>A job on GitHub re-reads OIG's own sources every week (<code>tools/monitor.py</code>). Each run first repeats a known-answer control
+(MediGold must appear in the listing for its issue date) and a null control (a 2030 date range must return nothing). If either fails,
+the run changes nothing and alerts the maintainer.</p>
+<ul>
+<li>Changes to recommendation status, new active audits in OIG's work plan and the "last checked" date are published automatically, and
+only if every hard check passes. Status changes are kept with their dates in <a href="{REPO}/blob/main/data/status_history.csv"><code>data/status_history.csv</code></a>.</li>
+<li>A newly issued report is downloaded and extracted by rule, and given a <i>proposed</i> scope decision. It is published only after a person
+reviews it in a pull request. On the 57 reports already classified by hand, the proposer agrees with every decision, but it was tuned on those
+reports, so it remains a proposal.</li>
+<li>A changed PDF, a new OIG toolkit, or a work-plan project marked completed but not found in the listing opens an issue for a person.</li>
+</ul>
+<p>Last check: {CHECKED}.</p>
 """
 page("method.html", "Method · MA diagnosis-audit ledger", "How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG's toolkit.", mbody)
 
@@ -448,7 +465,7 @@ issue at <a href="{REPO}/issues">{REPO.replace('https://', '')}/issues</a>.</p>
 active audit, OAS-26-04-139. It is added to "not yet issued". The About page now credits two earlier partial compilations by vendors.
 The page layout was revised after a design review.</li>
 </ul>
-<h2>Found and fixed before publication ({BUILT})</h2>
+<h2>Found and fixed before publication ({PUBLISHED})</h2>
 <ul>
 <li><b>A group name carried footnote text.</b> In WellCare (A-04-19-07084) a footnote prints between table rows, and the parser read it
 into the next group's name. <code>check.py</code> failed on the unmapped name. Before the fix, the toolkit reconciliation was short by
@@ -502,7 +519,26 @@ pages are read.</p>
 """
 page("about.html", "About and disclosure · MA diagnosis-audit ledger", "Who made the Medicare Advantage diagnosis-audit ledger, how, and what the site records.", abody)
 
+# ------------------------------------------------------------------------------------------------- README answer block
+answer = f"""1. **{N} OIG audits** are in scope, issued {first} to {last}: {len(single)} of single plans and {len(nat)} national audit(s)
+   of acute stroke codes. They were found by paging OIG's own report listing in full, never by search, and new ones are
+   picked up by a weekly job (see "Kept current automatically").
+2. In those audits, the medical records did not support the sampled high-risk codes for **{fmt(tot_u)} of {fmt(tot_s)}**
+   sampled enrollee-years (or enrollees). That pools very different samples, and it is **not** an MA-wide error rate: OIG
+   chose these codes because data mining flagged them as likely wrong.
+3. **The ledger reproduces OIG's only cross-audit figure exactly.** The December 2023 toolkit (A-07-23-01213) gives
+   **{fmt(tot_a['toolkit_unsupported'])} of {fmt(tot_a['toolkit_sampled'])}** for 8 groups "as of November 2023". Rebuilt from the reports issued by 2023-11-30, the ledger
+   matches it in every group and in total; across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}.
+4. Per-audit rates run from {rates[0]:.0f}% to {rates[-1]:.0f}%. **They are not comparable across plans**, because each audit tested a
+   different mix of groups.
+5. Money is quoted exactly as each report states it, with the page, and is **never added up**. On {CHECKED}, OIG's
+   report pages showed every recommendation still "Open" for {open_all} of the {N} audits."""
+rd = ROOT / "README.md"
+rt = rd.read_text(encoding="utf-8")
+rt = re.sub(r"(<!-- answer:start[^>]*-->\n).*?(<!-- answer:end -->)", lambda m: m.group(1) + answer + "\n" + m.group(2), rt, flags=re.S)
+rd.write_text(rt, encoding="utf-8")
+
 # ------------------------------------------------------------------------------------------------- sitemap
-sm = "".join(f"<url><loc>{BASE}{'' if f == 'index.html' else f}</loc><lastmod>{BUILT}</lastmod></url>" for f, _ in PAGES)
+sm = "".join(f"<url><loc>{BASE}{'' if f == 'index.html' else f}</loc><lastmod>{CHANGED}</lastmod></url>" for f, _ in PAGES)
 (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n', encoding="utf-8")
 print("wrote", ", ".join(f for f, _ in PAGES), "sitemap.xml")

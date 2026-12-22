@@ -118,11 +118,25 @@ checked against the PDF pages; all matched. Money is quoted exactly as stated, w
 That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked 2026-12-22).</p>
 
 <h2>6. Recommendation status</h2>
-<p>Read from each report's own page on 2026-12-22 ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
+<p>Read from each report's own page, most recently on 2026-12-22 ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
 A status is not evidence that money was or was not recovered. 0 reports show no status.</p>
 
+<h2 id="kept-current">7. Kept current</h2>
+<p>A job on GitHub re-reads OIG's own sources every week (<code>tools/monitor.py</code>). Each run first repeats a known-answer control
+(MediGold must appear in the listing for its issue date) and a null control (a 2030 date range must return nothing). If either fails,
+the run changes nothing and alerts the maintainer.</p>
+<ul>
+<li>Changes to recommendation status, new active audits in OIG's work plan and the "last checked" date are published automatically, and
+only if every hard check passes. Status changes are kept with their dates in <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/blob/main/data/status_history.csv"><code>data/status_history.csv</code></a>.</li>
+<li>A newly issued report is downloaded and extracted by rule, and given a <i>proposed</i> scope decision. It is published only after a person
+reviews it in a pull request. On the 57 reports already classified by hand, the proposer agrees with every decision, but it was tuned on those
+reports, so it remains a proposal.</li>
+<li>A changed PDF, a new OIG toolkit, or a work-plan project marked completed but not found in the listing opens an issue for a person.</li>
+</ul>
+<p>Last check: 2026-12-22.</p>
+
 </main>
-<footer>Built 2026-12-22 from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<footer>Last checked against OIG's sources 2026-12-22; re-checked weekly by an automated job. Built from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
 <code>python -I -B -X utf8 tools/check.py</code> in the <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
 
 </body></html>

@@ -1,0 +1,100 @@
+# Weekly re-read of OIG's own sources (tools/monitor.py). What it does with each kind of change is in README.md,
+# "Kept current automatically". Recommendation status, work-plan "not yet issued" audits and the last-checked date are
+# committed to main only when tools/check.py passes. A new report goes to a pull request for review. Anything else
+# becomes a GitHub issue. A failed control or an unreadable source fails the run (GitHub emails the owner).
+name: monitor
+on:
+  schedule:
+    - cron: "17 6 * * 1"        # Mondays 06:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pdftotext (only used to extract a newly issued report)
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+
+      - name: Re-read OIG's sources
+        id: check
+        run: python -I -B -X utf8 tools/monitor.py check
+
+      - name: Rebuild, verify, and publish the automatic updates
+        id: publish
+        run: |
+          set -e
+          python -I -B -X utf8 tools/extract.py run
+          python -I -B -X utf8 tools/check.py > /dev/null || true      # writes data/reconciliation.csv
+          python -I -B -X utf8 tools/build_site.py
+          python -I -B -X utf8 tools/check.py --sums
+          python -I -B -X utf8 tools/check.py                         # must pass, or nothing is pushed
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data README.md SHA256SUMS index.html method.html corrections.html about.html sitemap.xml
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "Weekly check against OIG's sources ($(date -u +%F))"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+
+      - name: Pull request for newly issued reports
+        id: newreports
+        run: |
+          set -e
+          n=$(python3 -c "import json;print(len(json.load(open('cache/monitor/new_reports.json'))))")
+          echo "new reports: $n"
+          [ "$n" = "0" ] && exit 0
+          if [ -n "$(gh pr list --state open --search 'head:monitor/new-reports' --json number --jq '.[].number')" ]; then
+            echo "a new-reports pull request is already open; not opening another"; exit 0; fi
+          b="monitor/new-reports-$(date -u +%F)"
+          git checkout -q -b "$b"
+          python -I -B -X utf8 tools/monitor.py ingest
+          python -I -B -X utf8 tools/extract.py run
+          python -I -B -X utf8 tools/fetch_pdfs.py manifest
+          python -I -B -X utf8 tools/check.py > /dev/null || true
+          python -I -B -X utf8 tools/build_site.py
+          python -I -B -X utf8 tools/check.py --sums
+          if python -I -B -X utf8 tools/check.py > cache/monitor/check.txt 2>&1; then res=PASS; else res=FAIL; fi
+          git add -A
+          git commit -q -m "Proposed: newly issued OIG report(s) ($(date -u +%F))"
+          git push -q -u origin "$b"
+          {
+            echo "The weekly check found newly issued OIG report(s). They were downloaded and extracted by rule, with a"
+            echo "**proposed** scope decision (data/scope.csv, reason starting 'PROPOSED'). Nothing is published until this is merged."
+            echo
+            echo "**check.py: $res.** A FAIL usually means a report needs hand extraction (data/hand.csv), a new group name"
+            echo "needs a row in data/group_map.csv, or the proposed scope is wrong."
+            echo
+            echo "Before merging: confirm each scope decision from the report's Objective, read each new row's figures against"
+            echo "its cited PDF page, and add a line to the corrections page if anything published changes."
+            echo
+            cat cache/monitor/summary.md
+            echo; echo '<details><summary>check.py output</summary>'; echo; echo '```'
+            tail -60 cache/monitor/check.txt; echo '```'; echo '</details>'
+          } > cache/monitor/pr.md
+          gh pr create --base main --head "$b" --title "New OIG report(s) for review ($(date -u +%F))" --body-file cache/monitor/pr.md
+
+      - name: Job summary
+        if: always()
+        run: cat cache/monitor/summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - name: Open issues for alerts and failures
+        if: always()
+        run: |
+          if [ "${{ steps.check.outcome }}" = "failure" ] || [ "${{ steps.publish.outcome }}" = "failure" ] || [ "${{ steps.newreports.outcome }}" = "failure" ]; then
+            python -I -B -X utf8 tools/monitor.py notify failed
+          else
+            python -I -B -X utf8 tools/monitor.py notify
+          fi

@@ -61,6 +61,13 @@ code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:va
 <script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
 <nav aria-label="Site"><a class=brand href="index.html">MA diagnosis-audit ledger</a><a href="index.html">Tables</a><a href="method.html">Method</a><a href="corrections.html" aria-current=page>Corrections</a><a href="about.html">About & disclosure</a><a href="https://github.com/pon00050/ma-diagnosis-audit-ledger" rel="external">Data &amp; code ↗</a></nav>
+<div id=stale class=box role=status hidden style="border-left-color:var(--warn);max-width:1100px;margin:12px auto"></div>
+<script>
+(function(){ // the page is static: if the weekly check has stopped, say so instead of looking current
+  var c="2026-12-22", d=(Date.now()-Date.parse(c+"T00:00:00Z"))/864e5, el=document.getElementById("stale");
+  if (d>21) { el.textContent="Not re-checked against OIG's sources since "+c+" ("+Math.floor(d)+" days ago). The weekly check may have stopped; recommendation statuses and new reports may be out of date."; el.hidden=false; }
+})();
+</script>
 <main>
 
 <h1>Corrections</h1>

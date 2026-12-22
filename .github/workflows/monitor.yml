@@ -7,10 +7,16 @@ on:
   schedule:
     - cron: "17 6 * * 1"        # Mondays 06:17 UTC
   workflow_dispatch:
+    inputs:
+      confirm_mass_change:
+        description: "Publish a held mass status change (only after checking two report pages)"
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write          # lets the last step re-enable this workflow, which resets GitHub's 60-day auto-disable
 concurrency:
   group: monitor
   cancel-in-progress: false
@@ -21,27 +27,28 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - uses: actions/checkout@v5
+      # the tools use only the Python standard library, so the runner's own python3 is enough (one less action to age)
+      - run: python3 --version
       - name: Install pdftotext (only used to extract a newly issued report)
         run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
 
       - name: Re-read OIG's sources
         id: check
-        run: python -I -B -X utf8 tools/monitor.py check
+        env:
+          MONITOR_CONFIRM_MASS_CHANGE: ${{ inputs.confirm_mass_change }}
+        run: python3 -I -B -X utf8 tools/monitor.py check
 
       - name: Rebuild, verify, and publish the automatic updates
         id: publish
         run: |
           set -e
-          python -I -B -X utf8 tools/extract.py run
-          python -I -B -X utf8 tools/error_types.py
-          python -I -B -X utf8 tools/check.py > /dev/null || true      # writes data/reconciliation.csv
-          python -I -B -X utf8 tools/build_site.py
-          python -I -B -X utf8 tools/check.py --sums
-          python -I -B -X utf8 tools/check.py                         # must pass, or nothing is pushed
+          python3 -I -B -X utf8 tools/extract.py run
+          python3 -I -B -X utf8 tools/error_types.py
+          python3 -I -B -X utf8 tools/check.py > /dev/null || true      # writes data/reconciliation.csv
+          python3 -I -B -X utf8 tools/build_site.py
+          python3 -I -B -X utf8 tools/check.py --sums
+          python3 -I -B -X utf8 tools/check.py                         # must pass, or nothing is pushed
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data README.md SHA256SUMS index.html method.html corrections.html about.html sitemap.xml
@@ -58,17 +65,18 @@ jobs:
           echo "new reports: $n"
           [ "$n" = "0" ] && exit 0
           if [ -n "$(gh pr list --state open --search 'head:monitor/new-reports' --json number --jq '.[].number')" ]; then
-            echo "a new-reports pull request is already open; not opening another"; exit 0; fi
+            echo "a new-reports pull request is already open; not opening another"
+            python3 -I -B -X utf8 tools/monitor.py waiting; exit 0; fi
           b="monitor/new-reports-$(date -u +%F)"
           git checkout -q -b "$b"
-          python -I -B -X utf8 tools/monitor.py ingest
-          python -I -B -X utf8 tools/extract.py run
-          python -I -B -X utf8 tools/error_types.py
-          python -I -B -X utf8 tools/fetch_pdfs.py manifest
-          python -I -B -X utf8 tools/check.py > /dev/null || true
-          python -I -B -X utf8 tools/build_site.py
-          python -I -B -X utf8 tools/check.py --sums
-          if python -I -B -X utf8 tools/check.py > cache/monitor/check.txt 2>&1; then res=PASS; else res=FAIL; fi
+          python3 -I -B -X utf8 tools/monitor.py ingest
+          python3 -I -B -X utf8 tools/extract.py run
+          python3 -I -B -X utf8 tools/error_types.py
+          python3 -I -B -X utf8 tools/fetch_pdfs.py manifest
+          python3 -I -B -X utf8 tools/check.py > /dev/null || true
+          python3 -I -B -X utf8 tools/build_site.py
+          python3 -I -B -X utf8 tools/check.py --sums
+          if python3 -I -B -X utf8 tools/check.py > cache/monitor/check.txt 2>&1; then res=PASS; else res=FAIL; fi
           git add -A
           git commit -q -m "Proposed: newly issued OIG report(s) ($(date -u +%F))"
           git push -q -u origin "$b"
@@ -96,7 +104,13 @@ jobs:
         if: always()
         run: |
           if [ "${{ steps.check.outcome }}" = "failure" ] || [ "${{ steps.publish.outcome }}" = "failure" ] || [ "${{ steps.newreports.outcome }}" = "failure" ]; then
-            python -I -B -X utf8 tools/monitor.py notify failed
+            python3 -I -B -X utf8 tools/monitor.py notify failed
           else
-            python -I -B -X utf8 tools/monitor.py notify
+            python3 -I -B -X utf8 tools/monitor.py notify
           fi
+
+      - name: Keep the schedule enabled
+        # GitHub disables scheduled workflows in a public repository after 60 days without activity. Re-enabling through
+        # the API resets that clock, and this step runs even when the check failed (when nothing else is committed).
+        if: always()
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/monitor.yml/enable" && echo "schedule re-enabled"

@@ -110,11 +110,44 @@ def check():
     for no in lost:
         alerts.append({"key": f"status-unreadable-{no}", "title": f"Monitor: status unreadable for {no}",
                        "body": f"The recommendation status on {no}'s report page could not be read on {TODAY}. The last known status is kept."})
+
+    # gate: a report showing FEWER recommendation IDs than last week means the parser lost them, not that OIG withdrew
+    # them; keep its previous rows and say so
+    old_recs = rows("recommendations.csv") if (D / "recommendations.csv").exists() else []
+    n_old, n_new = {}, {}
+    for r in old_recs:
+        n_old[r["report_no"]] = n_old.get(r["report_no"], 0) + 1
+    for r in recs:
+        n_new[r["report_no"]] = n_new.get(r["report_no"], 0) + 1
+    rec_lost = sorted(n for n in n_old if n_new.get(n, 0) < n_old[n])
+    for no in rec_lost:
+        alerts.append({"key": f"recs-missing-{no}", "title": f"Monitor: recommendations missing for {no}",
+                       "body": f"{no}'s report page showed {n_new.get(no, 0)} recommendation IDs on {TODAY}, fewer than the "
+                               f"{n_old[no]} recorded before. Its previous rows are kept. parse_recommendations() may need a look."})
+
+    # gate: many reports changing status in one week is far more likely a parser change than a wave of closures.
+    # Hold the changes (publish nothing new for them) until a person confirms by running the workflow by hand with
+    # confirm_mass_change = true
+    held = []
+    import os
+    if len(changes) > 5 and os.environ.get("MONITOR_CONFIRM_MASS_CHANGE", "").lower() != "true":
+        held = [n for n, _, _ in changes]
+        for n, o, _ in changes:
+            new_st[n] = o
+        alerts.append({"key": "mass-status-change", "title": f"Monitor: {len(changes)} reports changed status at once (held)",
+                       "body": f"On {TODAY}, {len(changes)} reports showed a new recommendation status. None was published.\n\n"
+                               + "\n".join(f"- {n}: {o or '(none)'} -> {s}" for n, o, s in changes)
+                               + "\n\nIf the changes are real (check two of the report pages), run the 'monitor' workflow by hand "
+                                 "(Actions -> monitor -> Run workflow) with confirm_mass_change set to true."})
+        log.append(f"HELD: {len(changes)} status changes, pending a person's confirmation.")
+        changes = []
     write("rec_status.csv", [{"report_no": k, "rec_status": v,
                               "checked": TODAY.isoformat() if k not in lost else st.get(k, {}).get("checked", ""),
                               "next_update": upd.get(k, "")}
                              for k, v in new_st.items()], ["report_no", "rec_status", "checked", "next_update"])
-    rec_changes = record_recommendations(recs, {a["report_no"] for a in audits} - set(lost))
+    keep_old = set(lost) | set(rec_lost) | set(held)
+    rec_changes = record_recommendations([r for r in recs if r["report_no"] not in keep_old],
+                                         {a["report_no"] for a in audits} - keep_old)
     log.append(f"Recommendations: {len(recs)} read by OIG ID; {rec_changes} changed status or dates.")
     if changes:
         hist = rows("status_history.csv") + [{"date": TODAY.isoformat(), "report_no": n, "old_status": o, "new_status": s}
@@ -184,6 +217,16 @@ def check():
         alerts.append({"key": f"pdf-changed-{no}", "title": f"Monitor: OIG's PDF for {no} changed",
                        "body": f"{d} on {TODAY}. OIG may have revised the report; re-check its figures before replacing sources/."})
     log.append(f"PDF sizes: {len(audits) - nolen} compared, {len(drift)} changed, {nolen} without a size.")
+    if nolen > len(audits) // 2:                       # a check that compares nothing must not read as "no change"
+        alerts.append({"key": "pdf-sizes-unavailable", "title": "Monitor: PDF size check is not working",
+                       "body": f"On {TODAY}, {nolen} of {len(audits)} PDFs returned no size, so revised reports would go unnoticed."})
+
+    # 7. GitHub Pages: a failed build of the site would otherwise go unnoticed (its email goes to the bot that pushed)
+    pages_status = github_pages_status()
+    if pages_status and pages_status not in ("built", "building", "queued"):
+        alerts.append({"key": "pages-build", "title": f"Monitor: GitHub Pages build is '{pages_status}'",
+                       "body": f"The latest Pages build of the site reported '{pages_status}' on {TODAY}; the live site may be out of date."})
+    log.append(f"GitHub Pages latest build: {pages_status or 'not checked (not running on GitHub)'}.")
 
     # 6. CMS's own RADV audit files: a new file (above all, contract-level results for payment year 2018 onward) opens an
     #    issue, because it would allow the first like-for-like comparison of the two federal audit programs
@@ -213,6 +256,33 @@ def check():
 
 REC_FIELDS = ["report_no", "rec_id", "to", "kind", "status", "next_update", "closed_on", "first_seen", "checked", "text"]
 HIST_FIELDS = ["date", "rec_id", "report_no", "status", "next_update", "closed_on"]
+
+
+def github_pages_status():
+    """Latest GitHub Pages build status of this repository, when running in GitHub Actions; '' otherwise."""
+    import os, subprocess
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        return ""
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{repo}/pages/builds/latest", "--jq", ".status"],
+                           capture_output=True, text=True, timeout=60)
+        return r.stdout.strip() if r.returncode == 0 else f"unreadable ({r.stderr.strip()[:80]})"
+    except Exception as e:                              # noqa: BLE001 - a monitoring aid must not stop the run
+        return f"unreadable ({e})"
+
+
+def waiting():
+    """A new-reports pull request is already open: say which further reports are waiting, so none is lost unseen."""
+    new = json.loads((OUT / "new_reports.json").read_text(encoding="utf-8")) if (OUT / "new_reports.json").exists() else []
+    alerts = json.loads((OUT / "alerts.json").read_text(encoding="utf-8")) if (OUT / "alerts.json").exists() else []
+    for c in new:
+        alerts.append({"key": f"waiting-{c['number']}", "title": f"Monitor: new report {c['number']} waiting (a pull request is open)",
+                       "body": f"OIG issued {c['number']} ({c['issued']}): {c['title']}\n{BASE + c['path']}\n\n"
+                               "It was not added because a new-reports pull request is still open. Merge or close that pull "
+                               "request, and the next weekly run will propose this report."})
+    (OUT / "alerts.json").write_text(json.dumps(alerts, indent=1), encoding="utf-8", newline="\n")
+    print(f"{len(new)} waiting report(s) recorded as alerts")
 
 
 def record_recommendations(recs, readable):
@@ -344,4 +414,4 @@ def notify():
 
 
 if __name__ == "__main__":
-    {"check": check, "ingest": ingest, "notify": notify}[sys.argv[1]]()
+    {"check": check, "ingest": ingest, "notify": notify, "waiting": waiting}[sys.argv[1]]()

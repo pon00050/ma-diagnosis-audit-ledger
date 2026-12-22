@@ -156,6 +156,13 @@ def page(fname, title, desc, body):
 {GOAT}
 </head><body>
 <nav aria-label="Site">{nav}</nav>
+<div id=stale class=box role=status hidden style="border-left-color:var(--warn);max-width:1100px;margin:12px auto"></div>
+<script>
+(function(){{ // the page is static: if the weekly check has stopped, say so instead of looking current
+  var c="{CHECKED}", d=(Date.now()-Date.parse(c+"T00:00:00Z"))/864e5, el=document.getElementById("stale");
+  if (d>21) {{ el.textContent="Not re-checked against OIG's sources since "+c+" ("+Math.floor(d)+" days ago). The weekly check may have stopped; recommendation statuses and new reports may be out of date."; el.hidden=false; }}
+}})();
+</script>
 <main>
 {body}
 </main>

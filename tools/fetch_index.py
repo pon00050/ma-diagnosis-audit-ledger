@@ -53,18 +53,24 @@ def get(url, sub="index", binary=False, fresh=False):
 
 
 def head(url):
-    """HTTP HEAD, same politeness rules: -> (status, headers dict)."""
-    wait = 1.0 - (time.time() - _last[0])
-    if wait > 0:
-        time.sleep(wait)
+    """HTTP HEAD, same politeness rules: -> (status, headers dict). Transient network errors are retried twice and then
+    returned as (0, {}), so one DNS or connection blip cannot crash a weekly run (the caller counts it as 'no size')."""
     req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status, dict(r.headers)
-    except urllib.error.HTTPError as e:
-        return e.code, {}
-    finally:
-        _last[0] = time.time()
+    for attempt in range(3):
+        wait = 1.0 - (time.time() - _last[0])
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.status, dict(r.headers)
+        except urllib.error.HTTPError as e:
+            return e.code, {}
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if attempt == 2:
+                return 0, {}
+            time.sleep(5)
+        finally:
+            _last[0] = time.time()
 
 
 CARD = re.compile(r'<li class="usa-card.*?</li>', re.S)

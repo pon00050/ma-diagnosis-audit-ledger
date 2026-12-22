@@ -68,6 +68,24 @@ Each run first repeats a known-answer and a null control against OIG's listing. 
 parser stops reading pages, the run fails, changes nothing, and GitHub emails the owner.
 `.github/workflows/check.yml` runs `check.py` on every push.
 
+**Built to run unattended.**
+- **Stays scheduled.** The last step re-enables the workflow through GitHub's API on every run, even a failed one. GitHub
+  disables scheduled workflows after 60 days without repository activity; re-enabling resets that clock.
+- **Says when it is stale.** Every page shows a notice if the last successful check is more than 21 days old, so a stopped
+  job never looks current.
+- **Holds suspicious changes.** If more than 5 reports change status in one week, nothing is published and an issue
+  explains how to confirm: run the workflow by hand with `confirm_mass_change`. If a report shows fewer recommendation IDs
+  than before, its old rows are kept and an issue opens.
+- **Loses no new report.** If a new-reports pull request is already open, each further new report gets its own issue.
+- **Checks itself.** It opens an issue if the latest GitHub Pages build failed, or if the PDF-size check stops getting sizes.
+
+**Known limits.**
+- New reports are found by title keywords ("diagnos" with "Medicare Advantage", "Part C" or "Diagnosis Codes"), plus OIG's
+  work-plan pages for four named series. If OIG renames this kind of audit, or starts a new series, a report could be missed.
+- Alerts reach the owner only if GitHub notifications are on. Check once: Settings → Notifications → Actions → "Failed
+  workflows only" with email, and that you watch this repository.
+- A pull request for a new report should be regenerated, not rebased, if it falls behind the weekly commits.
+
 ## Rebuild it
 
 ```

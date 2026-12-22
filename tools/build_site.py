@@ -240,6 +240,10 @@ _shares = sorted(100 * sum(int(r["count"]) for r in v if r["category"] == "past 
 ET_MIN, ET_MAX = _shares[0], _shares[-1]
 ET_MED = (_shares[len(_shares) // 2] + _shares[(len(_shares) - 1) // 2]) / 2
 ET_FULL = sum(1 for v in ET_BY.values() if not any(r["category"] == "reason not stated" for r in v))
+_sp = {a["report_no"] for a in audits if a["audit_type"] == "single-plan"}
+ET_SP_PAST = sum(int(r["count"]) for r in ET if r["report_no"] in _sp and r["category"] == "past condition coded as current")
+ET_SP_N = sum(int(r["count"]) for r in ET if r["report_no"] in _sp)
+CHECK_FIRST = rows("check_log.csv")[0]["date"] if (D / "check_log.csv").exists() else CHECKED
 
 
 def selection_page(no):
@@ -297,7 +301,7 @@ def audit_body(a):
 <td data-label="Issued" data-v="{a['issued']}">{a['issued']}</td>
 <th scope=row data-label="Organization" data-v="{org.lower()}">{org}<br><span class=sub><a href="{E(a['page_url'])}">{E(a['report_no'])}</a>{' · ' + ctr if ctr else ''} · {E(a['audit_type'])}</span></th>
 <td data-label="Payment years">{E(a['payment_years'].replace(';', ', '))}</td>
-<td class=n data-label="Unsupported of sampled">{fmt(a['unsupported_total'])} of {fmt(a['sampled_total'])} {E(a['unit'])}s<br><span class=sub>{rate:.1f}% · {pdf_page(a, a['verified_by'])}</span></td>
+<td class=n data-label="Unsupported of sampled">{fmt(a['unsupported_total'])} of {fmt(a['sampled_total'])} {E(a['unit'])}s<br><span class=sub>{rate:.1f}% · {pdf_page(a, a['verified_by'])}{('<br>' + E(a['sample_note'])) if a.get('sample_note') else ''}</span></td>
 <td class=money data-label="Money, as stated">{'<br>'.join(money) or '—'}</td>
 <td data-label="Plan's response"><b>{E(a['plan_response'])}</b> ({pdf_page(a, a['plan_response_page'])})</td>
 <td data-label="Recommendation status">{E(a['rec_status'] or 'not shown')}{('<br><span class=sub>OIG tracker: next update ' + ('was due ' if NU[a['report_no']] < CHECKED else 'expected by ') + NU[a['report_no']] + '</span>') if NU.get(a['report_no']) else ''}</td>
@@ -399,7 +403,9 @@ in each case that the individual had previously had a stroke". Summed across all
 </tbody></table></div>
 <p><b>How consistently it can be measured:</b> in {ET_FULL} of {len(ET_BY)} audits the stated reasons add up exactly to the report's
 unsupported count, so nothing is left as "reason not stated". The share coded as a past stroke ranges from {ET_MIN:.0f}% to {ET_MAX:.0f}%
-across audits (median {ET_MED:.0f}%). Each audit's breakdown is in its row below.</p>
+across audits (median {ET_MED:.0f}%). Without the national audit, which samples differently, the 41 single-plan audits give
+{fmt(ET_SP_PAST)} of {fmt(ET_SP_N)} ({100 * ET_SP_PAST / ET_SP_N:.1f}%), so the finding does not rest on that audit. Each audit's
+breakdown is in its row below.</p>
 <p class=sub>These are OIG's stated reasons, sorted by rules and not by judgment
 (<a href="{RAW}tools/error_types.py">tools/error_types.py</a>). "Not supported by the records" covers several kinds of finding, including
 insufficient documentation. A medical-record review cannot show intent. Other groups are not yet broken down.</p>
@@ -464,8 +470,9 @@ expected-update date for each open recommendation, now shown in each row: the la
 ({sum(1 for v in NU.values() if v and v < CHECKED)} of them had already passed on {CHECKED}). Each recommendation is recorded by OIG's own ID (e.g. 24-A-07-044.01) in
 <a href="{RAW}data/recommendations.csv"><code>recommendations.csv</code></a>. Every change is recorded with its date in
 <a href="{RAW}data/recommendation_history.csv"><code>recommendation_history.csv</code></a>, and every weekly check in
-<a href="{RAW}data/check_log.csv"><code>check_log.csv</code></a>. Closed recommendations carry OIG's closing date. Only one audit's
-recommendations have closed so far, so how long recommendations stay open cannot yet be analysed. <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
+<a href="{RAW}data/check_log.csv"><code>check_log.csv</code></a>. Closed recommendations carry OIG's closing date. The record starts at a
+baseline: the first observation is {CHECK_FIRST}. Only one audit's recommendations have closed so far, so how long recommendations stay
+open cannot yet be analysed; that needs more observations. <i>Users:</i> congressional and policy staff, reporters. <i>Status:</i> running weekly.</li>
 <li><b>CMS's response to the national stroke recommendation.</b> OIG recommended that CMS put in place a procedure to prevent
 overpayments when an acute-stroke code is submitted on a physician record and the enrollee has no acute-stroke diagnosis on a hospital
 record that year (A-02-23-01020, p.13). CMS took no position (p.14). The weekly check will show when OIG's tracker records CMS action.
@@ -596,6 +603,17 @@ issue at <a href="{REPO}/issues">{REPO.replace('https://', '')}/issues</a>.</p>
 <li><b>2026-12-22, update, no figure changed.</b> A later search found OIG work-plan series SRS-A-27-004 (announced 2026-12-10), with one
 active audit, OAS-26-04-139. It is added to "not yet issued". The About page now credits two earlier partial compilations by vendors.
 The page layout was revised after a design review.</li>
+<li><b>2026-12-22, figure corrected: the national audit's denominator.</b> The ledger showed the national stroke audit
+(A-02-23-01020) as 97 unsupported of 100 sampled. OIG drew 100 enrollees, but 3 were not in an MA coordinated care or private
+fee-for-service plan and were not reviewed (p.8, footnote 12). All 97 reviewed were unsupported (p.10). The hand entry had taken a
+sentence about the review's scope as the finding. An external review spotted the error; a search of the other 41 reports found no
+similar exclusion. Before and after:
+<ul><li>national audit: 97 of 100 (97.0%) became 97 of 97 (100%);</li>
+<li>all audits pooled: 7,895 of 10,322 became 7,895 of 10,319 (76.5% either way);</li>
+<li>acute-stroke group: 1,419 of 1,465 (96.9%) became 1,419 of 1,462 (97.1%);</li>
+<li>top of the per-audit range: 97% became 100%.</li></ul>
+Unchanged: both reconciliations with OIG's figures (neither includes this audit) and the 65.8% error-type finding, whose denominator is
+unsupported codes.</li>
 <li><b>2026-12-22, wording corrected.</b> The README called OIG's 2023 toolkit "OIG's only cross-audit figure". OIG published a second one,
 in its May 2026 national stroke audit (A-02-23-01020, p.8): 1,146 of 1,185 acute-stroke codes across 34 reports. An adversarial review
 found it. The ledger reproduces it exactly, and both figures are now shown on the front page.</li>
@@ -641,6 +659,10 @@ gives one plan's group table (Priority Health), the national stroke audit's reco
 quoting each plan's response, recording recommendation status, and reconciling the reports exactly with OIG's toolkit figure.
 A search of KFF, MedPAC, Health Affairs, JAMA and working papers found no comparable table; a search can miss things.
 If you know of an earlier compilation, please open an issue and we will credit it here.</p>
+<h2 id="cite">How to cite</h2>
+<p>pon00050 (2026). <i>Medicare Advantage diagnosis-audit ledger</i> [dataset]. {BASE} (data as checked against OIG's sources on
+{CHECKED}). For an exact version, cite the repository commit; the data files are in <a href="{REPO}/tree/main/data"><code>data/</code></a>
+and the repository's <a href="{REPO}/blob/main/CITATION.cff"><code>CITATION.cff</code></a> holds the same details.</p>
 <h2>Sources and licence</h2>
 <p>All findings are HHS-OIG's, from its public reports, which are works of the U.S. Government. Each row links its report. The compiled data and
 code are in the <a href="{REPO}">repository</a>; see its LICENSE file.</p>

@@ -260,7 +260,7 @@ FIELDS = ["report_no", "title", "issued", "page_url", "pdf_url", "organization",
           "estimated_overpayment", "estimate_kind", "estimate_page", "estimate_quote",
           "refund_recommended", "refund_page", "refund_quote", "lookback_note", "partial_credit_note",
           "plan_response", "plan_response_page", "plan_response_quote", "rec_status", "rec_status_checked",
-          "inclusion_reason", "extract_method", "group_path", "notes"]
+          "inclusion_reason", "extract_method", "group_path", "notes", "sample_note"]
 GFIELDS = ["report_no", "group_as_written", "sampled", "unsupported", "page", "path"]
 
 

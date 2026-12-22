@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. For an exact version, cite the commit."
+type: dataset
+title: "Medicare Advantage diagnosis-audit ledger"
+abstract: >-
+  Every HHS-OIG audit (2019-2026) that tested Medicare Advantage organizations' high-risk diagnosis codes against
+  medical records, with each figure linked to its PDF page, reconciled exactly with both of OIG's own cross-audit
+  figures, the reasons OIG states for unsupported acute-stroke codes, and every OIG recommendation by its own ID with a
+  dated status history.
+authors:
+  - name: "pon00050"
+    website: "https://pon00050.github.io/"
+repository-code: "https://github.com/pon00050/ma-diagnosis-audit-ledger"
+url: "https://pon00050.github.io/ma-diagnosis-audit-ledger/"
+license: CC0-1.0
+date-released: "2026-12-22"
+keywords:
+  - Medicare Advantage
+  - risk adjustment
+  - HHS Office of Inspector General
+  - diagnosis coding
+  - audit

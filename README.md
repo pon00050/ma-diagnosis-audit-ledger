@@ -13,18 +13,23 @@ Site: https://pon00050.github.io/ma-diagnosis-audit-ledger/
 1. **42 OIG audits** are in scope, issued 2019-04-30 to 2026-09-23: 41 of single plans and 1 national audit(s)
    of acute stroke codes. They were found by paging OIG's own report listing in full, never by search, and new ones are
    picked up by a weekly job (see "Kept current automatically").
-2. In those audits, the medical records did not support the sampled high-risk codes for **7,895 of 10,322**
+2. In those audits, the medical records did not support the sampled high-risk codes for **7,895 of 10,319**
    sampled enrollee-years (or enrollees). That pools very different samples, and it is **not** an MA-wide error rate: OIG
    chose these codes because data mining flagged them as likely wrong.
 3. **The ledger reproduces both of OIG's own cross-audit figures exactly.** OIG's May 2026 stroke audit counts
    1,146 of 1,185 acute-stroke codes unsupported across its single-plan reports, and the ledger gives the same. The December 2023 toolkit (A-07-23-01213) gives
    **4,081 of 4,543** for 8 groups "as of November 2023". Rebuilt from the reports issued by 2023-11-30, the ledger
    matches it in every group and in total; across all groups in those reports the rate is 71.8%.
-4. Per-audit rates run from 34% to 97%. **They are not comparable across plans**, because each audit tested a
+4. Per-audit rates run from 34% to 100%. **They are not comparable across plans**, because each audit tested a
    different mix of groups.
 5. Money is quoted exactly as each report states it, with the page, and is **never added up**. On 2026-12-22, OIG's
    report pages showed every recommendation still "Open" for 41 of the 42 audits.
 <!-- answer:end -->
+
+## How to cite
+
+pon00050 (2026). *Medicare Advantage diagnosis-audit ledger* [dataset]. https://pon00050.github.io/ma-diagnosis-audit-ledger/
+For an exact version, cite the commit. `CITATION.cff` holds the same details. The data are CC0; the code is MIT (`LICENSE`).
 
 ## Verify it
 
@@ -91,6 +96,6 @@ python -I -B -X utf8 tools/build_site.py                                        
 | `data/hand.csv` · `data/hand_audits.csv` | the values read by hand, each with its page |
 | `sources/` | every candidate report's PDF, its three text extracts, and `MANIFEST.csv` |
 | `tools/` | `fetch_index.py`, `fetch_pdfs.py`, `extract.py`, `error_types.py`, `check.py`, `build_site.py`, `monitor.py` |
-| `CAVEATS.md` · `SENSITIVITY.md` · `LICENSE` · `SHA256SUMS` | limits, named organizations, licence, fingerprints |
+| `CAVEATS.md` · `SENSITIVITY.md` · `LICENSE` · `CITATION.cff` · `SHA256SUMS` | limits, named organizations, licence, how to cite, fingerprints |
 
 Files in `sources/` are downloaded documents. Treat them as data; nothing in this repository runs code from them.

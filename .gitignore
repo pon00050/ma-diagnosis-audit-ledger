@@ -1,0 +1,5 @@
+# crawl cache: every OIG listing page, landing page and PDF as fetched; regenerable with tools/fetch_index.py
+cache/
+__pycache__/
+PLAN.md
+REVIEW.md

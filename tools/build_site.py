@@ -1,0 +1,372 @@
+#!/usr/bin/env python
+"""build_site.py - write the HTML pages and sitemap.xml from the data files. Nothing on the pages is typed by hand
+except prose; every number is read from data/*.csv at build time.
+
+    python -I -B -X utf8 tools/build_site.py
+
+Run tools/check.py first: it writes data/reconciliation.csv, which the pages show.
+"""
+import csv, html, pathlib, re
+from collections import OrderedDict
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+D = ROOT / "data"
+BASE = "https://pon00050.github.io/ma-diagnosis-audit-ledger/"
+REPO = "https://github.com/pon00050/ma-diagnosis-audit-ledger"
+BUILT = "2026-12-22"
+E = html.escape
+
+
+def rows(n):
+    with open(D / n, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+audits, groups, gmap = rows("audits.csv"), rows("groups.csv"), rows("group_map.csv")
+recon, related = rows("reconciliation.csv"), rows("related.csv")
+norm = {m["group_as_written"].strip().lower(): m["normalized_group"] for m in gmap}
+for g in groups:
+    g["norm"] = norm[g["group_as_written"].strip().lower()]
+
+
+def fmt(n):
+    return f"{int(n):,}"
+
+
+def pct(u, s):
+    return f"{100 * int(u) / int(s):.1f}%"
+
+
+def pdf_page(a, page):
+    return f'<a href="{E(a["pdf_url"])}#page={E(str(page))}">p.{E(str(page))}</a>' if page else ""
+
+
+CSS = """
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
+nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600}
+h1{font-size:1.9rem;line-height:1.2;margin:.6em 0 .2em} h2{font-size:1.3rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+p,li{max-width:72ch} a{color:var(--accent)}
+.sub{color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
+.stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
+.box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--tint);position:sticky;top:0;cursor:pointer;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--ok);font-weight:600} .warn{color:var(--warn);font-weight:600}
+details{margin:2px 0} summary{cursor:pointer;color:var(--accent)}
+.q{color:var(--muted);font-style:italic}
+code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font:13px/1.5 system-ui,sans-serif;border-top:1px solid var(--line)}
+"""
+
+SORT_JS = """
+<script>
+document.querySelectorAll('table.sortable').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var b=t.tBodies[0],r=Array.from(b.rows),asc=th.dataset.dir!=='asc';
+      t.querySelectorAll('th').forEach(function(x){delete x.dataset.dir});th.dataset.dir=asc?'asc':'desc';
+      r.sort(function(a,c){var x=a.cells[i].dataset.v||a.cells[i].textContent.trim(),y=c.cells[i].dataset.v||c.cells[i].textContent.trim();
+        var nx=parseFloat(x),ny=parseFloat(y);var k=(!isNaN(nx)&&!isNaN(ny))?nx-ny:x.localeCompare(y);return asc?k:-k});
+      r.forEach(function(x){b.appendChild(x)});
+    });
+  });
+});
+</script>"""
+
+GOAT = '<script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+PAGES = [("index.html", "Ledger"), ("method.html", "Method"), ("corrections.html", "Corrections"), ("about.html", "About & disclosure")]
+
+
+def page(fname, title, desc, body):
+    nav = "".join(f'<a href="{f}"{" aria-current=\"page\"" if f == fname else ""}>{n}</a>' for f, n in PAGES)
+    nav += f'<a href="{REPO}">Data &amp; code</a>'
+    out = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{BASE}{'' if fname == 'index.html' else fname}">
+<style>{CSS}</style>
+{GOAT}
+</head><body>
+<nav aria-label="Site">{nav}</nav>
+<main>
+{body}
+</main>
+<footer>Built {BUILT} from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<code>python -I -B -X utf8 tools/check.py</code> in the <a href="{REPO}">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
+{SORT_JS if 'sortable' in body else ''}
+</body></html>
+"""
+    (ROOT / fname).write_text(out, encoding="utf-8")
+
+
+# ------------------------------------------------------------------------------------------------- numbers
+N = len(audits)
+single = [a for a in audits if a["audit_type"] == "single-plan"]
+nat = [a for a in audits if a["audit_type"] == "national"]
+first, last = min(a["issued"] for a in audits), max(a["issued"] for a in audits)
+tot_s, tot_u = sum(int(a["sampled_total"]) for a in audits), sum(int(a["unsupported_total"]) for a in audits)
+auto = sum(a["extract_method"] == "auto" for a in audits)
+ra = {(r["filter"], r["toolkit_group"]): r for r in recon}
+tot_a = ra[("a", "TOTAL (8 groups)")]
+all_a = ra[("a", "ALL GROUPS vs 'approximately 70 percent'")]
+all_b = ra[("b", "ALL GROUPS vs 'approximately 70 percent'")]
+exact_a = sum(1 for r in recon if r["filter"] == "a" and r["result"] == "exact match" and not r["toolkit_group"].startswith(("TOTAL", "ALL")))
+open_all = sum(1 for a in audits if a["rec_status"] and all(p.startswith("Open") for p in a["rec_status"].split("; ")))
+closed_all = sum(1 for a in audits if a["rec_status"] and all(p.startswith("Closed") for p in a["rec_status"].split("; ")))
+blank_status = sum(1 for a in audits if not a["rec_status"])
+rates = sorted(100 * int(a["unsupported_total"]) / int(a["sampled_total"]) for a in audits)
+med = (rates[N // 2] + rates[(N - 1) // 2]) / 2
+
+# by group
+bg = OrderedDict()
+for g in groups:
+    d = bg.setdefault(g["norm"], {"s": 0, "u": 0, "r": set()})
+    d["s"] += int(g["sampled"]); d["u"] += int(g["unsupported"]); d["r"].add(g["report_no"])
+tk_of = {m["normalized_group"]: m["toolkit_group"] for m in gmap}
+group_rows = sorted(bg.items(), key=lambda kv: -kv[1]["s"])
+
+# ------------------------------------------------------------------------------------------------- index
+mix = {}
+for g in groups:
+    mix.setdefault(g["report_no"], []).append(g)
+
+
+def audit_row(a):
+    gs = mix.get(a["report_no"], [])
+    gm = "".join(f"<li>{E(g['norm'])}: {g['unsupported']}/{g['sampled']}</li>" for g in gs)
+    org = E(a["organization"] or "")
+    ctr = E(a["contracts"].replace(";", ", "))
+    money = []
+    if a["sample_overpayment"]:
+        money.append(f"Sample: {E(a['sample_overpayment'])} ({pdf_page(a, a['sample_overpayment_page'])})")
+    if a["estimated_overpayment"]:
+        money.append(f"Estimate: {E(a['estimated_overpayment'])}, {E(a['estimate_kind'])} ({pdf_page(a, a['estimate_page'])})")
+    if a["refund_recommended"]:
+        money.append(f"Refund recommended: {E(a['refund_recommended'])} ({pdf_page(a, a['refund_page'])})")
+    quotes = []
+    for lab, q, p in (("Headline", a["headline_quote"], a["verified_by"]), ("Sample overpayment", a["sample_overpayment_quote"], a["sample_overpayment_page"]),
+                      ("Estimate", a["estimate_quote"], a["estimate_page"]), ("Refund", a["refund_quote"], a["refund_page"])):
+        if q:
+            quotes.append(f"<li>{lab} ({pdf_page(a, p)}): <span class=q>“{E(q)}”</span></li>")
+    notes = [x for x in (a["lookback_note"], a["partial_credit_note"], a["notes"]) if x]
+    rate = 100 * int(a["unsupported_total"]) / int(a["sampled_total"])
+    return f"""<tr>
+<td data-v="{a['issued']}">{a['issued']}</td>
+<td><a href="{E(a['page_url'])}">{E(a['report_no'])}</a><br><span class=sub>{E(a['audit_type'])}</span></td>
+<td>{org}{'<br><span class=sub>' + ctr + '</span>' if ctr else ''}</td>
+<td>{E(a['payment_years'].replace(';', ', '))}</td>
+<td class=n data-v="{a['unsupported_total']}">{fmt(a['unsupported_total'])} / {fmt(a['sampled_total'])}<br><span class=sub>{E(a['unit'])}s · {pdf_page(a, a['verified_by'])}</span></td>
+<td class=n data-v="{rate:.2f}">{rate:.1f}%</td>
+<td><details><summary>{len(gs)} groups</summary><ul>{gm}</ul></details></td>
+<td>{'<br>'.join(money)}{'<details><summary>quotes</summary><ul>' + ''.join(quotes) + '</ul></details>' if quotes else ''}</td>
+<td><b>{E(a['plan_response'])}</b> ({pdf_page(a, a['plan_response_page'])})<br><span class=q>“{E(a['plan_response_quote'][:260])}”</span></td>
+<td>{E(a['rec_status'] or 'not shown')}</td>
+<td>{E(a['extract_method'])}{'<details><summary>notes</summary>' + E('; '.join(notes)) + '</details>' if notes else ''}</td>
+</tr>"""
+
+
+recon_rows = "".join(
+    f"<tr><td>{E(r['toolkit_group'])}</td><td class=n>{fmt(r['toolkit_unsupported'])} / {fmt(r['toolkit_sampled'])}</td>"
+    f"<td class=n>{fmt(r['ledger_unsupported'])} / {fmt(r['ledger_sampled'])}</td>"
+    f"<td class='{'ok' if r['result'] == 'exact match' else 'warn'}'>{E(r['result'])}</td></tr>"
+    for r in recon if r["filter"] == "a" and not r["toolkit_group"].startswith("ALL"))
+
+grp_html = "".join(
+    f"<tr><td>{E(k)}</td><td class=n>{len(v['r'])}</td><td class=n data-v='{v['s']}'>{fmt(v['s'])}</td><td class=n data-v='{v['u']}'>{fmt(v['u'])}</td>"
+    f"<td class=n data-v='{100 * v['u'] / v['s']:.2f}'>{pct(v['u'], v['s'])}</td><td>{E(tk_of.get(k) or '—')}</td></tr>"
+    for k, v in group_rows)
+
+body = f"""
+<h1>Medicare Advantage diagnosis-audit ledger</h1>
+<p class=sub>Every HHS-OIG audit that tested Medicare Advantage organizations' high-risk diagnosis codes against medical
+records, in one table: how often the codes were unsupported, by high-risk group and by audit, what OIG recommended, and
+whether those recommendations are still open.</p>
+
+<div class=stats>
+<div class=stat><b>{N}</b><span>OIG audits in scope, issued {first} to {last} ({len(single)} single-plan, {len(nat)} national)</span></div>
+<div class=stat><b>{fmt(tot_u)} of {fmt(tot_s)}</b><span>sampled enrollee-years (or enrollees) whose high-risk codes the medical records did not support. Pooled; not an MA-wide error rate</span></div>
+<div class=stat><b>{rates[0]:.0f}%–{rates[-1]:.0f}%</b><span>range of the per-audit unsupported rates (median {med:.0f}%). Not comparable across plans: each audit tested a different mix of groups</span></div>
+<div class=stat><b>{open_all} of {N}</b><span>audits whose recommendations all show "Open" on OIG's report page (checked {BUILT}); {closed_all} all closed; {blank_status} show no status</span></div>
+</div>
+
+<div class=box><b>Reconciled with OIG's own figure.</b> OIG's December 2023 toolkit (A-07-23-01213, p.3) gives one cross-audit
+figure: 8 high-risk groups, {fmt(tot_a['toolkit_unsupported'])} errors in {fmt(tot_a['toolkit_sampled'])} sampled codes "as of November 2023". Rebuilt from the
+individual reports issued by 2023-11-30, the ledger reproduces it <b class=ok>exactly in all {exact_a} groups and in total</b>.
+Across all groups in those reports the rate is {all_a['result'].split(' - ')[0]}, beside the toolkit's "approximately 70 percent".
+<a href="method.html#reconciliation">Both filters, in full</a>.</div>
+
+<h2 id="groups">By high-risk group</h2>
+<p>All {N} audits pooled by group. A group's rate pools audits of different plans and years; it describes OIG's samples,
+which OIG drew from codes that its data mining had already flagged as likely wrong.</p>
+<div class=scroll><table class=sortable><thead><tr><th>High-risk group</th><th class=n>Audits</th><th class=n>Sampled</th><th class=n>Unsupported</th><th class=n>Rate</th><th>Toolkit group</th></tr></thead>
+<tbody>{grp_html}</tbody></table></div>
+
+<h2 id="audits">By audit</h2>
+<p>Sorted by issue date (click a column to re-sort). Money figures are exactly as each report states them, with the PDF page.
+They are never added up across reports: OIG's estimates are mostly lower confidence bounds, some refunds are limited by a
+lookback rule, and nothing here says what was repaid. Each plan's response is quoted from the report.</p>
+<div class=scroll><table class=sortable><thead><tr>
+<th>Issued</th><th>Report</th><th>Organization (contract)</th><th>Payment years</th><th class=n>Unsupported / sampled</th><th class=n>Rate</th>
+<th>Group mix</th><th>Money, as stated</th><th>Plan's response</th><th>Recommendation status</th><th>Extracted</th></tr></thead>
+<tbody>{''.join(audit_row(a) for a in audits)}</tbody></table></div>
+
+<h2 id="limits">What this does and does not show</h2>
+<ul>
+<li><b>An unsupported code is not fraud.</b> OIG found that the medical records did not support the code. Intent is a separate
+legal question. OIG notes that many errors are real conditions coded at the wrong status, such as a history of stroke coded as an acute stroke.</li>
+<li><b>These are not error rates for Medicare Advantage coding in general.</b> OIG chose the codes by data mining because they were
+likely to be wrong, then sampled within those groups.</li>
+<li><b>Headline rates are not comparable across plans.</b> Each audit tested a different mix of groups (see "Group mix"), and some
+groups (acute stroke, breast cancer) run near 100% while others (major depressive disorder, vascular claudication) run far lower.
+The table is sorted by date, not by rate, for that reason.</li>
+<li><b>Plans usually disputed the findings or the method.</b> Only {sum(a['plan_response'] == 'agreed' for a in audits)} of the {N} responses agree outright; each row quotes the response.</li>
+<li><b>"Open" or "closed" in OIG's tracker is not money recovered</b>, unless the source says so. Nothing on this page reports repayment.</li>
+<li><b>Money is never summed.</b> Estimates are mostly the lower limit of a 90% confidence interval, and refunds after a 2023 CMS rule
+are limited for payment years before 2018.</li>
+<li><b>Unit.</b> Single-plan audits count enrollee-years with one high-risk HCC each; the national stroke audit counts enrollees.
+The toolkit says "diagnosis codes". The exact reconciliation shows its counts are the same sampled items.</li>
+</ul>
+
+<h2 id="related">Related, not in the ledger</h2>
+<p>Read and excluded by the scope test (an Objective naming selected or high-risk codes <i>and</i> a sample drawn by high-risk group):</p>
+<ul>{''.join(f"<li>{('<a href=' + chr(34) + E(r['url']) + chr(34) + '>' + E(r['report_no']) + '</a>') if r['url'] else E(r['report_no'])} {E(r['issued'])}: {E(r['title'])}. <span class=sub>{E(r['decision'])}: {E(r['reason'])}</span></li>" for r in related)}</ul>
+"""
+page("index.html", "MA diagnosis-audit ledger", f"{N} HHS-OIG audits of Medicare Advantage high-risk diagnosis codes in one table, reconciled exactly with OIG's own toolkit figure.", body)
+
+# ------------------------------------------------------------------------------------------------- method
+def recon_table(f):
+    return "".join(
+        f"<tr><td>{E(r['toolkit_group'])}</td><td class=n>{E(r['toolkit_unsupported'])} / {E(r['toolkit_sampled'])}</td>"
+        f"<td class=n>{fmt(r['ledger_unsupported'])} / {fmt(r['ledger_sampled'])}</td><td class=n>{E(r['ledger_reports'])}</td>"
+        f"<td class='{'ok' if r['result'].startswith(('exact', ) ) or 'inside' in r['result'] else 'warn'}'>{E(r['result'])}</td>"
+        f"<td>{E(r['cause'])}{('<br><span class=sub>' + E(r['cause_test']) + '</span>') if r['cause_test'] and r['result'] == 'mismatch' else ''}</td></tr>"
+        for r in recon if r["filter"] == f)
+
+
+log = (D / "enumeration_log.md").read_text(encoding="utf-8")
+cand = len(rows("candidates.csv"))
+mbody = f"""
+<h1>Method</h1>
+<p class=sub>How the {N} audits were found, which were kept, how the figures were taken out, and how they were checked.</p>
+
+<h2>1. Enumeration: from OIG's own listing only</h2>
+<p>Every report came from <a href="https://oig.hhs.gov/reports/all/">oig.hhs.gov/reports/all/</a>, which is server-rendered. The filter names and values were read from the
+page's own form HTML. The text-search box was <b>not</b> used: it is ignored server-side, so a search result can never
+show that something is absent. All 293 pages of Audit-type reports (5,856 reports, every agency) were read at one request
+per second and cached. A title screen picked {cand} candidates to <i>read</i>, and each report's own Objective section and
+sample design then decided scope. No report number was guessed.</p>
+<h3>Controls</h3>
+<ul>
+<li><b>Known-answer:</b> A-07-20-01198 (MediGold) and A-02-22-01001 (Humana H2649), fixed in advance, both found. No pre-2019 report of
+this design exists; older reports back to 1990 are in the listing.</li>
+<li><b>Null, fixed in advance: failed as specified.</b> CMS reports with a 1990 date range were expected to return 0 and returned 15.
+OIG really does hold 1990 reports; the control's assumption was wrong. It is recorded as failed, not re-specified. Supplementary
+nulls (CMS 1970–1979, a 2030 date range, an agency value not in the form) each return 0.</li>
+<li><b>Second paths:</b> the listing's own <code>managed-care</code> filter (the same 51 candidates), OIG's three work-plan series pages
+(every completed project is in the ledger; 3 active projects have no report yet), and a <code>site:oig.hhs.gov</code> search. No report was found only by a second path.</li>
+</ul>
+<p>Full log: <a href="{REPO}/blob/main/data/enumeration_log.md"><code>data/enumeration_log.md</code></a>.</p>
+
+<h2>2. Scope: decided from each report's Objective and sample design</h2>
+<p>A report is in the ledger only if its Objective names selected, specific or high-risk diagnosis codes <b>and</b> its sample is drawn by
+high-risk group. That keeps the 2019–2026 "specific diagnosis codes" series and the 2026 national acute-stroke audit, whose whole sample is
+one high-risk group. It excludes the 2012–2013 risk-adjustment validation audits and eight 2021–2024 audits of "200 enrollees with at least one HCC".
+Their Objectives name no specific codes and their samples are not split by group. It also excludes a 2020 audit of codes from
+traditional-Medicare physicians. Each decision and its reason: <a href="{REPO}/blob/main/data/scope.csv"><code>data/scope.csv</code></a>.</p>
+
+<h2>3. Extraction: by rule, two paths to each count</h2>
+<p>Each PDF was converted to text three ways with <code>pdftotext</code>: plain for prose, <code>-layout</code>, and <code>-raw</code>. The
+<code>-layout</code> mode scrambles most results tables, so it is kept for reference only. The <code>-raw</code> mode gives one row per group.
+The per-group counts come from each report's appendix "Sample Details and Results" table. A report is extracted automatically only when its group rows add up to its own
+headline ("for X of the Y sampled enrollee-years"). Some reports print one table per payment year; those are summed by group. A report that fails goes to a hand list and is read from the PDF page:
+<b>{auto} reports were extracted automatically, {N - auto} by hand, 0 left unextracted.</b> A random sample of 3 automatic rows was
+checked against the PDF pages; all matched. Money is quoted exactly as stated, with its page. No model or AI call reads the reports.</p>
+
+<h2>4. Checks</h2>
+<p><code>tools/check.py</code> exits non-zero if any hard check fails:</p>
+<ul><li>the sha256 of every source file;</li>
+<li>the groups summing to the headline for every report;</li>
+<li>every rate recomputed from counts;</li>
+<li>every cited page existing, with each quote found on its page;</li>
+<li>every group name present in <code>data/group_map.csv</code>, which was written before extraction.</li></ul>
+<p>The group-map check caught a real parser bug before release (see <a href="corrections.html">corrections</a>).</p>
+
+<h2 id="reconciliation">5. Reconciliation with the toolkit (never graded, always published)</h2>
+<p>Only an exact match counts as a pass. Two filters were fixed before the data was seen: (a) reports issued on or before 2023-11-30;
+(b) reports whose payment years are all 2019 or earlier. The 65–75% band for "approximately 70 percent" was also fixed in advance.</p>
+<h3>Filter (a): issued on or before 2023-11-30</h3>
+<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody>{recon_table('a')}</tbody></table></div>
+<h3>Filter (b): payment years all ≤ 2019</h3>
+<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody>{recon_table('b')}</tbody></table></div>
+<p>The toolkit's footnote 2 says its audits span payment years 2013–2019. The reports issued by 2023-11-30 cover 2013–2018 only.
+That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked {BUILT}).</p>
+
+<h2>6. Recommendation status</h2>
+<p>Read from each report's own page on {BUILT} ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
+A status is not evidence that money was or was not recovered. {blank_status} reports show no status.</p>
+"""
+page("method.html", "Method", "How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG's toolkit.", mbody)
+
+# ------------------------------------------------------------------------------------------------- corrections
+cbody = f"""
+<h1>Corrections</h1>
+<p>Any error found after publication is listed here, with the date, the old and new values, and the cause. Report one by opening an
+issue at <a href="{REPO}/issues">{REPO.replace('https://', '')}/issues</a>.</p>
+<h2>Since publication</h2>
+<p>None.</p>
+<h2>Found and fixed before publication ({BUILT})</h2>
+<ul>
+<li><b>A group name carried footnote text.</b> In WellCare (A-04-19-07084) a footnote prints between table rows, and the parser read it
+into the next group's name. <code>check.py</code> failed on the unmapped name. Before the fix, the toolkit reconciliation was short by
+exactly that row (39 of 50 mis-keyed codes). The parser was fixed and the filter was left as it was. After the fix, all 8 groups match exactly.</li>
+<li><b>Payment years read from the wrong sentence.</b> The first rule matched "payment years 2018 and forward" in the extrapolation-rule text,
+which gave 2018 for audits of earlier years. It now reads the audit-period sentence. Filter (b) depends on this field.</li>
+<li><b>Refund figures taken from plans' comment letters.</b> The first rule searched sentence by sentence. OIG's recommendation
+lists have no full stops, so the rule skipped them and matched a later figure in the plan's appended letter (e.g. Blue Care Network, UPMC).
+For five reports it found nothing. The rule now searches OIG's own page text, and every refund comes from OIG's summary or brief page.</li>
+<li><b>A footnote marker glued to a count.</b> In Coventry (A-02-22-01020) the text extract reads "2842" for "28" with footnote 42. The row
+was read by hand: the prose says 28 of 30, and the headline confirms it.</li>
+<li><b>The pre-registered null control failed as specified</b> (see <a href="method.html">method</a>, §1). It is kept as failed.</li>
+</ul>
+"""
+page("corrections.html", "Corrections", "Corrections to the Medicare Advantage diagnosis-audit ledger, with dates and causes.", cbody)
+
+# ------------------------------------------------------------------------------------------------- about
+abody = f"""
+<h1>About &amp; disclosure</h1>
+<h2>Who made this</h2>
+<p>An independent compilation by the owner of <a href="https://pon00050.github.io/">pon00050.github.io</a>. It is not affiliated with HHS-OIG, CMS,
+any Medicare Advantage organization, any law firm or any coding vendor. No one paid for it, and the author holds no position for or against any
+plan named here.</p>
+<h2>How it was made</h2>
+<p>The code that fetches, extracts and checks the reports was written with an AI coding assistant (Claude, by Anthropic). The assistant does
+not read or summarize the reports for the data: every figure is taken from OIG's PDF text by stated rules, or by hand from a cited page, and
+is checked by <code>tools/check.py</code>. The method page lists every step and control.</p>
+<h2>Sources and licence</h2>
+<p>All findings are HHS-OIG's, from its public reports, which are works of the U.S. Government. Each row links its report. The compiled data and
+code are in the <a href="{REPO}">repository</a>; see its LICENSE file.</p>
+<h2>Named organizations</h2>
+<p>Each plan is named because a public OIG audit report names it. Each row quotes the plan's own response as OIG printed it. An unsupported code is
+not an allegation of fraud.</p>
+<h2 id="visit-counts">Visit counts</h2>
+<p>This site counts page views with <a href="https://www.goatcounter.com/">GoatCounter</a>. It records the page, the referring site, the browser
+and screen size, and a country derived from the IP address. It sets no cookies and does not store IP addresses. The counts are used only to see which
+pages are read.</p>
+"""
+page("about.html", "About and disclosure", "Who made the Medicare Advantage diagnosis-audit ledger, how, and what the site records.", abody)
+
+# ------------------------------------------------------------------------------------------------- sitemap
+sm = "".join(f"<url><loc>{BASE}{'' if f == 'index.html' else f}</loc><lastmod>{BUILT}</lastmod></url>" for f, _ in PAGES)
+(ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n', encoding="utf-8")
+print("wrote", ", ".join(f for f, _ in PAGES), "sitemap.xml")

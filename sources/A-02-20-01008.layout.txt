@@ -1,0 +1,3131 @@
+Department of Health and Human Services
+                    OFFICE OF
+
+           INSPECTOR GENERAL
+
+        MEDICARE ADVANTAGE
+           COMPLIANCE AUDIT
+
+    OF SPECIFIC DIAGNOSIS CODES
+     THAT MCS ADVANTAGE, INC.
+
+           (CONTRACT H5577)
+          SUBMITTED TO CMS
+
+     Inquiries about this report may be addressed to the Office of Public Affairs at
+                                   Public.Affairs@oig.hhs.gov.
+
+                                                                    Amy J. Frontz
+                                                             Deputy Inspector General
+
+                                                                  for Audit Services
+                                                                      March 2023
+
+                                                                     A-02-20-01008
+             Office of Inspector General
+
+                                             https://oig.hhs.gov
+
+The mission of the Office of Inspector General (OIG), as mandated by Public Law 95-452, as amended, is
+to protect the integrity of the Department of Health and Human Services (HHS) programs, as well as the
+health and welfare of beneficiaries served by those programs. This statutory mission is carried out
+through a nationwide network of audits, investigations, and inspections conducted by the following
+operating components:
+
+Office of Audit Services
+
+The Office of Audit Services (OAS) provides auditing services for HHS, either by conducting audits with
+its own audit resources or by overseeing audit work done by others. Audits examine the performance of
+HHS programs and/or its grantees and contractors in carrying out their respective responsibilities and are
+intended to provide independent assessments of HHS programs and operations. These audits help reduce
+waste, abuse, and mismanagement and promote economy and efficiency throughout HHS.
+
+Office of Evaluation and Inspections
+
+The Office of Evaluation and Inspections (OEI) conducts national evaluations to provide HHS, Congress,
+and the public with timely, useful, and reliable information on significant issues. These evaluations focus
+on preventing fraud, waste, or abuse and promoting economy, efficiency, and effectiveness of
+departmental programs. To promote impact, OEI reports also present practical recommendations for
+improving program operations.
+
+Office of Investigations
+
+The Office of Investigations (OI) conducts criminal, civil, and administrative investigations of fraud and
+misconduct related to HHS programs, operations, and beneficiaries. With investigators working in all 50
+States and the District of Columbia, OI utilizes its resources by actively coordinating with the Department
+of Justice and other Federal, State, and local law enforcement authorities. The investigative efforts of OI
+often lead to criminal convictions, administrative sanctions, and/or civil monetary penalties.
+
+Office of Counsel to the Inspector General
+
+The Office of Counsel to the Inspector General (OCIG) provides general legal services to OIG, rendering
+advice and opinions on HHS programs and operations and providing all legal support for OIG’s internal
+operations. OCIG represents OIG in all civil and administrative fraud and abuse cases involving HHS
+programs, including False Claims Act, program exclusion, and civil monetary penalty cases. In
+connection with these cases, OCIG also negotiates and monitors corporate integrity agreements. OCIG
+renders advisory opinions, issues compliance program guidance, publishes fraud alerts, and provides
+other guidance to the health care industry concerning the anti-kickback statute and other OIG enforcement
+authorities.
+               Notices
+
+       THIS REPORT IS AVAILABLE TO THE PUBLIC
+                        at https://oig.hhs.gov
+
+   Section 8M of the Inspector General Act, 5 U.S.C. App., requires
+   that OIG post its publicly available reports on the OIG website.
+
+OFFICE OF AUDIT SERVICES FINDINGS AND OPINIONS
+
+   The designation of financial or management practices as
+   questionable, a recommendation for the disallowance of costs
+   incurred or claimed, and any other conclusions and
+   recommendations in this report represent the findings and
+   opinions of OAS. Authorized officials of the HHS operating
+   divisions will make final determination on these matters.
+Report in Brief                         Medicare Advantage Compliance Audit of Specific
+                                        Diagnosis Codes That MCS Advantage, Inc.
+Date: March 2023                        (Contract H5577) Submitted to CMS
+Report No. A-02-20-01008
+                                        What OIG Found
+Why OIG Did This Audit
+                                        With respect to the nine high-risk groups covered by our audit, most of the
+Under the Medicare Advantage (MA)       selected diagnosis codes for the sampled enrollee-years that MCS submitted
+program, the Centers for Medicare &     to CMS for use in CMS’s risk adjustment program did not comply with
+Medicaid Services (CMS) makes           Federal requirements. For 183 of the 280 sampled enrollee-years, the
+monthly payments to MA                  diagnosis codes were not supported in the medical records, resulting in
+organizations according to a system     $220,577 of net overpayments.
+of risk adjustment that depends on
+the health status of each enrollee.     These errors occurred because MCS’s policies and procedures to prevent,
+Accordingly, MA organizations are       detect, and correct noncompliance with CMS’s program requirements, as
+paid more for providing benefits to     mandated by Federal regulations could be improved. On the basis of our
+enrollees with diagnoses associated     sample results, we estimated that MCS received at least $6.2 million of net
+with more intensive use of health       overpayments for these high-risk diagnosis codes in 2016 and 2017.
+care resources than to healthier
+enrollees, who would be expected to     What OIG Recommends and MCS Comments
+require fewer health care resources.
+                                        We recommend that MCS (1) refund to the Federal Government the
+To determine the health status of       $220,577 of net overpayments; (2) identify, for the high-risk diagnoses
+enrollees, CMS relies on MA             included in this report, similar instances of noncompliance that occurred
+organizations to collect diagnosis      before or after our audit period and refund any resulting overpayments to
+codes from their providers and          the Federal Government; and (3) continue its examination of its existing
+submit these codes to CMS. Some         compliance procedures to identify areas where improvements can be made
+diagnoses are at higher risk for being  to ensure that diagnosis codes that are at high risk for being miscoded
+miscoded, which may result in           comply with Federal requirements and take the necessary steps to enhance
+overpayments from CMS. For this         those procedures.
+audit, we reviewed one MA
+organization, MCS Advantage, Inc.,      MCS disagreed with some of our findings, provided additional information
+and focused on nine groups of high-     for four sampled enrollee-years, and requested that we withdraw our
+risk diagnosis codes.                   recommendations. MCS stated that our recommendations are (1) based on
+                                        flawed audit sampling and review methodologies, (2) inconsistent with the
+Our objective was to determine          Social Security Act’s actuarial equivalence mandate and CMS’s data accuracy
+whether selected diagnosis codes        and compliance requirements, and (3) not supported by the factual record.
+that MCS submitted to CMS for use in
+CMS’s risk adjustment program           After reviewing MCS’s comments and the information that MCS provided, we
+complied with Federal requirements.     revised the number of sampled enrollee-years in error from 186 to 183 for
+                                        this final report. After we had issued our draft report, CMS updated
+How OIG Did This Audit                  regulations for audits in its risk adjustment program to specify that
+                                        extrapolated overpayments could only be recouped beginning with payment
+We sampled 280 unique enrollee-         year 2018. Because our audit period covered payment years 2016 and 2017,
+years with the high-risk diagnosis      we changed our first recommendation to specify a refund of only the net
+codes for which MCS received higher     overpayments for the sampled enrollee-years. We made no changes to our
+payments for 2016 through 2017.         second and third recommendations.
+We limited our review to the portions
+of the payments that were associated
+with these high-risk diagnosis codes,
+which totaled $402,073.
+
+The full report can be found at https://oig.hhs.gov/oas/reports/region2/2001008.asp.
+                                              TABLE OF CONTENTS
+
+INTRODUCTION ............................................................................................................................1
+
+         Why We Did This Audit ....................................................................................................1
+
+         Objective ..........................................................................................................................1
+
+         Background ......................................................................................................................2
+                  Medicare Advantage Program .............................................................................2
+                  Risk Adjustment Program ....................................................................................2
+                  High-Risk Groups of Diagnoses ............................................................................4
+                  MCS Advantage, Inc. ............................................................................................6
+
+         How We Conducted This Audit........................................................................................6
+
+FINDINGS......................................................................................................................................8
+
+         Federal Requirements......................................................................................................8
+
+         Most of the Selected High-Risk Diagnosis Codes That MCS Submitted
+           to CMS Did Not Comply With Federal Requirements...................................................9
+                  Incorrectly Submitted Diagnosis Codes for Major Depressive Disorder .............10
+                  Incorrectly Submitted Diagnosis Codes for Acute Stroke....................................10
+                  Incorrectly Submitted Diagnosis Codes for Vascular Claudication......................11
+                  Incorrectly Submitted Diagnosis Codes for Breast Cancer ..................................11
+                  Incorrectly Submitted Diagnosis Codes for Colon Cancer ...................................12
+                  Incorrectly Submitted Diagnosis Codes for Prostate Cancer...............................13
+                  Incorrectly Submitted Diagnosis Codes for Lung Cancer.....................................14
+                  Incorrectly Submitted Diagnosis Codes for Acute Heart Attack..........................15
+                  Incorrectly Submitted Diagnosis Codes for Embolism.........................................16
+                  Summary of Incorrectly Submitted Diagnosis Codes ..........................................16
+
+         MCS’s Policies and Procedures To Prevent, Detect, and Correct
+           Noncompliance with Federal Requirements Could Be Improved ................................17
+
+         MCS Received Net Overpayments...................................................................................18
+
+RECOMMENDATIONS ..................................................................................................................18
+
+MCS COMMENTS AND OFFICE OF INSPECTOR GENERAL RESPONSE ..........................................18
+
+         MCS Did Not Agree With OIG’s Determinations for 4 Enrollee-Years and the
+           Classification of 2 Enrollee-Years as Errors ...................................................................19
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+Submitted to CMS (A-02-20-01008)
+                  MCS Comments....................................................................................................19
+                  OIG Response.......................................................................................................20
+
+         MCS Did Not Agree With the OIG’s Sampling, Review and Audit Methodologies ..........20
+                  OIG’s Sampling and Review Methodologies Were Biased to
+                    Identify Overpayment .......................................................................................20
+                  OIG’s Audit Methodology Was Inconsistent With CMS’s Approach ...................23
+                  OIG Did Not Account for Actuarial Equivalence or Apply a
+                    Fee-for-Service Adjuster....................................................................................23
+                  OIG Did Not Calculate Extrapolated Overpayments Consistent
+                    With CMS’s Practice ..........................................................................................24
+                  OIG Erroneously Suggests That MCS is Responsible for Guaranteeing
+                    Complete Accuracy of Submitted Data.............................................................25
+
+         MCS Did Not Agree with OIG’s Recommendation to Perform Additional Reviews
+           Before and After the Audit Period ................................................................................26
+                  MCS Comments....................................................................................................26
+                  OIG Response.......................................................................................................26
+
+         MCS Stated That the OIG Did Not Identify Specific Compliance Procedures To
+           Improve and That MCS’s Compliance Program Was Robust .......................................27
+                  MCS Comments....................................................................................................27
+                  OIG Response.......................................................................................................27
+
+APPENDICES
+
+      A: Audit Scope and Methodology .......................................................................................28
+
+      B: Related OIG Reports .......................................................................................................32
+
+      C: Statistical Sampling Methodology ..................................................................................34
+
+      D: Sample Results and Estimates........................................................................................37
+
+      E: Federal Regulations Regarding Compliance Programs That Medicare Advantage
+            Organizations Must Follow..........................................................................................38
+
+      F: MCS Comments...............................................................................................................40
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+Submitted to CMS (A-02-20-01008)
+                                                 INTRODUCTION
+
+WHY WE DID THIS AUDIT
+
+Under the Medicare Advantage (MA) program, the Centers for Medicare & Medicaid Services
+(CMS) makes monthly payments to MA organizations based in part on the characteristics of the
+enrollees being covered. Using a system of risk adjustment, CMS pays MA organizations the
+anticipated cost of providing Medicare benefits to a given enrollee, depending on such risk
+factors as the age, gender, and health status of that individual. Accordingly, MA organizations
+are paid more for providing benefits to enrollees with diagnoses associated with more intensive
+use of health care resources relative to healthier enrollees, who would be expected to require
+fewer health care resources. To determine the health status of enrollees, CMS relies on MA
+organizations to collect diagnosis codes from their providers and submit these codes to CMS.1
+We are auditing MA organizations because some diagnoses are at higher risk for being
+miscoded, which may result in overpayments from CMS.
+
+This audit is part of a series of audits in which we are reviewing the accuracy of diagnosis codes
+that MA organizations submitted to CMS.2 Using data mining techniques and considering
+discussions with medical professionals, we identified diagnoses that were at higher risk for
+being miscoded and consolidated those diagnoses into specific groups. (For example, we
+consolidated 29 major depressive disorder diagnoses into 1 group.) This audit covered MCS
+Advantage, Inc. (MCS), for contract number H5577 and focused on nine groups of high-risk
+diagnosis codes for payment years 2016 and 2017.3
+
+OBJECTIVE
+
+Our objective was to determine whether selected diagnosis codes that MCS submitted to CMS
+for use in CMS’s risk adjustment program complied with Federal requirements.
+
+1 Providers code diagnoses using the International Classification of Diseases (ICD), Clinical Modification (CM),
+Official Guidelines for Coding and Reporting (ICD Coding Guidelines). The ICD is a coding system that is used by
+physicians and other health care providers to classify and code all diagnoses, symptoms, and procedures. Effective
+October 1, 2015, CMS transitioned from the ninth version of the ICD Coding Guidelines (which we refer to as
+“ICD-9” in this report) to the tenth revision (which we refer to as “ICD-10” in this report). Each revision includes
+different diagnosis code sets.
+
+2 See Appendix B for related Office of Inspector General reports.
+
+3 All subsequent references to “MCS” in this report refer solely to contract number H5577.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  1
+BACKGROUND
+
+Medicare Advantage Program
+
+The MA program offers beneficiaries managed care options by allowing them to enroll in
+private health care plans rather than having their care covered through Medicare’s traditional
+fee-for-service program.4 Beneficiaries who enroll in these plans are known as enrollees. To
+provide benefits to enrollees, CMS contracts with MA organizations, which in turn contract with
+providers (including hospitals) and physicians.
+
+Under the MA program, CMS makes advance payments each month to MA organizations for
+the expected costs of providing health care coverage to enrollees. These payments are not
+adjusted to reflect the actual costs that the organizations incurred for providing benefits and
+services. Thus, MA organizations will either realize profits if their actual costs of providing
+coverage are less than the CMS payments or incur losses if their costs exceed the CMS
+payments.
+
+For 2020, CMS paid MA organizations $317.1 billion, which represented 34 percent of all
+Medicare payments for that year.
+
+Risk Adjustment Program
+
+Federal requirements mandate that payments to MA organizations be based on the anticipated
+cost of providing Medicare benefits to a given enrollee and, in doing so, also account for
+variations in the demographic characteristics and health status of each enrollee.5
+
+CMS uses two principal components to calculate the risk-adjusted payment that it will make to
+an MA organization for an enrollee: a base rate that CMS sets using bid amounts received from
+the MA organization and the risk score for that enrollee. These are described as follows:
+
+    • Base rate: Before the start of each year, each MA organization submits bids to CMS that
+         reflect the MA organization’s estimate of the monthly revenue required to cover an
+         enrollee with an average risk profile.6 CMS compares each bid to a specific benchmark
+         amount for each geographic area to determine the base rate that an MA organization is
+         paid for each of its enrollees.7
+
+4 The Balanced Budget Act of 1997, P.L. No. 105-33, as modified by section 201 of the Medicare Prescription Drug,
+Improvement, and Modernization Act, P.L. No. 108-173, established the MA program.
+
+5 The Social Security Act (the Act) §§ 1853(a)(1)(C) and (a)(3); 42 CFR § 422.308(c).
+
+6 The Act § 1854(a)(6); 42 CFR § 422.254 et seq.
+
+7 CMS’s bid-benchmark comparison also determines whether the MA organization must offer supplemental
+benefits or must charge a basic beneficiary premium for the benefits.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                   2
+    • Risk score: A risk score is a relative measure that reflects the additional or reduced costs
+         that each enrollee is expected to incur compared with the costs incurred by enrollees on
+         average. CMS calculates risk scores based on an enrollee’s health status (discussed
+         below) and demographic characteristics (such as the enrollee’s age and gender). This
+         process results in an individualized risk score for each enrollee, which CMS calculates
+         annually.
+
+To determine an enrollee’s health status for purposes of calculating the risk score, CMS uses
+diagnoses that the enrollee receives from acceptable data sources, including certain physicians
+and hospitals. MA organizations collect the diagnosis codes from providers based on
+information documented in the medical records and submit these codes to CMS. CMS then
+maps certain diagnosis codes, on the basis of similar clinical characteristics and severity and
+cost implications, into Hierarchical Condition Categories (HCCs).8 Each HCC has a factor (which
+is a numerical value) assigned to it for use in each enrollee’s risk score.
+
+As a part of the risk adjustment program, CMS consolidates certain HCCs into related-disease
+groups. Within each of these groups, CMS assigns an HCC for only the most severe
+manifestation of a disease in a related-disease group. Thus, if MA organizations submit
+diagnosis codes for an enrollee that map to more than one of the HCCs in a related-disease
+group, only the most severe HCC will be used in determining the enrollee’s risk score.
+
+For enrollees who have certain combinations of HCCs, CMS assigns a separate factor that
+further increases the risk score. CMS refers to these combinations as disease interactions. For
+example, if MA organizations submit diagnosis codes for an enrollee that map to the HCCs for
+lung cancer and immune disorders, CMS assigns a separate factor for this disease interaction.
+By doing so, CMS increases the enrollee’s risk score for each of the two HCC factors and by an
+additional factor for the disease interaction.
+
+The risk adjustment program is prospective. Specifically, CMS uses the diagnosis codes that the
+enrollee received for 1 year (known as the service year) to determine HCCs and calculate risk
+scores for the following calendar year (known as the payment year). Thus, an enrollee’s risk
+score does not change for the year in which a diagnosis is made. Instead, the risk score changes
+for the entirety of the year after the diagnosis has been made. Further, the risk score
+calculation is an additive process—as HCC factors (and, when applicable, disease interaction
+factors) accumulate, an enrollee’s risk score increases, and the monthly risk-adjusted payment
+to the MA organization also increases. In this way, the risk adjustment program compensates
+MA organizations for the additional risk of providing coverage to enrollees expected to require
+more health care resources.
+
+CMS multiplies the risk scores by the base rates to calculate the total monthly Medicare
+payment that an MA organization receives for each enrollee before applying the budget
+
+8 During our audit period CMS calculated risk scores based on the Version 22 CMS-HCC model.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  3
+sequestration reduction.9 Thus, if the factors used to determine an enrollee’s risk score are
+incorrect, CMS will make an improper payment to an MA organization. Specifically, if medical
+records do not support the diagnosis codes that an MA organization has submitted to CMS, the
+HCCs are unvalidated, which will cause overstated enrollee risk scores and overpayments from
+CMS.10 Conversely, if medical records support diagnosis codes that an MA organization does
+not submit to CMS, validated HCCs may not be included in enrollees’ risk scores, which may
+cause the risk scores to be understated and may result in underpayments.
+
+High-Risk Groups of Diagnoses
+
+Using data mining techniques and discussions with medical professionals, we identified
+diagnoses that were at higher risk for being miscoded and consolidated those diagnoses into
+specific groups. For this audit, we focused on nine high-risk groups:
+
+    • Major depressive disorder: An enrollee received a major depressive disorder diagnosis
+         (that mapped to the HCC for Major Depressive, Bipolar, and Paranoid Disorders) during
+         the service year but did not have an antidepressant medication dispensed on his or her
+         behalf. In these instances, a major depressive disorder diagnosis may not be supported
+         in the medical records.
+
+    • Acute stroke: An enrollee received one acute stroke diagnosis (that mapped to the HCC
+         for Ischemic or Unspecified Stroke) on one physician claim during the service year but
+         did not have that diagnosis on a corresponding inpatient or outpatient hospital claim. In
+         these instances, a diagnosis of history of stroke (which does not map to an HCC)
+         typically should have been used.
+
+    • Vascular claudication: An enrollee received one diagnosis related to vascular
+         claudication (that mapped to the HCC for Vascular Disease) during the service year, but
+         had not received one of these diagnoses during the 2 preceding years and had
+         medication dispensed on his or her behalf that is frequently dispensed for a diagnosis of
+
+9 Budget sequestration refers to automatic spending cuts that occurred through the withdrawal of funding for
+certain Federal Government programs, including the MA program, as provided in the Budget Control Act of 2011
+(BCA) (P.L. No. 112-25 (Aug. 2, 2011)). Under the BCA, the sequestration of mandatory spending began in April
+2013.
+
+10 42 CFR § 422.310(e) requires MA organizations (when undergoing an audit conducted by the Secretary) to
+submit “medical records for the validation of risk adjustment data.” For purposes of this report, we use the terms
+“supported” or “unsupported” to denote whether or not the reviewed diagnoses were evidenced in the medical
+records. If our audit determines that the diagnoses are supported or unsupported, we accordingly use the terms
+“validated” or “unvalidated” with respect to the associated HCC.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                    4
+    neurogenic claudication.11 In these instances, the diagnosis related to vascular
+    claudication may not be supported in the medical records.
+
+• Breast cancer: An enrollee received one breast cancer diagnosis (that mapped to the
+    HCC for Breast, Prostate, and Other Cancers and Tumors) during the service year but did
+    not have surgical therapy, radiation treatments, or chemotherapy drug treatments
+    administered within a 6-month period before or after the diagnosis. In these instances,
+    a diagnosis of history of breast cancer (which does not map to an HCC) typically should
+    have been used.
+
+• Colon cancer: An enrollee received a colon cancer diagnosis (that mapped to the HCC for
+    Colorectal, Bladder, and Other Cancers) during the service year but did not have surgical
+    therapy, radiation treatments, or chemotherapy drug treatments administered within a
+    6-month period before or after the diagnosis. In these instances, a diagnosis of history
+    of colon cancer (which does not map to an HCC) typically should have been used.
+
+• Prostate cancer: An enrollee 74 years of age or younger received one prostate cancer
+    diagnosis (that mapped to the HCC for Breast, Prostate, and Other Cancers and Tumors)
+    during the service year but did not have surgical therapy, radiation treatments or
+    chemotherapy drug treatments administered within a 6-month period before or after
+    the diagnosis. In these instances, a diagnosis of history of prostate cancer (which does
+    not map to an HCC) typically should have been used.
+
+• Lung cancer: An enrollee received one lung cancer diagnosis (that mapped to the HCC
+    for Lung and Other Severe Cancers) during the service year but did not have surgical
+    therapy, radiation treatments, or chemotherapy drug treatments administered within a
+    6-month period either before or after the diagnosis. In these instances, a diagnosis of
+    history of lung cancer (which does not map to an HCC) typically should have been used.
+
+• Acute heart attack: An enrollee received one diagnosis that mapped to either the HCC
+    for Acute Myocardial Infarction or to the HCC for Unstable Angina and Other Acute
+    Ischemic Heart Disease (Acute Heart Attack HCCs) on only one physician or outpatient
+    claim during the service year but did not have that diagnosis on a corresponding
+    inpatient hospital claim (either within 60 days before or 60 days after the physician or
+    outpatient claim). In these instances, a diagnosis indicating a history of a myocardial
+    infarction (which does not map to an HCC) typically should have been used.
+
+• Embolism: An enrollee received one diagnosis that mapped to either the HCC for
+    Vascular Disease or to the HCC for Vascular Disease with Complications (Embolism
+
+11 Vascular claudication and neurogenic claudication are different diagnoses. Vascular claudication is a condition
+that can result in leg pain while walking and is caused by insufficient blood flow. Neurogenic claudication is a
+condition that can also result in leg pain but is caused by damage to the neurological system, namely the spinal
+cord and nerves.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                    5
+         HCCs) during the service year but did not have an anticoagulant medication dispensed
+         on his or her behalf. An anticoagulant medication is typically used to treat an embolism.
+         In these instances, a diagnosis of history of embolism (an indication that the provider is
+         evaluating a prior acute embolism diagnosis, which does not map to an HCC) typically
+         should have been used.
+
+In this report, we refer to the diagnosis codes associated with these groups as “high-risk
+diagnosis codes.”
+
+MCS Advantage, Inc.
+
+MCS is an MA organization based in San Juan, Puerto Rico. As of December 2017, MCS
+provided coverage under contract number H5577 to 191,297 enrollees. For the 2016 and 2017
+payment years (audit period), CMS paid MCS approximately $3 billion to provide coverage to its
+enrollees.12, 13
+
+HOW WE CONDUCTED THIS AUDIT
+
+Our audit included enrollees on whose behalf providers documented diagnosis codes that
+mapped to one of the nine high-risk groups during the 2015 and 2016 service years, for which
+MCS received increased risk-adjusted payments for payment years 2016 and 2017, respectively.
+Because enrollees could be classified into more than one high-risk group or could have high-risk
+diagnosis codes documented in more than 1 year, we classified these individuals according to
+the condition and the payment year, which we refer to as “enrollee-years.”
+
+We identified 20,672 unique enrollee-years and limited our review to the portions of the
+payments that were associated with these high-risk diagnosis codes ($27,414,499). We
+selected for audit a stratified random sample of 280 enrollee-years as shown in Table 1
+(following page).
+
+12 The 2016 and 2017 payment year data were the most recent data available at the start of the audit.
+
+13 All of the payment amounts that CMS made to MCS and the overpayment amounts that we identified in this
+report reflect the budget sequestration reduction.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                           6
+                                  Table 1: Sampled Enrollee-Years
+
+                                  Number of Sampled
+
+High-Risk Group                   Enrollee-Years
+
+1. Major depressive disorder                                       40
+
+2. Acute stroke                                                    30
+
+3. Vascular claudication                                           30
+
+4. Breast cancer                                                   30
+
+5. Colon cancer                                                    30
+
+6. Prostate cancer                                                 30
+
+7. Lung cancer                                                     30
+
+8. Acute heart attack                                              30
+
+9. Embolism                                                        30
+
+Total for All High-Risk Groups                                     280
+
+MCS provided medical records as support for the selected diagnosis codes associated with 262
+of the 280 sampled enrollee-years.14 We used an independent medical review contractor to
+review the medical records to determine whether the HCCs associated with the sampled
+enrollee-years were validated. For the HCCs that were not validated, if the contractor
+identified a diagnosis code that should have been submitted to CMS instead of the selected
+diagnosis code, or we identified another diagnosis code (on CMS’s systems) that mapped to an
+HCC in the related-disease group, we included the financial impact of the resulting HCC (if any)
+in our calculation of overpayments.
+
+We conducted this performance audit in accordance with generally accepted government
+auditing standards. Those standards require that we plan and perform the audit to obtain
+sufficient, appropriate evidence to provide a reasonable basis for our findings and conclusions
+based on our audit objectives. We believe that the evidence obtained provides a reasonable
+basis for our findings and conclusions based on our audit objectives.
+
+Appendix A contains the details of our audit scope and methodology, Appendix C contains our
+statistical sampling methodology, and Appendix D contains our sample results and estimates.
+Appendix E contains Federal regulations regarding MA organizations’ compliance programs.
+
+14 MCS could not provide medical records for the remaining 18 sampled enrollee-years.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  7
+                                                    FINDINGS
+
+With respect to the nine high-risk groups covered by our audit, most of the selected diagnosis
+codes for the sampled enrollee-years that MCS submitted to CMS for use in CMS’s risk
+adjustment program did not comply with Federal requirements. For 97 of the 280 sampled
+enrollee-years, the medical records validated the reviewed HCCs.15 However, for the remaining
+183 enrollee-years, either the medical records that MCS provided did not support the diagnosis
+codes or MCS could not locate the medical records to support the diagnosis codes and the
+associated HCCs were therefore not validated. As a result, MCS received $220,577 in net
+overpayments.
+
+As demonstrated by the errors found in our sample, MCS’s policies and procedures to prevent,
+detect, and correct noncompliance with CMS’s program requirements, as mandated by Federal
+regulations, could be improved. On the basis of our sample results, we estimated that MCS
+received at least $6.2 million of net overpayments for 2016 and 2017.16
+
+FEDERAL REQUIREMENTS
+
+Payments to MA organizations are adjusted for risk factors, including the health status of each
+enrollee (the Social Security Act § 1853(a)). CMS applies a risk factor based on data obtained
+from the MA organizations (42 CFR § 422.308).
+
+Federal regulations state that MA organizations must follow CMS’s instructions and submit to
+CMS the data necessary to characterize the context and purposes of each service provided to a
+Medicare enrollee by a provider, supplier, physician, or other practitioner (42 CFR
+§ 422.310(b)). MA organizations must obtain risk adjustment data required by CMS from the
+provider, supplier, physician, or other practitioner that furnished the item or service (42 CFR
+§ 422.310(d)(3)).
+
+Federal regulations also state that MA organizations are responsible for the accuracy,
+completeness, and truthfulness of the data submitted to CMS for payment purposes and that
+such data must conform to all relevant national standards (42 CFR § 422.504(l) and 42 CFR
+§ 422.310(d)(1)). In addition, MA organizations must contract with CMS and agree to follow
+CMS’s instructions, including the Medicare Managed Care Manual (the Manual) (42 CFR
+§ 422.504(a)).
+
+15 For five of these enrollee-years, MCS submitted hardship exception requests to OIG indicating that medical
+records were destroyed in the aftermath of Hurricane Maria in September 2017; therefore, we did not consider
+these enrollee-years as errors in our sample.
+
+16 Specifically, we estimated that MCS received at least $6,255,434 of net overpayments. To be conservative, we
+estimate net overpayments at the lower limit of a two-sided 90-percent confidence interval. Lower limits
+calculated in this manner are designed to be less than the actual overpayment total 95 percent of the time.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                 8
+CMS has provided instructions to MA organizations regarding the submission of data for risk
+scoring purposes (the Manual, chap. 7 (last rev. Sept. 19, 2014)). Specifically, CMS requires all
+submitted diagnosis codes to be documented in the medical record and to be documented as a
+result of a face-to-face encounter (the Manual, chap. 7, § 40). The diagnosis must be coded
+according to the International Classification of Diseases, Clinical Modification, Official
+Guidelines for Coding and Reporting (42 CFR § 422.310(d)(1) and 45 CFR §§ 162.1002(b)(1) and
+(c)(2)–(3)). Further, the MA organizations must implement procedures to ensure that
+diagnoses come only from acceptable data sources, which include hospital inpatient facilities,
+hospital outpatient facilities, and physicians (the Manual, chap. 7, § 40).
+
+Federal regulations state that MA organizations must monitor the data that they receive from
+providers and submit to CMS. Federal regulations also state that MA organizations must “adopt
+and implement an effective compliance program, which must include measures that prevent,
+detect, and correct non-compliance with CMS’ program requirements . . . .” Further, MA
+organizations must establish and implement an effective system for routine monitoring and
+identification of compliance risks (42 CFR § 422.503(b)(4)(vi)).
+
+MOST OF THE SELECTED HIGH-RISK DIAGNOSIS CODES THAT MCS SUBMITTED TO CMS DID
+NOT COMPLY WITH FEDERAL REQUIREMENTS
+
+Most of the high-risk diagnosis codes that MCS submitted to CMS for use in CMS’s risk
+adjustment program did not comply with Federal requirements. Specifically, and as shown in
+the figure below, the medical records for 183 of the 280 sampled enrollee-years did not
+support the diagnosis codes. In these instances, MCS should not have submitted the diagnosis
+codes to CMS and received the resulting net overpayments.
+
+                                    Figure: Analysis of High-Risk Groups
+
+40 36
+
+35                 28                                                           29
+                             24
+30                                      25       26                      22                          22
+
+25                                          4           21
+                                            Colon
+20                                          Cancer
+
+15                                6                  9                8                           8
+
+10     4                             5
+
+5               2                                                            1
+
+0
+
+    Major Acute Stroke Vascular Breast               Prostate Lung Cancer Acute Heart Embolism
+
+    Depressive     Claudication Cancer               Cancer                  Attack
+
+    Disorder
+
+                                     Iii Supported Iii Not Supported
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                         9
+Incorrectly Submitted Diagnosis Codes for Major Depressive Disorder
+
+MCS incorrectly submitted diagnosis codes for major depressive disorder for 4 of 40 sampled
+enrollee-years. Specifically, for the 4 enrollee-years, the medical records in each case did not
+contain sufficient information to support a major depressive disorder diagnosis. For all four
+enrollee-years, the independent medical review contractor noted that “there is no
+documentation of any condition that will result in the assignment of [the Major Depressive,
+Bipolar, and Paranoid Disorders] HCC.”
+
+As a result of these errors, the HCC for Major Depressive, Bipolar, and Paranoid Disorders was
+not validated, and MCS received $6,740 in overpayments for these 4 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Acute Stroke
+
+MCS incorrectly submitted diagnosis codes for acute stroke for 28 of 30 sampled enrollee-years.
+Specifically:
+
+    • For 14 enrollee-years, the medical records in each case did not support an acute stroke
+         diagnosis.
+
+         For example, for 1 enrollee-year, the independent medical review contractor stated that
+         “there is no evidence of an acute stroke or any related condition that would result in an
+         assignment of the submitted HCC [for Ischemic or Unspecified Stroke] or a related HCC.
+         The submitted record is a physician record. The patient was seen in an office visit. Test
+         results indicate calcified plaque of the right carotid bulb17 [diagnosis] which does not
+         result in an HCC.”
+
+    • For 12 enrollee-years, the medical records indicated in each case that the individual had
+         previously had a stroke, but the records did not justify an acute stroke diagnosis at the
+         time of the physician’s service.
+
+         For example, for 1 enrollee-year, the medical record (for a service that occurred in 2016)
+         indicated that the individual had an acute stroke in 2012. The independent medical
+         review contractor noted that “there is no evidence of an acute stroke, however the
+         patient has hemiparesis from an old stroke.” The hemiparesis diagnosis was submitted
+         to CMS and the related HCC was factored into the payment for the enrollee-year. The
+         history of acute stroke diagnosis code does not map to an HCC.
+
+    • For the remaining 2 enrollee-years, MCS was unable to provide medical record
+         documentation to support the acute stroke diagnoses; therefore, the HCC for Ischemic
+         or Unspecified Stroke was not validated.
+
+17 Specifically, the patient was diagnosed as having a condition which reduces blood flow to the brain and can
+cause a stroke.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                10
+As a result of these errors, the HCC for Ischemic or Unspecified Stroke was not validated, and
+MCS received $38,087 in overpayments for these 28 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Vascular Claudication
+
+MCS incorrectly submitted diagnosis codes for vascular claudication for 6 of 30 sampled
+enrollee-years. Specifically:
+
+• For 3 enrollee-years, the medical records in each case did not support a vascular
+    claudication diagnosis.
+
+Specifically, for all 3 enrollee-years, the independent medical review contractor noted
+that “there is no documentation of any condition that will result in the assignment of
+HCC [Vascular Disease] . . . .”
+
+• For the remaining 3 enrollee-years, MCS was unable to provide medical record
+    documentation to support the vascular claudication diagnoses; therefore, the Vascular
+    Disease HCC was not validated.
+
+As a result of these errors, the HCC for Vascular Disease was not validated, and MCS received
+$7,173 in overpayments for these 6 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Breast Cancer
+
+MCS incorrectly submitted diagnosis codes for breast cancer for 25 of 30 sampled enrollee-
+years. Specifically:
+
+• For 12 enrollee-years, the medical records in each case did not support a breast cancer
+    diagnosis.
+
+For example, for 8 enrollee-years, the independent medical review contractor noted
+that the medical records included a negative or non-conclusive mammography which
+does not support the assignment of the Breast, Prostate, and Other Cancers and Tumors
+HCC.
+
+• For 11 enrollee-years, the medical records indicated in each case that the individual had
+    previously had breast cancer, but the records did not justify a breast cancer diagnosis at
+    the time of the physician’s service.
+
+For example, for 2 enrollee-years, the independent medical review contractor noted
+that “there is no documentation of any condition that will result in the assignment of
+[Breast, Prostate, and Other Cancers and Tumors] HCC. There is documentation of a
+past medical history of breast cancer [diagnosis] which does not result in an HCC.”
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  11
+• For 1 enrollee-year, MCS submitted a breast cancer diagnosis code (which was not
+    supported in the medical records) instead of a diagnosis code for metastatic breast
+    cancer (which was supported in the medical records). The independent medical review
+    contractor noted that “there is documentation of a past medical history of breast cancer
+    with metastasis [diagnosis] that results in [the HCC for Metastatic Cancer and Acute
+    Leukemia] which should have been assigned instead of the submitted [HCC for Breast,
+    Prostate, and Other Cancers and Tumors].” Because this HCC was a more severe
+    manifestation of the related disease group, this error caused an underpayment.
+
+• For the remaining 1 enrollee-year, MCS was unable to provide medical record
+    documentation to support the breast cancer diagnosis; therefore, the Breast, Prostate,
+    and Other Cancers and Tumors HCC was not validated.
+
+As a result of these errors, the HCC for Breast, Prostate, and Other Cancers and Tumors was not
+validated, and MCS received $7,202 in net overpayments for these 25 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Colon Cancer
+
+MCS incorrectly submitted diagnosis codes for colon cancer for 26 of 30 sampled enrollee-
+years. Specifically:
+
+• For 16 enrollee-years, the medical records indicated in each case that the individual had
+    previously had colon cancer, but the records did not justify a colon cancer diagnosis at
+    the time of the physician’s service.
+
+For example, for 7 enrollee-years, the independent medical review contractor noted
+“there is no documentation of a diagnosis that results in the assignment of [Colorectal,
+Bladder, and Other Cancers] HCC. There is documentation of a past medical history of
+colon cancer [diagnosis], which does not result in an HCC.”
+
+• For 7 enrollee-years, the medical records in each case did not contain sufficient
+    information to support a colon cancer diagnosis.
+
+For example, for 5 enrollee-years the independent medical review contractor noted
+“there is no documentation of any condition that will result in assignment of [Colorectal,
+Bladder, and Other Colon Cancers] HCC.”
+
+• For 2 enrollee-years, the medical records in each case did not support a colon cancer
+    diagnosis; however, for each of these enrollee-years, we identified support for another
+    diagnosis that mapped to an HCC for a less severe manifestation of the related-disease
+    group. Accordingly, MCS should not have received an increased payment for the colon
+    cancer diagnosis, but it should have received a lesser increased payment for the other
+    diagnosis identified.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  12
+         For example, for 1 enrollee-year the independent medical review contact noted “there
+         is no documentation of any condition that will result in the assignment of [Colorectal,
+         Bladder, and Other Cancers] HCC”. However, the assignment of “[Breast, Prostate, and
+         Other Cancers and Tumors] HCC was substantiated based on the assessment of
+         malignant neoplasm of the lower arm (diagnosis).”
+
+    • For the remaining 1 enrollee-year, MCS was unable to provide medical record
+         documentation to support the colon cancer diagnosis; therefore, the Colorectal,
+         Bladder, and Other Cancers HCC was not validated.
+
+As a result of these errors, the Colorectal, Bladder, and Other Cancers HCC was not validated,
+and MCS received $29,758 in overpayments for these 26 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Prostate Cancer
+
+MCS incorrectly submitted diagnosis codes for prostate cancer for 21 of 30 sampled enrollee-
+years. Specifically:
+
+    • For 14 enrollee-years, the medical records indicated in each case that the individual had
+         previously had prostate cancer, but the records did not justify a prostate cancer
+         diagnosis at the time of the physician’s service.
+
+         For example, for 5 enrollee-years, the independent medical review contractor noted
+         that “there is no documentation of any condition that will result in the assignment of
+         [Breast, Prostate, and Other Cancers and Tumors] HCC. There is documentation of a past
+         medical history of prostate cancer [diagnosis] that does not result in an HCC.”
+
+    • For 5 enrollee-years, the medical records in each case did not support a prostate cancer
+         diagnosis.
+
+         For all 5 enrollee-years, the independent medical review contractor noted that “there is
+         no documentation of any condition that will result in the assignment of [Breast,
+         Prostate, and Other Cancers and Tumors] HCC.”
+
+    • For the remaining 2 enrollee-years, MCS was unable to provide medical record
+         documentation to support the prostate cancer diagnoses; therefore, the Breast,
+         Prostate, and Other Cancers and Tumors HCC was not validated.
+
+As a result of these errors, the Breast, Prostate, and Other Cancers and Tumors HCC was not
+validated, and MCS received $12,426 in overpayments for these 21 sampled enrollee-years.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  13
+Incorrectly Submitted Diagnosis Codes for Lung Cancer
+
+MCS incorrectly submitted diagnosis codes for lung cancer for 22 of 30 sampled enrollee-years.
+Specifically:
+
+    • For nine enrollee-years, the medical records in each case did not support a lung cancer
+         diagnosis.
+
+         For example, for 1 enrollee-year, the independent medical review contractor noted that
+         “there is no documentation of any condition that will result in the assignment of [Lung
+         and Other Severe Cancers] HCC. There is documentation of left lung mass18 [diagnosis]
+         that does not result in an HCC.”
+
+    • For 7 enrollee-years, the medical records in each case did not support a lung cancer
+         diagnosis; however, for each of these enrollee-years, we identified support for another
+         diagnosis that mapped to an HCC for a less severe manifestation of the related-disease
+         group. Accordingly, MCS should not have received an increased payment for the lung
+         cancer diagnosis, but it should have received a lesser increased payment for the other
+         diagnosis identified.
+
+         For example, for 3 enrollee-years, the independent medical review contractor noted
+         that there is no documentation of any condition that will result in the assignment of
+         [Lung and other Severe Cancers] HCC. However, we identified documentation
+         supporting the [Breast, Prostate, and Other Cancers and Tumors] HCC.
+
+    • For 3 enrollee-years, the medical records indicated in each case that the individual had
+         previously had lung cancer, however, the records did not justify a lung cancer diagnosis
+         at the time of the physician’s service.
+
+         For all 3 enrollee-years, the independent medical review contractor noted that “there is
+         no documentation of any condition that will result in the assignment of [Lung and Other
+         Severe Cancers] HCC. There is documentation of a past medical history of lung cancer
+         [diagnosis] that does not result in an HCC.”
+
+    • For 2 enrollee-years, MCS was unable to provide medical record documentation to
+         support the lung cancer diagnoses; therefore, the Lung and Other Severe Cancers HCC
+         was not validated.
+
+    • For the 1 remaining enrollee-year, MCS submitted a lung cancer diagnosis code (which
+         was not supported in the medical records) instead of a diagnosis code for secondary
+         malignant neoplasm of unspecified lung (which was supported in the medical records).
+
+18 A lung mass is defined as an abnormal spot or area in the lungs larger than 3 centimeters (cm), about 1.5 inches,
+in size. Around 4 to 5 percent of masses found in the lungs turn out to be lung cancer.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  14
+         The independent medical review contractor noted that the “HCC [for Lung, Upper
+         Digestive Tract, and Other Severe Cancers] was substantiated based on the assessment
+         of secondary malignant neoplasm of the lung (diagnosis).” This error caused an
+         underpayment.
+
+As a result of these errors, the Lung and Other Severe Cancers HCC was not validated, and MCS
+received $66,348 in net overpayments for these 22 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Acute Heart Attack
+
+MCS incorrectly submitted diagnosis codes for acute heart attack for 29 of 30 sampled enrollee-
+years. Specifically:
+
+    • For 13 enrollee-years, the medical records in each case did not support a myocardial
+         infarction diagnosis; however, for each of these enrollee-years, we identified support for
+         another diagnosis that mapped to an HCC for a less severe manifestation of the related-
+         disease group. Accordingly, MCS should not have received an increased payment for
+         the myocardial infarction diagnosis, but it should have received a lesser increased
+         payment for the other diagnosis identified.
+
+         For example, for 7 enrollee-years, the independent medical review contractor noted
+         that “there is no documentation of any condition that will result in the assignment of
+         [Unstable Angina and Other Acute Ischemic Heart Disease] HCC. However, we identified
+         a diagnosis that will result in the assignment of the [Angina Pectoris] HCC.”
+
+    • For nine enrollee-years, the medical records in each case did not support a diagnosis
+         that mapped to an Acute Heart Attack HCC.
+
+         For example, for 4 enrollee-years, the independent medical review contractor noted
+         that “there is no documentation of any condition that will result in assignment of [Acute
+         Myocardial Infarction] HCC.”
+
+    • For 6 enrollee-years, the medical records in each case noted that the individual had a
+         past history of an old myocardial infarction,19 but the records did not justify a
+         myocardial infarction diagnosis at the time of the physician’s service.
+
+         For example, for 2 enrollee-years, the independent medical review contractor noted
+         that “there is no documentation of any condition that will result in assignment of
+         [Unstable Angina and Other Acute Ischemic Heart Disease] HCC. There is
+
+19 An “old myocardial infarction” is a distinct diagnosis that represents a myocardial infarction that occurred more
+than 4 weeks previously, has no current symptoms directly associated with that myocardial infarction, and requires
+no current care.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  15
+documentation of a past medical history of myocardial infarction which does not result
+in an HCC.”
+
+• For the remaining 1 enrollee-year, MCS was unable to provide medical record
+    documentation that mapped to an Acute Heart Attack HCC; therefore, an Acute Heart
+    Attack HCC was not validated.
+
+As a result of these errors, the Acute Heart Attack HCCs were not validated, and MCS received
+$27,329 in overpayments for these 29 sampled enrollee-years.
+
+Incorrectly Submitted Diagnosis Codes for Embolism
+
+MCS incorrectly submitted diagnosis codes for embolism for 22 of 30 sampled enrollee-years.
+Specifically:
+
+• For 19 enrollee-years, the medical records in each case did not support an embolism
+    diagnosis.
+
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“there is no documentation of any condition that will result in the assignment of
+[Vascular Disease] HCC. There is documentation of ruled out deep vein thrombosis
+[diagnosis] that would not be coded based on inpatient guidelines of ruled out
+diagnoses.”
+
+• For 2 enrollee-years, the medical records indicated in each case that the individual had
+    previously had an embolism, but the records did not justify an embolism diagnosis at
+    the time of the physician’s service.
+
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“there is no documentation of any condition that will result in assignment of [Vascular
+Disease] HCC. There is documentation of a personal history of deep vein thrombosis
+[diagnosis] that does not result in an HCC.”
+
+• For the remaining 1 enrollee-year, MCS was unable to provide medical record
+    documentation to support a diagnosis that mapped to an Embolism HCC; therefore, an
+    Embolism HCC was not validated.
+
+As a result of these errors, the Embolism HCCs were not validated, and MCS received $25,515 in
+overpayments for these 22 sampled enrollee-years.
+
+Summary of Incorrectly Submitted Diagnosis Codes
+
+In summary and with respect to the nine high-risk groups covered by our audit, MCS received
+$220,577 in net overpayments for the 183 sampled enrollee-years.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  16
+MCS’S POLICIES AND PROCEDURES TO PREVENT, DETECT, AND CORRECT NONCOMPLIANCE
+WITH FEDERAL REQUIREMENTS COULD BE IMPROVED
+
+The errors we identified occurred because MCS’s policies and procedures to prevent, detect,
+and correct noncompliance with CMS’s program requirements, as mandated by Federal
+regulations (42 CFR § 422.503(b)(4)(vi)), could be improved.
+
+During our audit period, MCS had compliance procedures to determine whether the diagnosis
+codes used to calculate risk-adjusted payments were correct. These procedures included
+preventive measures (e.g., MCS educated providers on several topics, including the quality of
+the medical record documentation and guidance on listing accurate diagnosis codes on claims).
+In addition, MCS educated its providers to actively monitor, evaluate, assess, and treat
+conditions related to diagnoses during face-to-face encounters and emphasized that conditions
+related to codes that no longer exist should be clearly documented as historical in patients’
+records.
+
+MCS’s compliance procedures also included detective and corrective measures such as internal
+audits of the diagnosis codes that its providers submitted. MCS focused on diagnosis codes that
+(1) MCS had identified as having potential errors and (2) had been submitted only one time
+during the year by a single provider. In addition, MCS conducted specific reviews of certain
+high-risk diagnosis codes that it had identified as being at a higher risk for being miscoded.20
+Although MCS provided guidance to coders on how to review diagnoses that MCS had
+designated as high risk, including diagnosis codes for acute stroke, acute heart attack, and
+embolism, its compliance procedures were limited in that they only provided for the correction
+of errors found in its reviews and did not include steps to identify the root cause of the errors
+or to detect and correct systemic errors (if identified).
+
+MCS did not provide medical records for 13 of the enrollee-years. MCS indicated that, in some
+instances, the provider no longer existed, therefore medical records could not be obtained.
+We requested MCS to provide us the reason(s) for the large number of enrollee-years with
+miscoded diagnoses identified during the review. However, MCS did not provide any reasons
+for these errors.
+
+Based on our assessment of the policies and procedures that were in place for our audit period,
+and because the diagnosis codes for 183 of the 280 sampled enrollee-years were not supported
+by the medical records, we believe that MCS’s compliance procedures to prevent, detect, and
+correct incorrect high-risk diagnosis codes could be improved.
+
+20 The reviews performed by MCS included various HCCs. Only one of the HCCs reviewed by MCS corresponded to
+an HCC in our sample.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  17
+MCS RECEIVED NET OVERPAYMENTS
+
+As a result of the errors we identified, the HCCs for these high-risk diagnosis codes were not
+
+validated. On the basis of our sample results, we estimated that MCS received at least
+$6.2 million in net overpayments for 2016 and 2017 (Appendix D).21
+
+Because of Federal regulations that limit the use of extrapolation in Risk Adjustment Data
+Validation (RADV) audits for recovery purposes, we are reporting the estimated net
+overpayment amount but are recommending a refund of only the $220,577 in net
+overpayments that MCS received for the 183 sampled enrollee-years.22
+
+                                  RECOMMENDATIONS
+
+We recommend that MCS Advantage, Inc.:
+
+• refund to the Federal Government the $220,577 of net overpayments;
+
+• identify, for the high-risk diagnoses included in this report, similar instances of
+    noncompliance that occurred before or after our audit period and refund any resulting
+    overpayments to the Federal Government; and
+
+• continue its examination of its existing compliance procedures to identify areas where
+    improvements can be made to ensure that diagnosis codes that are at high risk for being
+    miscoded comply with Federal requirements (when submitted to CMS for use in CMS’s
+    risk adjustment program) and take the necessary steps to enhance those procedures.
+
+MCS COMMENTS AND OFFICE OF INSPECTOR GENERAL RESPONSE
+
+In written comments on our draft report, MCS disagreed with our findings related to 6 of the
+186 sampled enrollee-years identified as errors in our draft report and requested that we
+withdraw our recommendations.23 Specifically, MCS stated that our recommendations are (1)
+based on flawed audit sampling and review methodologies, (2) inconsistent with the Social
+Security Act’s actuarial equivalence mandate and CMS’s data accuracy and compliance
+
+21 Specifically, we estimated that MCS received at least $6,255,434 of net overpayments. To be conservative, we
+estimate net overpayments at the lower limit of a two-sided 90-percent confidence interval. Lower limits
+calculated in this manner are designed to be less than the actual overpayment total 95 percent of the time.
+
+22 After we had issued our draft report, CMS updated Federal regulations that limit the use of extrapolation in
+RADV audits to payment years 2018 and forward (88 Fed. Reg. 6643, (Feb. 1, 2023)).
+
+23 Under separate cover, MCS also provided what it described as a Medical Records Appendix with detailed
+information on 4 of the 6 sampled enrollee-years. The Medical Records Appendix highlighted medical records
+(e.g., diagnoses, assessments, and treatment plans) previously submitted by MCS, as well as additional supporting
+information. For the 2 remaining enrollee-years, MCS provided explanations as to its disagreements with our
+findings.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                 18
+requirements, and (3) not supported because factual (medical) records validated the audited
+HCCs. MCS stated that, although it objects to our audit methodology, it would submit
+corrections to CMS related to the unvalidated HCCs identified in the draft report and refund the
+associated payments to the Federal government.
+
+After reviewing MCS’s comments and for the reasons detailed below, we reduced the number
+of sampled enrollee years in error from 186 to 183 and maintain that the remainder of our
+findings are valid. After we had issued our draft report, CMS updated Federal regulations for
+RADV audits to specify that extrapolated overpayments could only be recouped beginning with
+payment year 2018. Because our audit period covered payment years 2016 and 2017, we
+changed our first recommendation to only reflect the net overpayments of $220,577 that MCS
+received for the 183 sampled enrollee-years. We made no changes to our second and third
+recommendations.
+
+A summary of MCS’s comments and our responses follows. MCS’s comments appear in their
+entirety as Appendix F.
+
+MCS DID NOT AGREE WITH OIG’S DETERMINATIONS FOR 4 ENROLLEE-YEARS AND THE
+CLASSIFICATION OF 2 ENROLLEE-YEARS AS ERRORS
+
+MCS Comments
+
+MCS disagreed with our findings related to 4 of the sampled enrollee-years (in the vascular
+claudication (sample 95), colon cancer (sample 135), and lung cancer high-risk groups (samples
+154 and 191)) and provided explanations as to why it believed that the medical records that it
+previously provided us validated the reviewed HCCs. MCS noted that these 4 enrollee-years are
+examples and “are not exhaustive of [its] objections, but these particular cases are strongy
+supported by the medical record.”
+
+For example, for one of the sampled enrollee-years (sample 135), MCS disagreed with the
+independent medical review contractor’s conclusion that there was no documentation to
+support a condition that would result in the assignment of the HCC for Colorectal, Bladder, and
+Other Cancers. MCS stated that the medical records included a gastroenterologist’s diagnosis
+of colon cancer in the progress notes. MCS further stated that the medical record included
+documentation of a positive fecal occult blood test and an evaluation and treatment plan which
+satisfies what it described as monitor, evaluate, assess, and treat (MEAT) criteria and,
+therefore, should be considered a validated HCC.24
+
+MCS also stated that it did not with agree our classification of 2 enrollee-years (samples 113
+and 211)–for which we determined that the HCC was not validated but the “documentation
+
+24 In its comments, MCS describes enrollee-years as having met “MEAT requirements” and “MEAT criteria.” We
+note that these are not Federal requirements. Rather, MCS cited an article from the AAPC entitled Include MEAT in
+Your Risk Adjustment Documentation.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  19
+sustained” another HCC with a higher severity–as errors. Specifically, MCS stated that,
+“because the documentation sustained that the patient has the condition besides the severity
+of it,” we should consider reviewed HCCs as validated.
+
+OIG Response
+
+After reviewing the explanations that MCS submitted, our independent medical review
+contractor sustained its original decision for 1 of the 4 enrollee-years (sample 154) that MCS
+disputed in its comments. For this enrollee-year (in the colon cancer high-risk group), our
+contractor stated that there is documentation of a past medical history of malignant neoplasm
+of colon status post surgery and treatment noted to be completed in 1991. Specifically, our
+contractor stated, “There is no medical record documentation evidence of an active cancer
+`diagnosis. The provider noted the patient is to have a colonoscopy every 6 years for follow-
+up.” This “past medical history” diagnosis does not result in an HCC.
+
+However, for the remaining 3 sampled enrollee years (in the following high-risk groups:
+vascular claudication (sample 95), colon cancer (sample 135), and lung cancer (sample 191)),
+our independent medical review contractor found support in the medical records that validated
+the reviewed HCCs, and reversed its original determinations. For example, for 1 enrollee-year
+from the colon cancer high-risk group (sample 135), our contractor stated, “Although the
+patient is noted as not having a colonoscopy in over three years and a colonoscopy was
+included in the plan, the physician documentation indicates a definitive diagnosis of colon
+cancer . . . that results in assignment of [the Colorectal, Bladder, and Other Cancers HCC ].”
+
+Accordingly, we reduced the number of sampled enrollee-years in error from 186 (in our draft
+report) to 183 and reduced the associated monetary recommendation. Our independent
+medical review contractor performed additional quality analyses and confirmed that there
+were no systemic issues in its medical review process for other sampled enrollee-years.
+
+With regard to MCS’s comments about our classification of 2 enrollee-years as errors (samples
+113 and 211), we considered audited HCCs that were not validated as errors, regardless of
+whether we identified a diagnosis that should have been submitted to CMS instead of the
+submitted diagnosis and resulted in another HCC and was classified as an underpayment in this
+report). Accordingly, we did not make further changes to this final report.
+
+MCS DID NOT AGREE WITH THE OIG’S SAMPLING, REVIEW AND AUDIT METHODOLOGIES
+
+OIG’s Sampling and Review Methodologies Were Biased to Identify Overpayment
+
+MCS Comments
+
+MCS stated that OIG’s sampling and review methodologies were “biased to identify
+overpayments.” Specifically, MCS stated that we did not collect and review potential unrelated
+diagnoses or an adequate sample size for certain HCCs. MCS stated that we focused only on
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  20
+enrollees who received a high-risk diagnosis during the audit period that caused an increased
+payment to MCS and did not seek to identify or account for all potential, unrelated, HCCs that
+were not submitted to CMS but were supported by the medical records. MCS also said that
+“[b]y ignoring other diagnoses that were or were not submitted to CMS for risk adjustment
+purposes, OIG’s sample did not include potential underpayments.” Further, MCS stated that
+we did not explain how it arrived at its sample size for each stratum. MCS also stated that
+sample sizes chosen for each stratum did not vary based on the distrubution of enrollee-years
+or the total of CMS payments, and that increasing the sample size between strata could have
+improved the precision or accuracy of the sample.
+
+Lastly, MCS stated that our deviations from CMS’s RADV audit standards presents additional
+issues.25 According to MCS, our method was skewed to identify overpayments, thereby
+causing an inflated estimated net overpayment. Moreover, according to MCS, our utilization of
+an approach that differed from CMS’ RADV audit standards unfarily exposes MCS to potentially
+paying twice for the same coding error. MCS stated that “there would be no way to tie OIG’s
+extrapoliation to specific HCCs, so MCS could be potentailly liable again under RADV audits for
+HCCs that fell within OIG’s extrapolitation.”
+
+OIG Response
+
+We disagree with MCS’s statements regarding our sampling and review methodologies. As
+stated above, our recommendation to refund overpayments is no longer based on an
+estimation and is now limited to the net overpayments associated with the sampled enrollee-
+years. However, we believe that the results of our sampling and estimations continue to show
+that MCS has compliance issues that need to be addressed and provides a reasonable basis for
+our findings and conclusions.
+
+For this audit, our objective was to determine whether selected high-risk diagnosis codes that
+MCS submitted to CMS for use in CMS’s risk adjustment program complied with Federal
+requirements. It was beyond the scope of our audit to identify all possible diagnosis codes that
+MCS could have submitted on behalf of the sampled enrollee-years. A valid estimate of net
+overpayments does not need to take into consideration all potential HCCs or underpayments
+within the audit period. Our estimate of net overpayments addresses only the portion of the
+payments related to the reviewed HCCs and does not extend to the HCCs that were beyond the
+scope of our audit. Further, Federal courts have consistently upheld statistical sampling and
+extrapolation as a valid means to determine overpayment amounts in Medicare and
+
+25 CMS RADV audits consist of reviews of medical record documentation that audited MA organizations provide to
+substantiate the diagnosis codes that MA organizations submit to CMS. RADV audits are the primary tools that
+CMS uses to identify improper payments made to MA organizations.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  21
+Medicaid.26 The legal standard for use of sampling and extrapolation is that it must be based
+on a statistically valid methodology, not the most precise methodology.27
+
+In accordance with our objective and as detailed in Appendices A and C, we properly executed a
+statistically valid sampling methodology in that we defined our sampling frame (MCS enrollees
+with a high-risk diagnosis) and sample unit, randomly selected our sample, applied relevant
+criteria to evaluate the sample, and used statistical sampling software to apply the correct
+formulas to estimate the net overpayments made to MCS. With regard to MCS’s comment
+specific on our strata sample sizes, we agree that increasing the strata size of certain strata
+could have improved precision of the sample. However, sample size is incorporated into the
+computation of the confidence interval, with a smaller sample size generally resulting in a
+smaller lower limit. Because absolute precision is not required, any imprecision in the sample
+may be remedied by recommending recovery at the lower limit, which was done in this audit.28
+For these reasons, MCS’s description of our net overpayment calculations as biased is not
+accurate.
+
+With regard to MCS’s comment that we deviated from CMS’s RADV audit standards, we note
+that our approach was generally consistent with the methodology that CMS uses in its RADV
+audits; however, it did not mirror CMS’s approach in all aspects, nor did it have to. Our audit
+methodology correctly applied CMS requirements to properly identify the overpayment
+amount associated with the unvalidated HCCs for each sample item. Specifically, we used the
+results of the independent medical review contractor’s review to determine which HCCs were
+not validated and, in some instances, to identify HCCs that should have been used but were not
+used in the associated enrollees’ risk score calculations. We followed CMS’s risk adjustment
+program requirements to determine the payment that CMS should have made for each
+enrollee and to calculate net overpayments.
+
+Finally, if MCS is selected for a RADV audit by CMS, we encourage MCS to work with CMS to
+ensure that duplicate recoveries, if any, are not made.
+
+26 See Yorktown Med. Lab., Inc. v. Perales, 948 F.2d 84 (2d Cir. 1991); Illinois Physicians Union v. Miller, 675 F.2d
+151 (7th Cir. 1982); Momentum EMS, Inc. v. Sebelius, 2013 U.S. Dist. LEXIS 183591 at *26-28 (S.D. Tex. 2013),
+adopted by 2014 U.S. Dist. LEXIS 4474 (S.D. Tex. 2014); Anghel v. Sebelius, 912 F. Supp. 2d 4 (E.D.N.Y. 2012); Miniet
+v. Sebelius, 2012 U.S. Dist. LEXIS 99517 at *17 (S.D. Fla. 2012); Bend v. Sebelius, 2010 U.S. Dist. LEXIS 127673 (C.D.
+Cal. 2010).
+
+27 See John Balko & Assoc. v. Sebelius, 2012 U.S. Dist. LEXIS 183052 at *34-35 (W.D. Pa. 2012), aff’d 555 F. App’x
+188 (3d Cir. 2014); Maxmed Healthcare, Inc. v. Burwell, 152 F. Supp. 3d 619, 634–37 (W.D. Tex. 2016), aff’d, 860
+F.3d 335 (5th Cir. 2017); Anghel v. Sebelius, 912 F. Supp. 2d 4, 18 (E.D.N.Y. 2012); Miniet v. Sebelius, 2012 U.S. Dist.
+LEXIS 99517 at *17 (S.D. Fla. 2012); Transyd Enters., LLC v. Sebelius, 2012 U.S. Dist. LEXIS 42491 at *13 (S.D. Tex.
+2012).
+
+28 See Pruchniewski v. Leavitt, 2006 U.S. Dist. LEXIS 101218 at *51-52 (M.D. Fla. 2006).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  22
+OIG’s Audit Methodology Was Inconsistent With CMS’s Approach
+
+MCS Comments
+
+MCS stated that our audit methodology was inconsistent with CMS’s RADV audit approach
+because we permitted an “independent physician to step in and act as a tie breaker to resolve
+disagreements between senior coders.” MCS stated that CMS, in conducting a contract-level
+RADV audit, accepts an HCC “as substantiated without further analysis” if either the first or
+second coder finds support on a medical record. In this respect, MCS stated that the OIG’s
+“flawed approach cannot be used to seek repayments from MCS.”
+
+OIG Response
+
+Our audits are intended to provide an independent assessment of Department of Health and
+Human Services (HHS) programs and operations in accordance with the Inspector General Act
+of 1978, 5 U.S.C. App. Although our approach was generally consistent with the methodology
+CMS uses in its RADV audits, it did not mirror CMS’s approach in all aspects, nor did it have
+to. Specifically, the contractor used both skilled senior coders and physicians (when necessary)
+to review medical record documentation in accordance with the relevant CMS guidance,29
+which states, “reviewers should evaluate all listed conditions for consistency within the full
+provider documentation” (emphasis added). The coders and physicians did not make clinical
+judgments, but rather applied coding rules to accurately assign applicable International
+Classification of Diseases codes that translated to HCCs. Thus, the contractor’s use of senior
+coders to perform coding reviews, as well as its use of a physician—who was board-certified—
+reflected a reasonable method to determine whether the medical record adequately supported
+the reviewed diagnoses codes. Although we limited the recommended recovery in this final
+report to the overpayments associated with the sampled enrollee-years (as discussed above),
+we did not make any changes based on MCS’s comments on our audit methodology.
+
+OIG Did Not Account for Actuarial Equivalence or Apply a Fee-for-Service Adjuster
+
+MCS Comments
+
+MCS stated that “[t]he fundamental premise of the MA payment system is that CMS pays MAOs
+an amount that is ‘actuarily equivalent’ to the expected cost that CMS would have otherwise
+incurred had it provided Medicare benefits directly to the MAO’s enrollees on a fee-for-service
+(‘FFS’) basis.” In this respect, MCS stated that CMS used unaudited traditional Medicare (FFS)
+claims data to develop CMS’s risk-adjustment model. According to MCS, CMS stated (in 2012)
+that “it would calculate recovery amounts for unsupported HCCs during its RADV audits by
+
+29 CMS, Contract-Level Risk Adjustment Data Validation, Medical Record Reviewer Guidance, for reviews
+3/20/2019. Available online at https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-
+Programs/Medicare-Risk-Adjustment-Data-Validation-Program/Other-Content-Types/RADV-Docs/Medical-Record-
+Reviewer-Guidance.pdf. Accessed on Sep. 19, 2022.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  23
+adjusting for errors in traditional Medicare data.”30 MCS further stated that we “did not apply
+an FFS adjuster or other mechanism to account for errors in the data when conducting this
+audit.” Therefore, MCS requested that we withdraw our “repayment calculation until CMS
+performs an actuarially sound audit by which it can recalculate any payment that might be
+due.”
+
+OIG Response
+
+Our audit methodology correctly applied CMS requirements to properly identify the
+overpayment amount associated with the unvalidated HCCs for each sample item. Specifically,
+we used the results of the independent medical review contractor’s review to determine which
+HCCs were not validated and, in some instances, to identify HCCs that should have been used
+but were not used in the associated enrollees’ risk score calculations. We followed CMS’s risk
+adjustment program requirements to determine the payment that CMS should have made for
+each enrollee and to calculate net overpayments.
+
+MCS commented that we did not consider actuarial equivalence in our overpayment
+calculations. To this point, we recognize that CMS is responsible for making operational and
+program payment determinations for the MA program and note that CMS has not issued any
+requirements that compel us to further reduce our net overpayment calculations. Moreover,
+CMS stated (after we issued our draft report) that it “will not apply an adjustment factor
+(known as an FFS Adjuster) in RADV audits.”31
+
+OIG Did Not Calculate Extrapolated Overpayments Consistent With CMS’s Practice
+
+MCS Comments
+
+MCS disagreed with how we calculated our estimated overpayments. Specifically, MCS stated
+that our use of the two-sided 90-percent confidence interval in estimating overpayments is
+inconsistent with CMS’s practice for RADV audits, which calculates a net payment error at the
+“lower bound of the 99 percent [confidence interval].” MCS stated that our approach results in
+a higher extrapolated overpayment.
+
+OIG Response
+
+OIG is an independent oversight agency; therefore, we do not need to mirror CMS’s estimation
+methodology. As detailed in Appendices A and C, and as previously stated, we properly
+executed a statistically valid sampling and estimation methodology. Although we have limited
+the recommended recovery to the overpayments associated with the sampled enrollee-years
+
+30 MCS referenced CMS’s “Notice of Final Payment Error Calculation Methodology for Part C Medicare Advantage
+Risk Adjustment Data Validation Contract-Level Audits” (Feb. 24, 2012).
+
+31 88 Fed. Reg. 6643 (Feb. 1, 2023).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  24
+for this final report, our policy is to recommend recovery at the lower limit of a two-sided 90-
+percent confidence interval. The lower limit of a two-sided 90 percent confidence interval
+provided a reasonably conservative estimate of the total amount of net overpayments to MCS
+for the enrollee-years and time period covered in our sampling frame. This approach, which is
+routinely used by HHS for recovery calculations,32 results in a lower limit (the estimated net
+overpayment amount) that is designed to be less than the actual overpayment total 95 percent
+of the time. For this reason, we maintain that our use of the lower limit of the two-sided 90-
+percent confidence interval is valid and reiterate that we did not change our first
+recommendation based upon MCS’s comments about our sampling approach; rather, we made
+the change based upon the regulations that CMS updated.
+
+OIG Erroneously Suggests That MCS is Responsible for Guaranteeing Complete Accuracy of
+Submitted Data
+
+MCS Comments
+
+According to MCS, we stated that “MA organizations are responsible for the accuracy,
+completeness, and truthfulness of the data submitted to CMS” but we did so without
+incorporating CMS’s “good faith efforts standard.” MCS said that 42 CFR § 422.504(l) provides
+that MA organizations must certify that, “based on best knowledge, information, and belief,”
+the data they submit is “accurate, complete, and truthful.”
+
+MCS stated that, absent more specific mandates, we have attempted to not only expand the
+MA compliance program requirements but to also alter the CMS guidance that MCS has relied
+upon in reviewing diagnosis code submissions (for example, the HCCs that we audited). MCS
+also stated that it receives risk adjustment data from numerous sources and that it has
+implemented robust policies and procedures to review the accuracy of this information.
+
+Consequently, MCS requested that we adjust our report to reflect the “good faith efforts”
+standard and remove any suggestion that MCS failed to meet this good faith standard with
+respect to the audited HCCs.
+
+OIG Response
+
+We do not agree with MCS’s interpretation of the Federal requirements. We also recognize
+that CMS applies a “good faith attestation” standard when MA organizations certify the large
+volume of data that they submit to CMS for use in the risk adjustment program. We also
+
+32 For example, HHS has used the two-sided 90-percent percent confidence interval when calculating recoveries in
+both the Administration for Child and Families and Medicaid programs. See e.g., New York State Department of
+Social Services, HHS Departmental Appeals Board (DAB) No. 1358, 13 (1992); Arizona Health Care Cost
+Containment System, DAB No. 2981, 4-5 (2019). In addition, HHS contractors rely on the one-sided 90-percent
+confidence interval, which is less conservative than the two-sided interval, for recoveries arising from Medicare
+FFS overpayments. See e.g., Maxmed Healthcare, Inc. v. Burwell, 152 F. Supp. 3d 619, 634–37 (W.D. Tex. 2016),
+aff’d, 860 F.3d 335 (5th Cir. 2017); Anghel v. Sebelius, 912 F. Supp. 2d 4, 17-18 (E.D.N.Y. 2012).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  25
+recognize that MA organizations have the latitude to design their own compliance programs. In
+this respect, MCS’s comments infer that we have opined on the entirety of its policies and
+procedures (which include its good faith efforts) regarding risk adjustment data. That was not
+our intention and this is reflected in our statement that we believe that the policies and
+procedures that MCS has with regard to diagnoses that are at high risk for being miscoded
+could be improved. Therefore, contrary to MCS’s assertions, we believe that our assessments
+of this portion of MCS’s policies and procedures are appropriate.
+
+MCS DID NOT AGREE WITH THE OIG’S RECOMMENDATION TO PERFORM ADDITIONAL
+REVIEWS BEFORE AND AFTER THE AUDIT PERIOD
+
+MCS Comments
+
+MCS disagreed with our second recommendation and stated that it is not required to conduct
+audits of high-risk diagnosis codes to identify similar instances of noncompliance that occurred
+before or after the audit period and refund any overpayments. MCS stated that “MA
+regulations do not require MCS to conduct the type of audits that the OIG conducted here; and,
+therefore, there is no standard for MCS to use to conduct any such audit.” Moreover, MCS
+stated that, if it were to identify unsupported diagnosis codes, these would not necessarily be
+reflective of “overpayments.” According to MCS, it already implements “an effective system for
+routine monitoring and identification of compliance risks” and promptly and thoroughly
+corrects any identified problems.
+
+OIG Response
+
+We do not agree with MCS’s interpretation of Federal requirements. Contrary to MCS’s
+assertions, we believe that our recommendation for MCS to review whether similar instances of
+high-risk diagnoses occurred before or after our audit period conforms to the requirements
+specified in Federal regulations (42 CFR § 422.503(b)(4)(vi) (Appendix E)).
+
+Federal regulations state that MA organizations must “implement an effective compliance
+program, which must include measures that prevent, detect, and correct noncompliance with
+CMS’ program requirements.” Further, these regulations specify that MCS’s compliance plan
+“must, at a minimum, include [certain] core requirements,” which include “an effective system
+for routine monitoring and identification of compliance risks . . . [including] internal monitoring
+and audits and, as appropriate, external audits to evaluate . . . compliance with CMS
+requirements and the overall effectiveness of the compliance program.” These regulations also
+require MA organizations to implement procedures and a system for investigating “potential
+compliance problems as identified in the course of self-evaluations and audits, correcting such
+problems promptly and thoroughly to reduce the potential for recurrence.” Thus, CMS has,
+through the issuance of these Federal regulations, assigned the responsibility for addressing
+potential compliance issues to the MA organizations.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  26
+We believe the error rate identified in our audit (183 of 280 sampled enrollee-years)
+demonstrates that MCS has compliance issues that need to be addressed. These issues may
+extend to periods of time beyond our scope. Accordingly, we maintain our recommendation
+that MCS review whether similar instances of noncompliance related to high-risk diagnoses
+occurred before or after our audit period.
+
+MCS STATED THAT THE OIG DID NOT IDENTIFY SPECIFIC COMPLIANCE PROCEDURES TO
+IMPROVE AND THAT MCS’S COMPLIANCE PROGRAM WAS ROBUST
+
+MCS Comments
+
+MCS described our third recommendation as vague and stated that we did not identify
+specific MCS compliance procedures that could be improved. In addition, MCS disagreed that
+its “compliance procedures to prevent, detect, and correct incorrect high-risk diagnosis codes
+could be improved.” MCS also stated that it already has a robust compliance program to
+reduce coding errors and also educates providers. Specifically, MCS stated that its robust
+policies and procedures were aimed at reducing coding errors and educating providers, which
+helped ensure that the data submitted to CMS for use in CMS’s risk adjustment program was
+accurate based on MCS’s “best knowledge, information, and belief,” and, as such, complied
+with Federal requirements. Finally, MCS stated that its compliance program has been—and
+continues to be—robust and described several examples of its compliance controls.
+
+OIG Response
+
+While we acknowledge that MCS had compliance procedures in place during our audit period
+to determine whether the diagnosis codes that it submitted to CMS to calculate risk-adjusted
+payments were correct, the diagnosis codes for 183 of the 280 sampled enrollee-years were
+not supported by the medical records. In addition, for 4 of the areas we reviewed (acute
+heart attack, acute stroke, breast cancer, and colon cancer), the medical records did not
+validate the HCCs for 108 of the 120 sampled enrollee years (90 percent). Improving
+compliance program procedures to monitor provider record submissions, with a focus on
+diagnosis codes at high risk for being miscoded, may have prevented these errors.
+Accordingly, we maintain that our third recommendation is well-defined and valid.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  27
+             APPENDIX A: AUDIT SCOPE AND METHODOLOGY
+
+SCOPE
+
+CMS paid MCS $2,993,653,626 to provide coverage to its enrollees for 2016 and 2017. We
+identified a sampling frame of 20,672 unique enrollee-years on whose behalf providers
+documented high-risk diagnosis codes during the 2015 through 2016 service years. MCS
+received $181,724,704 in payments from CMS for these enrollee-years for 2016 and 2017. We
+selected for audit 280 enrollee-years with payments totaling $2,698,765.
+
+The 280 enrollee-years included 40 major depressive disorder diagnoses, 30 acute stroke
+diagnoses, 30 vascular claudication diagnoses, 30 breast cancer diagnoses, 30 colon cancer
+diagnoses, 30 prostate cancer diagnoses, 30 lung cancer diagnoses, 30 acute heart attack
+diagnoses and 30 embolism diagnoses. We limited our review to the portions of the payments
+that were associated with these high-risk diagnosis codes, which totaled $402,073 for our
+sample.
+
+Our audit objective did not require an understanding or assessment of MCS’s complete internal
+control structure, and we limited our review of internal controls to those directly related to our
+objective.
+
+We performed audit work from January 2020 to June 2022.
+
+METHODOLOGY
+
+To accomplish our objective, we performed the following steps:
+
+• We reviewed applicable Federal laws, regulations, and guidance.
+
+• We discussed with CMS program officials the Federal requirements that MA
+    organizations should follow when submitting diagnosis codes to CMS.
+
+• We identified, through data mining and discussions with medical professionals at a
+    Medicare administrative contractor, diagnosis codes and HCCs that were at high risk for
+    noncompliance. We also identified the diagnosis codes that potentially should have
+    been used for cases in which the high-risk diagnoses were miscoded.
+
+• We consolidated the high-risk diagnosis codes into specific groups, which included:
+
+       o 29 diagnosis codes for major depressive disorder,
+
+       o 74 diagnosis codes for acute stroke,
+
+       o 4 diagnosis codes for vascular claudication,
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  28
+         o 5 diagnosis codes for breast cancer,
+
+         o 20 diagnosis codes for colon cancer,
+
+         o 2 diagnosis codes for prostate cancer,
+
+         o 24 diagnosis codes for lung cancer,
+
+         o 38 diagnosis codes for acute heart attack, and
+
+         o 85 diagnosis codes for embolism.
+
+• We used CMS’s systems to identify the enrollee-years on whose behalf providers
+    documented the high-risk diagnosis codes. Specifically, we used extracts from CMS’s:
+
+         o Risk Adjustment Processing System (RAPS) to identify enrollees who received
+             high-risk diagnosis codes from a physician during the service years;33
+
+         o Risk Adjustment System (RAS) to identify enrollees who received an HCC for the
+             high-risk diagnosis codes;34
+
+         o Medicare Advantage Prescription Drug System (MARx) to identify enrollees for
+             whom CMS made monthly Medicare payments to MCS, before applying the
+             budget sequestration reduction, for the relevant portions of the service and
+             payment years (Appendix C);35
+
+         o Encounter Data System (EDS) to identify enrollees who received specific
+             procedures;36 and
+
+         o Prescription Drug Event (PDE) file to identify enrollees who had Medicare claims
+             with certain medications dispensed on their behalf.37
+
+• We interviewed MCS officials to gain an understanding of (1) the policies and
+    procedures that MCS followed to submit diagnosis codes to CMS for use in the risk
+
+33 MA organizations use the RAPS to submit diagnosis codes to CMS.
+
+34 The RAS identifies the HCCs that CMS factors into each enrollee’s risk score calculation.
+
+35 The MARx identifies the payments made to MA organizations.
+
+36 The EDS contains information on each item (including procedures) and service provided to an enrollee.
+
+37 The PDE file contains claims with prescription drugs that have been dispensed to enrollees through the Medicare
+Part D (prescription drug coverage) program.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                          29
+    adjustment program and (2) MCS’s monitoring of those diagnosis codes to identify and
+    correct noncompliance with Federal requirements.
+
+• We selected for audit a stratified random sample of 280 (out of 20,672) enrollee-years.
+
+• We used an independent medical review contractor to perform a coding review for the
+    26238 enrollee-years to determine whether the high-risk diagnosis codes submitted to
+    CMS complied with Federal requirements.39
+
+• The independent medical review contractor’s coding review followed a specific process
+    to determine whether there was support for a diagnosis code and the associated HCC:
+
+         o If the first senior coder found support for the diagnosis code on the medical
+             record, the HCC was considered validated.
+
+         o If the first senior coder did not find support on the medical record, a second
+             senior coder performed a separate review of the same medical record:
+
+                   If the second senior coder also did not find support, the HCC was
+                      considered to be not validated.
+
+                   If the second senior coder found support, a physician independently
+                      reviewed the medical record to make the final determination.
+
+         o If either the first or second senior coder asked a physician for assistance, the
+             physician’s decision became the final determination.
+
+• We used the results of the independent medical review contractor to calculate
+    overpayments or underpayments for each enrollee-year. Specifically, we calculated:
+
+         o a revised risk score in accordance with CMS’s risk adjustment program and
+
+38 The independent medical review contractor performed coding reviews for 262 of the 280 enrollee-years in our
+sample. We did not submit the remaining 18 sampled enrollee-years for coding review. MCS requested and we
+granted a hardship exception for 5 of these enrollee-years. We considered these enrollee-years to be validated.
+MCS did not provide medical records to support the remaining 13 enrollee-years. We did not consider these
+enrollee-years to be validated.
+
+39 Our independent medical review contractor used senior coders, all of whom possessed one or more of the
+following qualifications and certifications: Registered Health Information Technician (RHIT), Certified Coding
+Specialist (CCS), Certified Coding Specialist – Physician-Based (CCS-P), Certified Professional Coder (CPC), and
+Certified Risk Adjustment Coder (CRC). RHITs have completed a 2-year degree program and have passed an
+American Health Information Management Association (AHIMA) certification exam. AHIMA also credentials
+individuals with CCS and CCS-P certifications, and the American Academy of Professional Coders credentials both
+CPCs and CRCs.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                  30
+             o the payment that CMS should have made for each enrollee-year.
+
+    • We estimated the total net overpayments made to MCS during the audit period.
+
+    • We limited the total net overpayment that we recommended for recovery to the
+         sampled enrollee-years.40
+
+    • We discussed the results of our audit with MCS officials.
+
+We conducted this performance audit in accordance with generally accepted government
+auditing standards. Those standards require that we plan and perform the audit to obtain
+sufficient, appropriate evidence to provide a reasonable basis for our findings and conclusions
+based on our audit objectives. We believe that the evidence obtained provides a reasonable
+basis for our findings and conclusions based on our audit objectives.
+
+40 Federal Regulations (42 CFR § 422.311(a)) state, “. . . the Secretary annually conducts RADV audits to ensure
+risk-adjusted payment integrity and accuracy.” Recovery of improper payments from MA organizations will be
+conducted in accordance with the Secretary’s payment error extrapolation and recovery methodologies. CMS may
+apply extrapolation to audits for payment year 2018 and subsequent payment years. 88 Fed. Reg. 6643, 6655
+(Feb. 1, 2023)
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  31
+                                  APPENDIX B: RELATED OIG REPORTS
+
+                            Report Title                   Report Number                          Date Issued
+                                                           A-09-21-03011                          3/16/2023
+Medicare Advantage Compliance Audit of Specific            A-07-19-01193                          12/22/2022
+Diagnosis Codes That Geisinger Health Plan (Contract       A-01-20-00500                          11/16/2022
+H3954) Submitted to CMS                                    A-09-19-03001                          11/10/2022
+Medicare Advantage Compliance Audit of Specific            A-03-19-00001                          9/29/2022
+Diagnosis Codes That Cigna-HealthSpring of Tennessee,      A-07-19-01195                          9/29/2022
+Inc. (Contract H4454) Submitted to CMS                     A-09-20-03009                          9/13/2022
+Medicare Advantage Compliance Audit of Specific            A-04-19-07084                          8/29/2022
+Diagnosis Codes That BCBS of Rhode Island (Contract        A-02-20-01009                          7/18/2022
+H4152) Submitted to CMS                                    A-06-18-05002                          5/25/2022
+Medicare Advantage Compliance Audit of Specific            A-01-19-00500                          2/14/2022
+Diagnosis Codes That California Physicians’ Service, Inc.  A-02-18-01029                           1/5/2022
+(Contract H0504) Submitted to CMS                          A-07-19-01188                          11/5/2021
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Highmark Senior Health Company
+(Contract H3916) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That BlueCross BlueShield of Tennessee,
+Inc, (Contract H7917) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Regence BlueCross BlueShield of
+Oregon (Contract H3817) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That WellCare of Florida, Inc. (Contact
+H1032) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Cariten Health Plan, Inc., (Contract
+H4461) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Peoples Health Network
+(Contract H1961) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Tufts Health Plan (Contract H2256)
+Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Healthfirst Health Plan, Inc.,
+(Contract H3359) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That UPMC Health Plan, Inc. (Contract
+H3907) Submitted to CMS
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  32
+Medicare Advantage Compliance Audit of Specific          A-07-17-01173                            10/28/2021
+Diagnosis Codes That Coventry Health Care of Missouri,   A-07-19-01187                            5/21/2021
+Inc. (Contract H2663) Submitted to CMS                   A-02-18-01028                            2/24/2021
+Medicare Advantage Compliance Audit of Specific          A-07-17-01170                            4/30/2019
+Diagnosis Codes That Anthem Community Insurance
+Company, Inc. (Contract H3655) Submitted to CMS
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Blue Cross Blue Shield of Michigan
+(Contract H9572) Submitted to CMS
+Some Diagnosis Codes That Essence Healthcare, Inc.,
+Submitted to CMS Did Not Comply With Federal
+Requirements
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  33
+                         APPENDIX C: STATISTICAL SAMPLING METHODOLOGY
+
+SAMPLING FRAME
+
+We identified MCS enrollees who (1) were continuously enrolled with MCS throughout all of
+the 2015 or 2016 service year and January of the following year, (2) were not classified as being
+enrolled in hospice or end-stage renal disease status at any time during 2015 or 2016 or in
+January of the following year, (3) received a high-risk diagnosis during 2015 or 2016 that caused
+an increase payment to MCS for 2016 or 2017, respectively.
+
+We presented the data for these enrollees to MCS for verification and performed an
+analysis of the data included on CMS’s systems to ensure that the high-risk diagnosis codes
+increased CMS’s payments to MCS. After we performed these steps, our finalized sampling
+frame consisted of 20,672 enrollee-years.
+
+SAMPLE UNIT
+
+The sample unit was an enrollee-year, which covered either payment year 2016 or 2017.
+
+SAMPLE DESIGN AND SAMPLE SIZE
+
+The design for our statistical sample included nine strata of enrollee-years. For the enrollee-
+years in each respective stratum, each enrollee received:
+
+    • a major depressive disorder diagnosis (that mapped to the HCC for Major Depressive,
+         Bipolar, and Paranoid Disorders) on only one claim during the service year but did not
+         have an antidepressant medication dispensed on his or her behalf (12,536 enrollee-
+         years);
+
+    • an acute stroke diagnosis (that mapped to the HCC for Ischemic or Unspecified Stroke)
+         on only one physician claim during the service year but did not have that diagnosis on a
+         corresponding inpatient or outpatient hospital claim (2,673 enrollee-years);
+
+    • a diagnosis related to vascular claudication (that mapped to the HCC for Vascular
+         Disease) on only one claim during the service year (a diagnosis that had not been
+         documented during the 2 years that preceded the service year), but had medication for
+         neurogenic claudication dispensed on his or her behalf (2,110 enrollee-years);
+
+    • a breast cancer diagnosis (that mapped to the HCC for Breast, Prostate, and Other
+         Cancers and Tumors) on only one claim during the service year but did not have surgical
+         therapy, radiation treatments, or chemotherapy drug treatments related to the breast
+         cancer diagnosis administered within a 6-month period before or after the diagnosis
+         (1,074 enrollee-years);
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  34
+• a colon cancer diagnosis (that mapped to the HCC for Colorectal, Bladder, and Other
+    Cancers) on only one claim during the service year but did not have surgical therapy,
+    radiation treatments, or chemotherapy drug treatments administered within a 6-month
+    period before or after the diagnosis (481 enrollee-years);
+
+• a prostate cancer diagnosis (that mapped to the HCC for Breast, Prostate, and Other
+    Cancers and Tumors), for an individual 74 years old or younger, on only one claim during
+    the service year but did not have surgical therapy, radiation treatments, or
+    chemotherapy drug treatments administered within a 6-month period before or after
+    the diagnosis (880 enrollee-years);
+
+• a lung cancer diagnosis (that mapped to the HCC for Lung and Other Severe Cancers) on
+    only one claim during the service year but did not have surgical therapy, radiation
+    treatments, or chemotherapy drug treatments related to the lung cancer diagnosis
+    administered within a 6-month period before or after the diagnosis (153 enrollee-years);
+
+• a diagnosis (that mapped to an Acute Heart Attack HCC) on only one physician or
+    outpatient claim during the service year but did not have that diagnosis on a
+    corresponding inpatient hospital claim either 60 days before or 60 days after the
+    physician or outpatient claim (472 enrollee-years); or
+
+• a diagnosis (that mapped to an Embolism HCC) on only one claim during the service year
+    but did not have an anticoagulant medication dispensed on his or her behalf (293
+    enrollee-years).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  35
+The specific strata are shown in Table 2.
+
+       Table 2: Sample Design for Statistically Sampled High-Risk Groups
+
+                                            Frame     CMS Payment for
+                                           Count of
+             Stratum                       Enrollee-  HCCs in Audited High- Sample
+       (High-Risk Groups)
+                                             years    Risk Groups      Size
+
+1- Major depressive                        12,536     $17,917,568         40
+    disorder
+
+2- Acute stroke                            2,673      3,424,642           30
+
+3- Vascular claudication                   2,110      2,619,766           30
+
+4- Breast cancer                           1,074      669,739             30
+
+5- Colon cancer                               481     660,489             30
+
+6- Prostate cancer                            880     584,899             30
+
+7- Lung cancer                                153     571,340             30
+
+8- Heart attack                               472     568,170             30
+
+9- Embolism                                   293     397,885             30
+
+Total                                      20,672     27,414,499*         280
+
+*Rounded to the nearest whole dollar amount.
+
+SOURCE OF RANDOM NUMBERS
+
+We generated the random numbers with OIG, Office of Audit Services (OAS), statistical
+software.
+
+METHOD FOR SELECTING SAMPLE ITEMS
+
+We sorted the items in each stratum by enrollee identifier and payment year, and then
+consecutively numbered the items in each stratum in the stratified sampling frame. After
+generating 280 random numbers according to our sample design, we selected the
+corresponding frame items for review.
+
+ESTIMATION METHODOLOGY
+
+We used the OIG, OAS, statistical software to estimate the total amount of net overpayments
+to MCS in the sampling frame at the lower limit of the two-sided 90-percent confidence interval
+(Appendix D). Lower limits calculated in this manner are designed to be less than the actual
+overpayment total 95 percent of the time.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  36
+                         APPENDIX D: SAMPLE RESULTS AND ESTIMATES
+
+                                            Table 3: Sample Details and Results
+
+                         CMS Payment                           CMS Payment       Number of
+                                                                for HCCs in        Sampled
+                         for HCCs in                                               Enrollee-
+                                                               Audited High-     Years With
+                         Audited High-                          Risk Groups      Unvalidated       Net Overpayment
+                                                               (for Sampled                      for Unvalidated HCCs
+                         Risk Groups                                                 HCCs
+                                                                  Enrollee-                           (for Sampled
+Audited High- Frame (for Enrollee-                   Sample        Years)                     4     Enrollee-Years)
+                                                       Size                                  28
+Risk Groups       Size Years in Frame)                                $58,454                                      $6,740
+                                                           40           39,772                6                    38,087
+1 – Major                                                  30                                25
+                                                                        36,834                                      7,173
+depressive                                                 30           19,248               26                     7,202
+                                                           30
+disorder          12,536 $17,917,568                                    35,737               21                    29,758
+                                                           30                                22
+2 – Acute stroke  2,673  3,424,642                                      18,112                                     12,426
+                                                           30         121,272                29                    66,348
+3 – Vascular                                               30                                22
+                                                                        36,974             183                     27,329
+claudication      2,110  2,619,766                         30           35,670                                     25,515
+                                                           30        $402,073                                 $220,577*
+4 – Breast cancer 1,074                     669,739      280
+
+5 – Colon cancer
+
+                  481                       660,489
+
+6 – Prostate
+
+cancer            880                       584,899
+
+7 – Lung cancer   153                       571,340
+
+8 – Acute heart
+
+attack            472                       568,170
+
+9 – Embolism      293                       397,885
+
+Totals            20,672 $27,414,499*
+
+* Difference in total is due to rounding.
+
+                  Table 4: Estimated Net Overpayments in the Sampling Frame
+                     (Limits Calculated for a 90-Percent Confidence Interval)
+
+                         Point Estimate                        $8,127,420
+                         Lower Limit                           $6,255,434
+                         Upper Limit                           $9,999,405
+
+          Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+          Submitted to CMS (A-02-20-01008)                                                                  37
+APPENDIX E: FEDERAL REGULATIONS REGARDING COMPLIANCE PROGRAMS
+        THAT MEDICARE ADVANTAGE ORGANIZATIONS MUST FOLLOW
+
+Federal regulations (42 CFR § 422.503(b)) state:
+
+Any entity seeking to contract as an MA organization must ….
+
+(4) Have administrative and management arrangements satisfactory to CMS, as
+demonstrated by at least the following….
+
+(vi) Adopt and implement an effective compliance program, which must include
+measures that prevent, detect, and correct non-compliance with CMS’ program
+requirements as well as measures that prevent, detect, and correct fraud, waste,
+and abuse. The compliance program must, at a minimum, include the following
+core requirements:
+
+(A) Written policies, procedures, and standards of conduct that-
+
+                                  (1) Articulate the organization’s commitment to comply with all
+                                      applicable Federal and State standards;
+
+                                  (2) Describe compliance expectations as embodied in the
+                                      standards of conduct;
+
+                                  (3) Implement the operation of the compliance program;
+
+                                  (4) Provide guidance to employees and others on dealing with
+                                      potential compliance issues;
+
+                                  (5) Identify how to communicate compliance issues to
+                                      appropriate compliance personnel;
+
+                                  (6) Describe how potential compliance issues are investigated
+                                      and resolved by the organization; and
+
+                                  (7) Include a policy of non-intimidation and non-retaliation for
+                                      good faith participation in the compliance program, including
+                                      but not limited to reporting potential issues, investigating
+                                      issues, conducting self-evaluations, audits and remedial
+                                      actions, and reporting to appropriate officials….
+
+(F) Establishment and implementation of an effective system for
+routine monitoring and identification of compliance risks. The
+system should include internal monitoring and audits and, as
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  38
+appropriate, external audits, to evaluate the MA organization,
+including first tier entities’, compliance with CMS requirements and
+the overall effectiveness of the compliance program.
+
+(G) Establishment and implementation of procedures and a system
+for promptly responding to compliance issues as they are raised,
+investigating potential compliance problems as identified in the
+course of self-evaluations and audits, correcting such problems
+promptly and thoroughly to reduce the potential for recurrence, and
+ensure ongoing compliance with CMS requirements.
+
+            (1) If the MA organization discovers evidence of
+                 misconduct related to payment or delivery of items or
+                 services under the contract, it must conduct a timely,
+                 reasonable inquiry into that conduct.
+
+            (2) The MA organization must conduct appropriate
+                 corrective actions (for example, repayment of
+                 overpayments, disciplinary actions against responsible
+                 employees) in response to the potential violation
+                 referenced in paragraph (b)(4)(vi)(G)(1) of this section.
+
+            (3) The MA organization should have procedures to
+                 voluntarily self-report potential fraud or misconduct
+                 related to the MA program to CMS or its designee.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  39
+                                              APPENDIX F: MCS COMMENTS
+
+                                              , AR PS, SLATE, MEAGHER & FLO M LLP                Fl RM/Af'fll.lATI:: OFF1CES
+
+                                                           500 BOYLSTON STREET                              C HI C A G O
+                                               BOSTON , MASSACH USETTS 02 I I 6                            HOUSTON
+                                                                                                       L.0$ ANOCU:$
+                                                                       TEL: (6 17) 573-4800                 N ~ Y<)RK
+                                                                        F'AX: (6 I 7 ) 573·4822            PALO A LTO
+                                                                       WWW .SKADDEN. COM           WASHINGTON. O. C .
+                                                                                                         WILMINGTON
+        0 0~£.CTOIAL..
+(6 1 7) 573•48 40                                                                                            B Er.JIN G
+                                                                                                          13RUSSC:L.S
+        0 1R£CTF'AX                                                                                       ,-RANKnJRT
+                                                                                                         HONG !\ONG
+(6 1 7) 305·4840
+                                                                                                            L ON OO N
+       DMIL AOOR~S                                                                                            M U N IC H
+                                                                                                              PARIS
+MIC " - 'E L . LO U C K S @ s K A O OE N.COM                                                             SAO P AUl,.0
+                                                                                                           S<OUL
+                                                                                                          S HA NG HA I
+                                                                                                         SINGAPORE:
+                                                                                                             TOKYO
+                                                                                                         -.ORON10
+
+                                              August 17, 2022
+
+VIA HHS/OIG DELIVERY SERVER
+Brenda M. Tierney
+Regional Inspector General for Audit Services
+Department of Health and Human Services
+Office of Ins pector General
+Office ofAudit Se1vices, Region II
+Jacob K. Javits Federal Building
+26 Federal Plaza, Room 3900
+New York, NY 10278
+
+                            RE: MCS Advantage, lnc.'s Response To
+                                      OIG Draft Report Number A-02-20-01008
+
+Dear Ms. Tiemey:
+
+                   I write on behalf ofmy client, MCS Advantage, Inc. ("MCS"), which
+airnnges for the provision ofhigh quality healthcare services to beneficiaries in
+Pue1to Rico. MCS appreciates the opportunity to respond to the U.S. Department of
+Health and Human Services ("HHS") Office ofInspector General's ("OIG") Draft
+Report No. A-02-20-01008 entitled Medicare Advantage Compliance Audit of
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                                              40
+          M. Tierney
+August 17, 2022
+Page 2
+
+Specific Diagnosis Codes That MCSAdvantage, Inc. (Contract H5577) Submitted to
+CMS, dated June 2022. (the "OIG Draft Repo1t"). 1
+
+                   MCS respectfully requests that OIG update the OIG Draft Repott and
+withdraw its recommendations that MCS (1) refund an extrapolated amount of
+$6,385,666 ofestimated net overpayments and (2) conduct additional audits before
+and after the audit period OIG used in the OIG Draft Report and refi.md any resulting
+overpayments based on those audits. These recommendations are (i) based on
+flawed audit san1pling and review methodologies, (ii) inconsistent with the Social
+Security Act's actuarial equivalence mandate and the Center for Medicare and
+Medicaid's ("CMS") data accuracy and compliance requirements, and (iii) not
+suppo,ted by the factual record.
+
+                   MCS also disagrees with OIG's assessment that MCS' policies and
+procedures in place during the audit period were insufficient or unable to detect the
+alleged diagnosis oode errors in the OIG Draft Report or otherwise not compliant
+with Federal regulations. MCS Advantage prides itself on adhering LO its core
+corporate values -- accountability, compliance, and trust -- and is always working to
+improve its compliance procedures. As explained more fully below, MCS
+Advantage has incorporated steps Lo further enhance its policies to prevent, detect,
+and correct incorrect high-risk diagnosis codes through: ( 1) engaging with a third­
+pruty healthcare fum to assess and identify opporttmities for improvement; (2)
+expanding its Risk Adjustment Steering Committee; (3) integrating stafffrom other
+investigation units into Risk Adjustment Data Validation ("RADV") audit activities
+and creating a RADY-focused operational unit; (4) revising clauses in provider
+contracts; (5) instituting new checking and validation activities; (6) implementing
+educational interventions; (7) reviewing audit documentation; and (8) continually
+evaluating and conducting reviews of current payment rules, deletions, and potential
+maccurac1es.
+
+                   Importantly, as an example of MCS' adherence 10 compliance, in
+orderto determine the validity ofthe diagnosis codes identified in the OIG Draft
+Report, MCS conducted an internal audit, like it would in the ordinary course, and
+
+         MCS would like to notify OIG ofa factual inaccuracy in the OIG Draft
+Report. 111e OIG Draft Repo1t notes that "As ofDecember 2017, MCS provided
+coverage under contract H5577 to 191,297 enrollees. For the 2016 and 2017
+payment years (audit period), CMS paid approximately $3 billion to provide
+coverage 10 its enrollees." OIG Draft Report at 6. As of December 31, 2017, there
+were 192,482 enrollees under contract H5577. MCS also received $2,996,522.264
+from CMS for coverage for its enrollees for the 2016 and 2017 payment years.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  41
+   enda M. Tierney
+August 17, 2022
+Page 3
+
+identified certain diagnoses that it independently ident ified as not validated.
+Pursuant to CMS guidelines and its own policies and procedures, MCS will delete
+those diagnostic codes and submit those deletions to CMS.2 Similarly, while MCS
+maintains its objections to OIG's flawed audit methodology, in response to OIG's
+asse1tion that MCS received approximately $227,000 in overpayments,3 MCS will
+proceed with submitting those deletions as well.
+
+I. OIG SHOULD RECALCULAT E ITS ESTIMATED
+         REPAYMENT AND EXTRAPOLATION AMOUNTS
+
+                   MCS respectfully disagrees with OIG's ei,.trapolated and estimated
+repayment amount because (a) medical records contradict certain examples of
+Hierarchical Condition Categories ("HCCs") that OIG purportedly concluded were
+not validated, and (b) OIG's audit sampling and review methodologies are flawed for
+several reasons, including because they are (i) biased toward identifying
+overpayment, (ii) not adjusted to ensure the statutorily required actuarial equivalence
+between expected costs in Medi care Advantage and Original Medicare, and (iii)
+generally inconsistent w ith CMS's own methodologies in conducting ("RADY")
+audits.
+
+         A. The Samples In The OIG Dmft Report Do Not Suppmt
+                   OIG's Conclusions That Ce11ain HCCs Were Not Validated
+                   Because The Medical Records In Fact Suppo11.cd The Diagnoses
+
+                   As discussed in more detail below, MCS objects generally to OIG's
+sampling and review methodology. In addition, MCS has identified a subset of
+examples in which the medical record examples highlighted in the OIG Draft Report
+do not support OIG's conclusions. MCS requests that OIG recons ider the specific
+coding conclusions made with respect to the HCCs listed in the chart below and
+
+         Dep' t ofHealth & Human Servs. Ctrs. for Medicare & Medicaid Servs.,
+CMS Manual System, Pub. 100-16 Medicare Managed Care, CMS M edicare
+Managed Care Manual, Chap. 7 at 40 (Sept. 19, 2014) ("If upon conducting an
+internal review ofsubmitted diagnosis codes, the plan sponsor dete1mi.nes that any
+diagnosis codes that have been submitted do not meet risk adjustment subm ission
+requirements, the plan sponsor is responsible for deleting the submitted diagnosis
+codes as soon as possible.").
+
+         See O IG Draft Repo1t at 10-16. As discussed in Section I. A., MCS maintains
+that certain cases should have been excluded from the overpayment estimate and,
+therefore, will not be submitting deletions for those specific cases.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  42
+  enda M. Tierney
+August 17, 2022
+Page 4
+
+exclude them from the overpayment estimate in the OIG Draft Report.4 Importantly,
+the examples provided below are not exhaustive ofMCS' objections, but these
+particular cases are strongly supported by the medical record and, at the very least,
+OIG should revise the OIG Draft Report in light ofthis information.5
+
+                   Based on MCS' review, the following cases should have been
+excluded from OIG's overpayment estimate for the HCC's below:
+
+             HCC                    The Medical Records Suooort The Diaenosis Code
+   Vascular Claudication          For Sample No. 95, the patient was referred to a
+                                  cardiologist and the diagnosis PVI (Peripheral Vascular
+   Breast Cancer                  Insufficiency - 173.9 ) is documented in the referral fom1,
+                                  which was completed by the cardiologist. The patient
+   Colorectal Cancer              was assessed and, as part ofthe treatment plan, the
+                                  patient is being treated with Aspirin. 111e documentation
+                                  by the cardiologist complies with MEAT6 requirements
+                                  and, therefore, supports the vascular claudication HCC.
+                                  For Sample No. 1J3, OIG confirmed that the patient had
+                                  breast cancer, but considered it an "error" because the
+                                  metastasis resulted in a higher severity (HCC 12 to HCC
+                                  8). This is not a case ofover-coding, as the higher
+                                  severity resulted in a higher HCC. MCS does not agree
+                                  with OIG's classification of non-validated HCC because
+                                  the documentation sustained that the patient has the
+                                  condition besides the severity ofit and, therefore, should
+                                  be considered a validated HCC.
+                                  For Sample No. 135, the patient met with a
+
+         In addition to this high level summary, MCS will separately submit the
+medical records previously provided to OIG with armotations to demonstrate support
+for the original coding decision.
+
+         MCS reserves its rights as to these objections with respect to any formal
+demand for overpayments by CMS.
+
+6  MEAT stands for (1) "Monitoring signs, symptoms, disease progression,
+
+disease regression"; (2) "Evaluating test results, medication effectiveness, response
+
+to treatment"; (3) "Assessing/Addressing ordered tests, discussion, review records,
+
+counseling"; and (4) "Treating medications, therapies, other modalities." Michelle
+
+Dick, Include MEAT in Your Risk Adjustment D ocumentation, AAPC (Mar. 5, 2018),
+
+https://www.aapc.com/blog/41212-inc lude-meat-in-your-risk-adjustment­
+
+documentation/.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  43
+         M. Tierney
+August 17, 2022
+Page 5
+
+           HCC                      The Medical Records Sunnort T he Dia1?nosis Code
+Lung Cancer                       gastroenterologist, who documented the diagnosis of
+                                  colon cancer in the progress notes. 111e medi cal record
+                                  also included documentation that the patient presented a
+                                  positive fecal occult blood test, and documentation ofan
+                                  evaluation and treat ment plan for the patient, all of which
+                                  satisfies the MEAT criteria and, therefore, should be
+                                  considered a validated HCC.
+
+                                  For Sample No. 154, the patient met with a general
+                                  medicine specialist, who documented the diagnosis of
+                                  malignant neoplasm ofcolon in the record and cross­
+                                  referenced other sections ofthe record for the diagnosis
+                                  and treatment plan. In addition, the medical record notes
+                                  the cancer status as active and classified as Primary
+                                  Malignancy. Finally, the record includes an evaluation
+                                  and treatment plan for this encounter, which satisfies the
+                                  MEAT criteria and, therefore, should be considered a
+                                  validated HCC.
+                                  For Sample No. 211, the documentation confinned that
+                                  the patient has the condition. This is not a case of over­
+                                  coding, as the higher severity resulted in a higher HCC.
+                                  MCS does not agree with OIG's classification ofnon­
+                                  validated HCC because the documentation sustained that
+                                  the patient has the condition besides the severity ofit,
+                                  and therefore should be considered a validated HCC.
+
+                                  For Sample No. 191, based on Official ICD-10-CM
+                                  coding and reporting guidelines, a rnle-out diagnosis can
+                                  be repo1ted during an inpatient encounter, as ifthe
+                                  condition were present, as was U1e case with this sample.
+                                  Specifically, the official guidelines provide that when
+                                  coding for "inpatient admissions to sho1t-te nn, acute,
+                                  long-tem1 care and psychiatric hospitals . . . (i)fthe
+                                  diagnosis documented at the time ofdischarge is
+                                  qualified as 'probable', 'suspected', 'likely', 'questionable',
+                                  'possible', or 'still to be ruled out', o r other similar tem1s
+                                  indicating uncertainty, code the condi tion as if it existed
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                   44
+         M. Tierney
+August 17, 2022
+Page 6
+
+HCC                                 The Medical Records Sunnort T he Dia1?nosis Code
+                                  or was established."7
+
+                                  Additionally, after the audit period, there were seven
+                                  other instances of treatment for this diagnosis. Merely
+                                  selecting this one instance in one snapshot in time is not
+                                  enough to support the conclusion ofover-coding, in this
+                                  instance, let alone extrapolating beyond this specific
+                                  i ns t an c e.
+
+                   OIG should have considered instances where lower hierarchy HCCs
+were supported by the medical record as validated HCCs, and MCS sho uld not be
+penalized by OIG counting t hose HCCs as ".non-validated." For example, as
+repo1ted in the OIG Draft Report, t hree enrollee-years were found as validating a
+
+lower hierarchy HCC for colorectal, bladder, and other cancers resulting in a reduced
+net overpayment for this HCC.8 Similarly, seven enrollee-years were found as
+validating a lower hierarchy HCC for lung cancer, resulting in a reduced net
+overpayment for this HCC.9 Not only did these patients have the condition, but
+OIG's methodology would also result in an underpayment for those patients. These
+examples are also emblematic ofhow OIG's audit sampling and methodology
+inflated the ell.trapolated payment amount. Consequently, assuming OIG's audit was
+proper (and MCS disagrees that it was for the reasons in the remaining sections), it
+should have resulted in no more than:
+
+                                  6 out of30 incorrectly submitted diagnosis codes for vascular
+                                  cla udi c a tion ;
+
+         Dep't of Health & Human Servs. , ICD-10-CM Official Guidelines for
+Coding and Repo1ting- FY 2016, § II (2019) (section II titled "Selection of
+Principal Diagnosis"). By contrast, the guidelines for outpatient services do not
+pe1mit rule-out diagnoses. See id. at§ IV (section IV titled "Diagnostic Coding and
+Reporting Guidelines for Outpatient Services") ("Do not code diagnoses documented
+as 'probable', 'suspected', 'questionable', 'rnle out', or 'working diag nosis' or other
+similar tenns indicating uncertainty. Rather, code the condition(s) to the highest
+degree ofcertainty for that encounter/visit, such as symptoms, signs, abnonnal test
+results, or other reason for the visit.").
+
+         OIG Draft Report at 12.
+
+         Id. at 14.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  45
+         M. Tierney
+August 17, 2022
+Page 7
+
+                            24 out of 30 it1co1Tectly submitted diagnosis codes for breast
+                            cancer;
+
+                            25 out of30 mco1Tectly submitted diagnosis codes for
+                            colorectal cancer; and
+
+                            22 out of 31 it1co1Tectly submitted diagnosis codes for lung
+                            cancer.
+
+         B. OIG's Audit Sampling And Review Methodology Is Flawed
+
+                   OIG's audit departed from established and publicized CMS standards
+for conducting audits of Medicare Advantage Organizations ("MAOs"). CMS was
+designated by Congress to admmister the MA program. CMS applies a smgle,
+consistent RADY audit approach that confonns with written regulations, guidance,
+and requirements, and is promulgated through a notice and comment rulemakit1g
+process.10 In particular, CMS provides written notice in advance to MAOs about
+how it will conduct RADY audits. CMS then, adhering to a well-known and
+publicized methodology, detennit1es any overpayment.
+
+                   By contrast, OIG's audit process lacks clear parameters and methods,
+is tmaccompanied by any comment and rnlemaking procedure,11 and is retroactive. 12
+
+°1  Conf,>ress directed HHS "to establish ... standards" for the MA program on a
+
+prospective basis. See 42 U.S.C. § 1395w-26(b)(l), (4) (requiring that regulations
+
+imposing "new, s ignificant regulatory requirements" be issued prior to the calendar
+
+year in which they take effect). Consequently, CMS provides written notice to
+
+MAOs about how it will conduct RADV audits. 42 C.F.R. §422.3 11; 2021 Program
+
+Audit Process Overview Medicare Pa11s C and D Oversight and Enforcement Group
+
+Division ofAudit Operations Updated October 2020,
+
+https :/ / www.ems.gov/files/ document/2 0 2 1-program-audit-process-overview.pdt:
+
+11 Cf Memorandum from Kelly M. Cleary, Impact ofAllina on Medicare
+Payment Rules, at 3 (Oct. 31, 2019) (advising that "the govemment generally caimot
+use" violations ofnon-regulatory guidance "sett[ing] forth payment m ies that are not
+closely tied to statutory or regulatory standards" in enforcement actions, because "it
+was not validly issued").
+
+12 MCS joins other MAOs subject to these audits who have made similar
+objections. See, e.g., UPMC Response to Medicare Advantage Compliance Audit of
+Diagnosis Codes that UPMC (Contract H3907) Submitted to CMS, OIG Report No .
+A-07-19-01188 (Apr. 2021), p. 3; Healthfirst Health Plan, Inc. Response to Medicare
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  46
+  enda M. Tierney
+August 17, 2022
+Page 8
+
+Additionally, as explained below, OIG's sampling and review methodologies not
+only deprut from CMS' standru·ds, but they also are skewed toward identifying
+overpayments. Because OIG's methods do not follow CMS standards to view a
+patient's health condition holistically, they are at odds with OIG's objective "to
+detennine whether selected diagnosis codes that MCS submitted to CMS for use in
+CMS's risk adjustment program complied with Federal requirements."13
+
+                   1. OIG Dill Not Review All Diagnoses
+                            Or Medical Records From The Sampled Ycars
+
+                   MCS disagrees with OIG's extrapolated repayment runount, because
+OIG's sampling and review methodologies were biased to identify overpayments. In
+pruticular, OIG did not collect and review (i) potential unrelated diagnoses or (ii) an
+adequate srunple size for certain ofthe HCCs. As a result, OIG inflated the potential
+ei,.1rapolated repayment amotmt.
+
+                 First, OIG did not collect and review all diagnoses for the enrollees it
+reviewed. Instead, OIG focused only on enrollees who "received a high-risk
+diagnosis during [the audit period) that caused an increase payment to MCS."14
+Additionally, OIG did not seek to identify and, as such, did not account for potential,
+unrelated, HCCs that were not submitted to CMS but were suppotted by the medical
+records. Indeed, although OIG recognizes that it "included the financial impact " of
+some "diagnosis codes that should have been submitted to CMS," or that were
+"mapped to an HCC in the related-disease group," OIG only looked for HCCs that it
+suspected were potentially mis-keyed diagnosis codes. Consequently, OIG did not
+holistically review the medical records to add all unrelated HCCs that were
+unrep01ted but supported by the medical records. By ignoring other d iagnoses that
+were or were not submitted to CMS for risk adjustment purposes, OIG's sample did
+not include potential underpayments.
+
+                 Second, OIG did not explain how it arrived at its sample size for each
+HCC stratum other than stating that it generated the random numbers using the OIG's
+Office ofAudit Services (OAS) statistical software.15 CMS uses a "stratification ofa
+
+Advantage Compliance Audit ofSpecific Diagnosis Codes l11at Healthfirst Health
+Plan, Inc. (Contract H3359), Submitted to C MS, OIG Report No. A-02-18-01029
+(Jan. 2022), at 5.
+
+13  OIG Draft Report at 1.
+
+14  OIG Draft Report at 24.
+
+15  OIG Draft Report at 26.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  47
+          M. Tierney
+August 17, 2022
+Page 9
+
+population prior to sampling and selecting more cases from strata with greater
+variance," to increase "confidence and precision relative to a simple random sample
+for which no stratification is perfonned."16 TI1ere is no apparent explanation for how
+OIG derived its sample sizes. OIG's sample sizes do not seem to correlate to the
+frame count ofenrollee-years or the CMS payment amounts. Instead, it appears that
+OIG chose a substantially similar size (of30 or 40 enrollees per HCC), regardless of
+the frame count ofthe enrollee-years. For example, where the frame count for
+embolism (293) rendered a sample size of30 enrollees, the frame counts for vascular
+claudication (2,673), acute stroke (2,673), and major depressive disorder (12,536) -­
+which range approximately from 10 to 40 times the amount ofenrollee years for
+embolism -- also rendered sample sizes of30 or 40 enrollees.
+
+                  This sampling design is flawed for at least two additional reasons. As
+an initial matter, the sample sizes chosen for each stratum do not vary based on the
+distribution ofenrollee-years or the total of CMS payments at issue between strata.
+Varying the sample size could have improved precision or accuracy ofthe sample
+and would have provided an opportunity to retrieve more accurate and complete
+medical records. Instead, OIG's method may have resulted in a disproportionate
+impact from a particular HCC or enrollee year on the total alleged overpayment.17 In
+addition, this method undennines OIG's statement in the OIG Draft Report that
+"[m]ost of the selected high-risk diagnosis codes that MCS submitted to CMS for use
+in CMS's risk adjustment program did not comply with Federal requirements."18
+OIG has no support for such a statement based on the small sample populations it
+reviewed, especially considering that OIG's review ofthose files were incomplete for
+the reasons explained above.
+
+                  OIG's deviations from CMS' RADV audit standards presents
+additional multiple issues. Because OlG's method was plainly skewed to identify
+overpayments, OIG's estimated net payment amount is inflated. Moreover, OIG's
+utilization of a different approach unfairly exposes MCS to potentially paying twice
+for the same coding error. Because OIG's sampling and methodology differ .from
+
+16 HHS Risk Adjustment Data Validation (HHS-RADY) White Paper, 32 (Dec.
+6, 2019), https://www.cms.gov/files/document/2019-hhs-risk-adjustment-data­
+validation-hhs-radv-white-paper.pdf; O verview ofthe 2019 HHS-RADV White
+Paper, CMS & HHS (Dec. 2019), https://www.cms.gov/files/documenU20l9-hhs­
+risk-ad just men t- data-validation-hhs -radv-wh i te -pape r-presentation.pdf.
+
+17 Id. In fact, in responding to "large issuers' requests for larger sample sizes,
+HHS is also considering allowing issuers to elect larger sample sizes." id.
+
+1$ OIG Draft Report at 9.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  48
+         M. Tierney
+August 17, 2022
+Page 10
+
+CMS' RADV audit standards, there would be no way to tie OIG's ei,.irapolation to
+specific HCCs, so MCS could be potentially liable again under a RADV audit for
+HCCs that fell within OIG's extrapolation. Similarly, OIG -- tmlike CMS -- does not
+apply a. coding intensity adjustment to its extrapolation and, therefore, does not
+accotmt for differences in diagnosis coding patterns against traditional Medicare.
+TI1ese differences a.re particularly concerning since the OIG Draft Repo1t does not
+indicate that CMS approves OIG's statements and conclusions. Indeed, based on
+s imilar OlG reports that have been finalized, the OIG has admitted that "OIG audit
+findings and recommendations do not represent final detenninations by CMS" and
+that "CMS will detennine whether a potential overpayment exists and will recoup
+any overpayments consistent with its policies and procedures."19
+
+                   2. OIG's Use Of An Independent
+                            Reviewer Is Inconsistent With CMS' Approach
+
+                   OIG's auditing methodology is also inconsistent with CMS' RADV
+audit approach because it permits an independent physician to step in and act as a tie
+breaker to resolve disagreements between senior coders. As OIG acknowledges,
+CMS requires coding to abide by the International Classification of Diseases (ICD)
+coding system, including the Official Guidelines for Coding and Reporting (!CD
+Coding Guidelines).20 Relying on th.is guidance, MCS' HCC validation procedures
+adhere to RADY and ICD Coding Guidelines and, as such, MCS' policies and
+procedures are based on the ICD Coding Guidelines.
+
+                   In a RADY audit, where two coders disagree -- i.e., one coder views
+an I-ICC as unsubstantiated, escalates the HCC to a second coder for confinnation,
+and the second coder detennines that the medical record substantiates the HCC -­
+CMS accepts that HCC as substantiated without further analysis. It appears,
+however, that OIG's medical review followed a. different methodology. Where two
+coders disagreed, OIG's process requires a physician to "independently review[] the
+medical record to make the final detemiination."11 OIG did not identify in how
+many instances there were disagreements between the coders and on what basis the
+physician detennined which way the tie break should fall. 1nis flawed approach
+cannot be used to seek repayments from MCS.
+
+19 See e.g., https://oig.hhs.gov/oa.~/repo11s/region7/71901187.pdfat 21 n. 20.
+
+20 See OIG Draft Repo1t at I (observing that the ICD coding system "is used by
+physicians and other health care providers to classify and code all diagnoses,
+symptoms, and procedures").
+
+21  OIG Draft Report, Appendix A, at 21.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  49
+          M. Tierney
+August 17, 2022
+Page I I
+
+                  3. OIG Di<I Not Accowtt For Actuarial
+                            Equivalence Or Applv The Fee For Service Adjuster
+
+                   1l1efundamental premise ofthe MA payment system is that CMS
+pays MAOs an amount that is "actuarily equivalent" to the expected cost that CMS
+would have otherwise incuITed had it provided Medicare benefits directly to the
+MAO's enrollees on a fee-for-service ("FFS") basis.22 This mandate led CMS to
+develop a risk adjustment model that accounts for the expected cost of providing
+Medicare benefits to beneficiaries with varying health factors. To do so, CMS uses
+
+unaudited FFS claims data from the traditional Medicare program in order to account
+
+for those traditional Medicare data eITors when measuring whether similar eIToneous
+diagnoses for MA enrollees result in overpayment. The same process should have
+been (but was not) used here.
+
+                   As OIG is well aware, in 2012, CMS stated that it would calculate
+recovery amounts for unsupported HCCs identified during its RADY audits by
+adjusting for eITor rates in traditional Medicare data.23 Although CMS attempted to
+shift away from its previous declaration in 2014, when it implemented the
+Overpayment Rule,24 a federal district court held that the Overpayment Rule violated
+the actuarial equivalence mandate because it did not apply either a FFS adjuster or
+other mechanism to maintain actuarial equivalence.25 MCS agrees with this holding,
+notwitl1standing the recent opinion ofthe U.S. Court ofAppeals for tl1e D.C. Circuit,
+which held that the overpayment rule does not require actuarial equivalence.26 TI1e
+D.C. Circuit's holding was narrow as to the Overpayment Rule, and did not find that
+actuarial equivalence should not apply in the RADV audit contexi. lliat conclusion
+makes sense: the "documentation standard used in RADV audits to detennine a
+contract's payment error (medical records) is different from the documentation
+
+22 42 U.S.C. § 1395w-23(a)(3).
+
+23  CMS, N otice ofFinal Payment E rror Calculation Methodologyfor P ar/ C
+
+Medicare Advantage Risk Adjustment Data Validation for Contract-Level Audits, at
+
+4 (Feb. 24, 2012).
+
+24  42 C.F.R. § 422.326.
+
+25  UnitedHealthcare Ins. Co. v. Azar, 330 F. Supp. 3d 173, 187 (D.D.C. 2018).
+
+26 United.Healthcare Ins. Co. v. Becerra, 16 F.4th 867 (D.C. Cir. 2021), cert.
+denied, 142 S. Ct. 2851 (2022).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  50
+          M. Tierney
+August 17, 2022
+Page 12
+
+standard used to develop the Part C risk-adjustment model (FFS claims)" and
+therefore an adjustment for actuarial equivalence is necessary.27
+
+                   Although CMS issued a proposed rule in 2018 suggesting that
+diagnosis coding en-ors in unaudited traditional Medicare data do not systematically
+impact payments to MAOs, many conunenters object to the proposed rule,
+explaining that it does not satisfy the actuarial equivalence requirement. CMS has
+taken no further action on this rule.
+
+                   Here, OIG did not apply a FFS adjuster or other mechanism to
+account for e1Tors in the data when conducting this audit. Other MAOs have
+observed that this renders OIG's estimated and ex1rapolated repayment amount "both
+legally and actuarily unsound," because it not only "violates important principles of
+administrative law, in pru1icular the requirement for notice and comment
+rulemaking," but also deviates "from OIG's past audit practices. "28 Consequently,
+MCS respectfully requests that OIG withdraw its repayment calculation until CMS
+perfonns an actuarially sound audit by wh ich it can recalculate any payment that
+might be due.
+
+                   4. OIG b1approp1iately
+                            Applied A Lowe1· Confidence Interval
+
+                   In order to determine the lower bound ofthe alleged payment error,
+OIG used a confidence interval that was inconsistent with the confidence interval
+prescribed by CMS for RADV audits. CMS stated that it would calculate its RADV
+net payment e1Tor at the "lower bound ofthe 99 percent [confidence interval]."29
+
+° Here, however, OIG "recommend[s] recovery of overpayments at the lower limit ofa
+
+two-sided 90-percent confidence interval.113 Consequently, OIG's approach results
+
+27 CMS,Nolice ofFinal Payment E rror CalculationMelhodologyfor Part C
+Medicare Advantage Risk Adjustment Data Validation.for Contract-Level Audits, at
+4 (Feb. 24, 2012).
+
+28 E.g., Tufts Response to Medicare Advantage Compliance Audit of Diagnosis
+Codes that Tufts Health Plan (Contract H2256) Submitted to CMS, OIG Report No.
+A-01-19-00500 (February 2022), at 46.
+
+29 CMS, N otice ofFinal Payment Error Calculation Methodologyfor Part C
+Medicare Advantage Risk Adjustment Data Validation.for Contract-Level Audits, at
+4 (Feb. 24, 2012).
+
+30 OIG Draft Report at 8 n.16.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  51
+          M. Tierney
+August 17, 2022
+Page 13
+
+in a higher ell.irapolated overpayment. Importantly, OIG does not provide an
+ell.-planation for this departure from CMS' practice but, rather, states only that it is
+taking a "conservative" approach by using the lower limit ofthe 90 percent
+confidence interval.
+
+                   5. OIG Erroneously Suggests
+                            That MCS Is Responsible For
+                           Guaranteeing Complete Accuracy Of The Data It Submits
+
+                   OIG acknowledges that MAOs are not expected to submit pe1fect risk
+adjustment data.31 CMS' regulations provide that MAOs must certify that "based on
+best knowledge, infonnation, and belief" the data they submit is "accurate, complete,
+and trnthful."32 TI1is "good faith efforts" standard was put in place based on the
+acknowledgment that data comes "in great volume and from a number ofsources,
+presenting significant verification challenges for the organizations."33 Moreover,
+OIG itselfhas made plain that "[t]he requirement that the CEO or CFO certify as to
+the accuracy, completeness, and truthful ness ofdata, based on the best knowledge,
+information and belief, does not constitute an absolute guarantee ofaccuracy" but,
+rather, "creates a duty on the Medicare+Choice organization to put in place an
+infomiation collection and reporting system reasonably designed to yield accurate
+infonnation. "34
+
+                   lmpo1tantly, HHS and 010 implemented the good faith efforts
+standard because "the complexity ofthe data required ... would [make it] unfair and
+
+31 See 64 Fed. Reg. 61,893, 61,900 (Nov. 15, 1999) (noting that "[t]he
+requirement that the CEO or CFO certify as to the accuracy, completeness, and
+trnthfolness of data, based on the best knowledge, infonnation and belief does not
+constitute an absolute guarantee ofaccuracy").
+
+32 42 C.F.R. § 422.504(1). CMS reiterated this standard in its April 15, 2022
+Memo to MAOs. See Reminder ofExisting Obligation to Submit Accurate Risk
+AdjustmentData, CMS (Apr. 15, 2022),
+https://www.cms.gov/files/docmnent/obligationtosubmitaccuratedatahpmsmemo508.
+pdf
+
+33 65 Fed. Reg. 40,170, 40,268 (June 29, 2000).
+
+34 64 Fed. Reg. 61,893, 61,900 (Nov. 15, 1999) (emphasis added).
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  52
+          M. Tierney
+August 17, 2022
+Page 14
+
+unrealistic to hold M+C organizations to a '100 percent accuracy' ce1tification
+standard," as such a standard would not be "reasonable to enforce."35
+
+                   OIG's Draft Repot1, however, states only that "MA organizations are
+responsible for the accuracy, completeness, and tmthfulness ofthe data submitted to
+CMS," without incorporating the good faith efforts standard.36 Absent more specific
+mandates, OIG's statements in the OIG Draft Repott appear as an attempt to not only
+expand the MA compliance program requirements, but also alter the guidance that
+MCS has relied upon in reviewing diagnosis code submissions, such as the HCCs
+OIG audited here. Risk adjustment data is submitted to MCS from numerous
+sources, including healthcare providers. Collecting information in this way presents
+the potential for coding errors or incomplete provider generated data and, as such,
+presents significant verification challenges.37 To combat these potential
+inaccuracies, MCS implements robust policies and procedures that both detect and
+correct discrepancies between provider coding and CMS coding standards. MCS
+also offers education and provides guidance to providers about proper documentation
+and coding rules for high-risk diagnosis codes. A detailed description of these
+efforts is explained in Part IV.
+
+                   Additionally, MCS continuously implements new processes to
+enhance its prevention, detection, and correction ofdiagnosis coding errors. For
+example, MCS' risk adjustment program aligns its operational procedures with
+changing CMS guidance concerning diagnosis coding and submissions in order to
+prevent noncompliance, identify errors, and correct any errors that are identified.
+Similarly, MCS undertakes audit processes to address different targets of high-risk
+diagnoses in order to identify coding en-ors and areas ofopportunities for educating
+our providers.
+
+                   Consequently, MCS respectfolly requests that OIG adjust its report to
+reflect the appropriate good faith efforts standard and to remove any suggestion that
+MCS failed to meet this good faith standard with respect to the audited HCCs.
+
+35 65 Fed. Reg. 40,170, 40,250 (June 29, 2000) (emphasis added).
+
+36 OIG Draft Report at 8.
+
+37 For this reason, CMS includes in the revenue calculation the coding intensity
+factor to account for the potential coding errors. Richard Kronick & W. Pete Welch,
+A,feasuring Coding Intensity in the Medicare Advantage Program, 4 Medicare &
+Medicaid Research Rev. 2, E4 (2014),
+https://www.cms.gov/ mmrr/downloads/mmrr20l4_004_02_a06.pdf.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  53
+          M. Tierney
+August 17, 2022
+Page 15
+
+II. MCS ADVANTAGE RESPECTFULLY
+         SUBMITS THAT IT IS NOT OBLIGATED
+         TO CO NDUCT AUDITS FOR OTHER PAYMENT YEARS
+
+                   MCS respectfully requests that OIG remove its recommendation that
+MCS "identify, for the high-risk diagnoses included in this report, similar instances
+ofnoncompliance that occutTed before or after our audit period and refond any
+resulting overpayments to the Federal Government."38 The MA regulations do not
+require MCS to conduct the type ofaudit that the OIG conducted here; and,
+therefore, there is no standard for MCS to use to conduct any such audit. TI1is is
+especially salient, because OIG has neither provided MCS with an underlying
+algorithm nor details about how it identified mis-keyed diagnoses, in order for MCS
+to identify "similar instances ofnoncompliance."39 Moreover, even ifMCS were
+able to identify unsupported diagnosis codes in a similar manner to OIG, potentially
+unsuppo1ted diagnosis codes are not necessarily reflective ofan overpayment.
+Rather, the audit recommended here by OIG would require MCS to apply a FFS
+adjuster to ensure actuarial equivalence.
+
+                   Additionally, for the reasons discussed below, MCS already
+implements "an effective system for routine monitoring and identiJication of
+compliance risks," including "internal monitoring audits and, as appropriate, e;\'temal
+audits to evaluate ... compliance with CMS requirements and the overall
+effectiveness ofthe compliance program."'10 Likewise, MCS con-ects problems that
+it identifies "promptly and thoroughly to reduce the potential for recurrence."4 1
+Indeed, and a~ demonstrated more fully below, since the audit period, MCS has
+bolstered its already robust policies and procedures in both regards.
+
+38 OIG Draft Report at 18.
+
+39  Id.
+
+40 42 CFR § 422.503(b)(4)(vi) (Appendix D).
+
+41  Id.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  54
+         M. Tierney
+August 17, 2022
+Page 16
+
+III. MCS ADVANTAGE'S EXISTING
+         COMPLIANCE PROGRAM IS ROBUST, EFFECTIVE
+         AND MEETS OR EXCEEDS REGULATORY REQUIREMENTS
+
+         A. OIG Has Not Identified Specific
+                  Compliance Procedures That Could Be Improved
+
+                   OIG's vague recommendation that "MCS's compliance procedures to
+prevent, detect, and correct incorrect high-risk diagnosis codes could be improved,"
+because "they did not include steps to identify the root cause ofthe en-ors or to detect
+and correct systemic errors," is unfounded.42 MCS already has a robust compliance
+program to reduce coding errors and also educate providers. OIG's recommendation
+is patticularly inaccurate considering its own admission that MCS' "procedures
+included preventative measures (e.g., MCS educated providers on several topics,
+including the quality ofthe medical record documentation and guidance on listing
+accurate diagnosis codes on claims) ... educated its providers to actively monitor,
+evaluate, assess, and treat conditions related to diagnoses during face-to-face
+encounters ... [implemented] detective and corrective measures such as internal
+audits ofthe diagnosis codes that its providers submitted ... conducted specific
+review of certain high-risk diagnosis codes that it had identified as being at higher
+risk for being miscoded . . . [and] provided guidance to coders on how to review
+diagnoses that MCS had designated as high risk."43
+
+         B. MCS Advantage's Compliance Progmm
+                  Has Been •· And Continues To Be •· Robust
+
+                   MCS disagrees that its "compliance procedures to prevent, detect, and
+correct incorrect high-risk diagnosis codes could be improved. "44 MCS has
+consistently implemented compliance policies and procedures to prevent, detect, and
+co1Tect risk adjustment errors. l11ese policies and procedures aim to both reduce
+coding errors and also educate providers, which helps to ensure that the data
+submitted to CMS for detennination ofthe risk adjustment is accurate based on
+MCS' "best knowledge, infonnation, and belief, " and, as such, compliant with
+Federal requirements. For example, MCS has implemented Quality Assurance
+coding and medical records review since 2010 and targeted data checking validation
+activities since 2013. Indeed, given the flaws in OIG's sampling and methodology,
+
+42  OIG Draft Report at 17.
+
+43 OIG Draft Report at 17.
+
+44  OIG Draft Report at 17.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  55
+          M. Tierney
+August 17, 2022
+Page 17
+
+MCS does not agree that OIG's overpayment estimate reflects the opposite
+conclusion.
+
+                   As demonstrated in the chatt below, MCS' compliance prograin has
+been -- and continues to be -- robust. Notwithstanding MCS' already comprehensive
+program, MCS has a lso already implemented additional processes to enhance its
+polic ies and procedures to prevent, detect, and con-ect potential coding e1Tors in the
+diagnosis codes received from providers and/or submitted to CMS for use in its risk
+adjustment program. Moreover, in furtherance of MCS' commitment to continuous
+improvement in all of its processes and to in crease quality and efficiency, MCS is
+currently implementing additional projects and initiatives that are aimed at
+expanding and improving its data checking and validation audits.
+
+                   MCS implemented and continues to implement the following
+measures and initiatives to best identify incon-ect coding practices and reduce
+payment errors resulting from unsupported documentation:
+
+Compliance                          Robust Practices                Robust Prnctices
+   Control                             In 2015-2016            & Enhancements Todav
+
+Unit                              MCS' Pre-Audit Unit        The Pre-Audit Unit remains in
+Strncture                         handled ( 1) internal and  place and is responsible for
+                                  ell1. ernal coding and     internal coding audits. The
+                                  RADY audits, and (2)       team monitors diagnosis coding
+                                  conducted educational      audits for in-house and
+                                  interventions with         outsourced coders, identifies
+                                  providers at1d internal    risks and educational
+                                  coders.                    opporttmities, and establishes
+                                                             the coding accuracy rate. The
+                                                             Pre-Audit Unit also ensures
+                                                             correction plans are completed
+                                                             and deletions are perfonned as
+                                                             needed.
+
+                                                             Between August 2021 and July
+                                                             2022, MCS created and
+                                                             instituted a RA DV Focused
+                                                             Unit, which is responsible for
+                                                             CMS RADY activities and
+                                                             internal risk adjustment targeted
+                                                             audits. The team is respons ible
+                                                             for completing targeted risk
+                                                             adjustment and extern al coding
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  56
+         M. Tierney
+August 17, 2022
+Page 18
+
+Compliance                           Robust Practices                Robust Practices
+   Contl'Ol                            In 2015-2016             & Enhancements Today
+                                                              audits to identify risks,
+Committees                        MCS' Risk Adjustment        increasing efficiency in
+and Work                          Steering Committee met      obtainjng clinical infonnation
+Groups                            annually to review the      and reducing negative findings
+                                  RAPS data collection        in RADV audits. The team also
+Provider                          logic and identify risk     ensures required interventions
+Contracts                         prevention opportunities.   with providers regarding coding
+                                                              errors or non-validated chronic
+                                  MCS' contracts included     conditions are completed.
+                                  a clause to address the
+                                  provider's respons ibility  Between November 2020 and
+                                  to cooperate in any audit   March 2021, MCS expanded
+                                  by providing the            the roles and responsibilities of
+                                  necessary infomrntion       its Risk Adjustment Steering
+                                  (the "RAOV clause").        Committee, which is composed
+                                                              ofemployees with
+                                                              responsibilities that directly
+                                                              impact the risk adjustment
+                                                              process. The conlmittee was
+                                                              expanded to provide support,
+                                                              guidance, and oversight of risk
+                                                              adjustment functions, strategies,
+                                                              and decision-making to ensure
+                                                              accurate submissions of HCCs.
+
+                                                              MCS' Risk Adjustment
+                                                              Working Group meets annually
+                                                              to review the RAPS and EDS
+                                                              data collection requirements.
+
+                                                              Between March 2021 and
+                                                              December 2022, MCS revised
+                                                              its RADV clause in its provider
+                                                              contracts to emphasize provider
+                                                              compliance with CMS
+                                                              requirements for accurate
+                                                              submission ofrisk adjustment
+                                                              data, including provider
+                                                              adherence to correct coding and
+                                                              billing guidelines through
+                                                              completeness ofmedical
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  57
+         M. Tierney
+August 17, 2022
+Page 19
+
+Compliance                        Robust Practices                 Robust Practices
+  Contl'Ol                          In 2015-2016             & Enhancements Today
+                                                            records documentation. MCS
+Integration                       Premium Management        completed this update to the
+                                  Department led the        specialists' contracts and is in
+                                  activities focused on     the process of updating the
+                                  RADY.                     contracts for the PCP network.
+
+Policies and                      MCS had policies and      Between March 2021 and June
+Procedures                        procedures in place that  2021, MCS integrated staff
+                                  were focused on           from the Special Investigation
+                                  detecting coding erTors   Unit into the RADY audit
+                                  and correcting coding     activities, in order lo take
+                                  errors, including:        advantage oftheir knowledge
+                                                            and skills and to improve the
+                                                            prevention, detection, and
+                                                            correction ofcoding errors.
+
+                                                            Between December 2020 and
+                                                            December 2021, MCS engaged
+                                                            with a reputable healthcare
+                                                            consulting finn that has been
+                                                            dedicated to improving
+                                                            healthcare for more than twenty
+                                                            years, to assess and identify
+                                                            opportunities of improvement
+                                                            with respect to MCS' risk
+                                                            adjustment progran1 and to
+                                                            increase e.fficiency and reduce
+                                                            risk related to audits. The
+                                                            consulting finn's assessment
+                                                            included five areas of review,
+                                                            and its recommendations were
+                                                            discussed and implemented by
+                                                            MCS.
+                                                            MCS annuall y reviews the
+                                                            relevant policies and has made
+                                                            changes to them as follows:
+
+                                                                STRFIN-PM-05: coding
+                                                                accuracy threshold
+                                                                increased lo 95%
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  58
+         M. Tierney
+August 17, 2022
+Page 20
+
+Compliance                           Robust Practices                Robust Practices
+  Contl'Ol                             In 2015-2016            & Enhancements Todav
+                                      STRFIN-PM-05:
+                                      Quality assurance of        STRFIN-PM-09: coding
+                                      outsourced coding           accuracy threshold
+                                      vendor                      increased to 94%, which is
+                                      S T R F I N-P M-0 9 :       now used when identifying
+                                      Quality assurance           the impact of coding errors
+                                      review of in-house          on the risk score as critical
+                                      coding                      or non-critical
+                                      STRFIN-PM-22:               STRFIN-PM-22: updated
+                                       Risk Adjustment            to include procedure to
+                                       Data Validation-           reconcile CMS responses to
+                                       National Sample and        CMS RADV audit reports
+                                      Contract Level              and procedures for medical
+                                      A udits                     record exceptions (e.g.,
+                                                                  hardships) and when
+                                  MCS followed the                medical records are not
+                                  following operational           available.
+                                  guidelines:                 Between June 2021 and Jul y
+                                                              2021, MCS instituted a new
+                                        Delete Indicator      operational guideline to
+                                       Overpayment            fonnalize year-round data
+                                        process               checking and validation
+                                        Data Collection       activities, which MCS utilizes
+                                        Audit Program         to pe1fonn efficiently targeted
+                                                              audits of HCCs. In particular,
+                                  The RADY targets were       MCS identifies HCCs with
+                                  based on criteria such as:  unsubstantiated documentation
+                                  one instance HCC            that will need to be deleted
+                                  reporting and target high   from the CMS EDS and RAPS
+                                  risk HCCs (e.g. , HCCs      databases. The high-risk HCC
+                                  with 0.8 and greater risk   targeted list is then periodically
+                                  coefficient, inpatient      reviewed.
+                                  HCCs reported in
+                                  outpatie nt setting,        Between August 2021 and
+                                  potential high risk coding  September 2021, MCS
+                                  error HCCs, and HCCs        reviewed the medical record
+                                  for artific ial openiJ1g)   documentation audit based on
+                                  based on previous           the Accreditation Association
+                                  RADY and quality            for Ambulatory Health Care
+                                  findings.                   guidelines. 111ese audits are
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  59
+         M. Tierney
+August 17, 2022
+Page 21
+
+Compliance                        Robust Practices         Robust Practices
+  Contl'Ol                          In 2015-2016     & Enhancements Today
+                                                    executed by an MCS Clinical
+                                                    Review Specialist, who is a
+                                                    Registered Nurse, at primary
+                                                    care physician offices, in order
+                                                    to identify pattems of
+                                                    noncompliance and provide
+                                                    one-on-one education to
+                                                    providers presenting
+                                                    noncompliance issues. In
+                                                    particular, the Clinical Review
+                                                    Specialist takes a sample of
+                                                    existing and suspect HCCs and
+                                                    ve1ifies them using medical
+                                                    record documentation. 171e
+                                                    Clinical Review Specialist then
+                                                    identifies and discusses any
+                                                    issues ofnoncompliance with
+                                                    the provider and refers any
+                                                    incorrect diagnoses to the
+                                                    RADV Focused Unit for
+                                                    deletion.
+
+                                                    MCS is conducting a review of
+                                                    current payment rules in order
+                                                    to continue to ensure prevention
+                                                    and/or rejection ofpotential
+                                                    billing or coding errors at the
+                                                    pre-payment level, and to
+                                                    request additional supportive
+                                                    documentation from providers,
+                                                    where necessary.
+
+                                                    MCS is reviewing the deletions
+                                                    operational guidelines in order
+                                                    to expand the scope of deletions
+                                                    for claims identified with
+                                                    incorrect ICD-10 billing codes
+                                                    that were submilted to CMS.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  60
+          M. Tierney
+August 17, 2022
+Page 22
+
+Compliance                           Robust Practices               Robust Practices
+   Contl'Ol                            In 2015-2016           & Enhancements Today
+
+Interventions                     The Provider Network       MCS monitors specialties with
+                                  Education Unit provided    high risk of coding inaccuracies
+                                  education to physicians    to carry out targeted audits, and
+                                  using different            has expanded its high risk HCC
+                                  approaches, such as        tar_get list.
+                                  distributing educational
+                                  material to providers and  Between June 2021 and the
+                                  internal coding staff      present, MCS expanded
+                                  through emails, letters,   educat ional interventions
+                                  in-person meetings, and    concerning RADY
+                                  trainings focused on Risk  requirements, in order to
+                                  Adjustment Models 101      suppo11 providers with clinical
+                                  and 102; providing e-      documentation, validation, and
+                                  learning training for      coding opportunities. Prior to
+                                  providers and medical      this enhancement, MCS
+                                  office staffabout coding   perforn1 ed audits to val idate
+                                  guidelines, clinical       HCCs, the results of which
+                                  documentation rules, and   were discussed with providers,
+                                  HCC validation;            and educational material and
+                                  providing educational      trainings were distributed to
+                                  info1111ation to address   prevent HCC coding errors. As
+                                  specific HCCs, such as     a pru1 ofthis project, MCS
+                                  CKD, major depression,     developed a RADY physician
+                                  malnutrition, neoplasm.    profiling in order to identify the
+                                  MCS also conducted         education intensity level. l11e
+                                  Risk Adjustment            interventions are offered by the
+                                  workshops with different   Physician Services Education
+                                  medical groups to          Unit and the trainings are
+                                  promote best practices of  provided at the individual
+                                  coding and                 provider level, as well as, the
+                                  documentation.             IPA and general provider
+                                                             network le vels. 11,e trainings
+                                  The Pre-Audit Unit also    concern RADY audits and
+                                  discussed internal HCC     compliance medical
+                                                             documentation and coding
+                                                             practices. MCS intends for
+                                                             these interventions to in1prove
+                                                             the documentation and coding
+                                                             ofthe diagnoses reported to
+                                                             CMS.
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  61
+          M. Tierney
+August 17, 2022
+Page 23
+
+Compliance                          Robust Practices              Robust Practices
+   Control                             In 2015-2016         & Enhancements Today
+
+Operational                       audits with selected     MCS has instituted new
+Efficiency                        providers and submitted  methods of facilitating
+                                  deletions to CMS.        education, including virtual
+                                                           meetings, online education,
+                                  MCS documented coding    medical group round tables and
+                                  audits in Excel and      inclusion ofrisk adjustment
+                                  manually reported and    topics in clinical symposiums.
+                                  analyzed all its         MCS now uses an in-house
+                                  procedures.              electronic tool, which has
+                                                           enhanced its data entry and
+                                                           reporting capabilities during the
+                                                           audit process and continues to
+                                                           assess additional enhancements,
+                                                           including automatic hand-offs.
+
+IV. CONCLUSION
+
+                   For the reasons described in this letter, MCS respectfully requests that
+OIG update the OIG Draft Report and withdraw its recommendations that MCS (1)
+refund an extrapolated amount of $6,385,666 of estimated net oveipayments, (2)
+conduct additional audits beyond OIG's sample and make repayments based on those
+audits, and (3) examine existing compliance procedures to identify areas of
+improvement.
+
+cc: Alexandra M. Gorman
+         James P. O'Drobinak
+         Maite Morales Martinez
+         Dr. Ines Hernandez Roses
+
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That MCS Advantage, Inc. (H5577)
+
+Submitted to CMS (A-02-20-01008)                                                                  62
+

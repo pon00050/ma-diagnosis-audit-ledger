@@ -1,0 +1,2163 @@
+Department of Health and Human Services
+OFFICE OF
+INSPECTOR GENERAL
+MEDICARE ADVANTAGE COMPLIANCE
+AUDIT OF SPECIFIC DIAGNOSIS CODES
+THAT HUMANACHOICE (CONTRACT
+H6609) SUBMITTED TO CMS
+Amy J. Frontz
+Deputy Inspector General
+for Audit Services
+April 2023
+A-05-19-00013
+Inquiries about this report may be addressed to the Office of Public Affairs at
+Public.Affairs@oig.hhs.gov.
+Office of Inspector General
+https://oig.hhs.gov
+The mission of the Office of Inspector General (OIG), as mandated by Public Law 95-452, as amended, is
+to protect the integrity of the Department of Health and Human Services (HHS) programs, as well as the
+health and welfare of beneficiaries served by those programs. This statutory mission is carried out
+through a nationwide network of audits, investigations, and inspections conducted by the following
+operating components:
+Office of Audit Services
+The Office of Audit Services (OAS) provides auditing services for HHS, either by conducting audits with
+its own audit resources or by overseeing audit work done by others. Audits examine the performance of
+HHS programs and/or its grantees and contractors in carrying out their respective responsibilities and are
+intended to provide independent assessments of HHS programs and operations. These audits help reduce
+waste, abuse, and mismanagement and promote economy and efficiency throughout HHS.
+Office of Evaluation and Inspections
+The Office of Evaluation and Inspections (OEI) conducts national evaluations to provide HHS, Congress,
+and the public with timely, useful, and reliable information on significant issues. These evaluations focus
+on preventing fraud, waste, or abuse and promoting economy, efficiency, and effectiveness of
+departmental programs. To promote impact, OEI reports also present practical recommendations for
+improving program operations.
+Office of Investigations
+The Office of Investigations (OI) conducts criminal, civil, and administrative investigations of fraud and
+misconduct related to HHS programs, operations, and beneficiaries. With investigators working in all 50
+States and the District of Columbia, OI utilizes its resources by actively coordinating with the Department
+of Justice and other Federal, State, and local law enforcement authorities. The investigative efforts of OI
+often lead to criminal convictions, administrative sanctions, and/or civil monetary penalties.
+Office of Counsel to the Inspector General
+The Office of Counsel to the Inspector General (OCIG) provides general legal services to OIG, rendering
+advice and opinions on HHS programs and operations and providing all legal support for OIG’s internal
+operations. OCIG represents OIG in all civil and administrative fraud and abuse cases involving HHS
+programs, including False Claims Act, program exclusion, and civil monetary penalty cases. In
+connection with these cases, OCIG also negotiates and monitors corporate integrity agreements. OCIG
+renders advisory opinions, issues compliance program guidance, publishes fraud alerts, and provides
+other guidance to the health care industry concerning the anti-kickback statute and other OIG enforcement
+authorities.
+Notices
+THIS REPORT IS AVAILABLE TO THE PUBLIC
+at https://oig.hhs.gov
+Section 8M of the Inspector General Act, 5 U.S.C. App., requires
+that OIG post its publicly available reports on the OIG website.
+OFFICE OF AUDIT SERVICES FINDINGS AND OPINIONS
+The designation of financial or management practices as
+questionable, a recommendation for the disallowance of costs
+incurred or claimed, and any other conclusions and
+recommendations in this report represent the findings and
+opinions of OAS. Authorized officials of the HHS operating
+divisions will make final determination on these matters.
+Report in Brief
+Date: April 2023
+Report No. A-05-19-00013
+Why OIG Did This Audit
+Under the Medicare Advantage (MA)
+program, the Centers for Medicare
+& Medicaid Services (CMS) makes
+monthly payments to MA organizations
+according to a system of risk
+adjustment that depends on the health
+status of each enrollee. Accordingly,
+MA organizations are paid more for
+providing benefits to enrollees with
+diagnoses associated with more
+intensive use of health care resources
+than to healthier enrollees who would
+require fewer health care resources.
+To determine the health status of
+enrollees, CMS relies on MA
+organizations to collect diagnosis codes
+from their providers and submit these
+codes to CMS. Some diagnosis codes
+are at higher risk for being miscoded,
+which may result in overpayments
+from CMS.
+For this audit, we reviewed one MA
+organization, HumanaChoice
+(administered by Humana, Inc.), and
+focused on seven groups of high-risk
+diagnosis codes. Our objective was to
+determine whether selected diagnosis
+codes that HumanaChoice submitted
+to CMS for use in CMS’s risk
+adjustment program complied with
+Federal requirements.
+How OIG Did This Audit
+We sampled 210 unique enrollee-years
+with the high-risk diagnosis codes for
+which HumanaChoice received higher
+payments for 2015 and 2016. We
+limited our review to the portions of
+the payments that were associated
+with these high-risk diagnosis codes,
+which totaled $694,939.
+The full report can be found at https://oig.hhs.gov/oas/reports/region5/51900013.asp.
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That HumanaChoice (Contract
+H6609) Submitted to CMS
+What OIG Found
+With respect to the seven high-risk groups covered by our audit, most of the
+selected diagnosis codes that HumanaChoice submitted to CMS for use in
+CMS’s risk adjustment program did not comply with Federal requirements. For
+157 of the 210 sampled enrollee-years, the diagnosis codes that HumanaChoice
+submitted to CMS were not supported in the medical records and resulted in
+$480,295 of net overpayments for the 210 enrollee-years. These errors
+occurred because the policies and procedures that HumanaChoice had to
+prevent, detect, and correct noncompliance with CMS’s program requirements,
+as mandated by Federal regulations, could be improved. On the basis of our
+sample results, we estimated that HumanaChoice received at least $27.3
+million of net overpayments for 2015 and 2016.
+What OIG Recommends and HumanaChoice Comments
+We recommend that HumanaChoice: (1) refund to the Federal Government the
+$480,295 of net overpayments; (2) identify, for the high-risk diagnoses included
+in this report, similar instances of noncompliance that occurred before or after
+our audit period and refund any resulting overpayments to the Federal
+Government; and (3) examine its existing compliance procedures to identify
+areas where improvements can be made to ensure that diagnosis codes that are
+at high risk for being miscoded comply with Federal requirements and take the
+necessary steps to enhance those procedures.
+HumanaChoice disagreed with our findings and recommendations and provided
+additional information for certain sampled enrollee-years. HumanaChoice
+disagreed with our audit methodology and how we estimated overpayments.
+HumanaChoice also stated that our recommendation to identify similar
+instances of noncompliance does not align with CMS’s requirements and that its
+compliance program satisfies all legal and regulatory requirements.
+After reviewing HumanaChoice’s comments and the additional information that
+it provided, we revised the number of enrollee-years in error. After we had
+issued our draft report, CMS updated regulations for audits in its risk adjustment
+program to specify that extrapolated overpayments could only be recouped
+beginning with payment year 2018. Because our audit period covered payment
+years 2015 and 2016, we changed our first recommendation to specify a refund
+of only the net overpayments for the sampled enrollee-years. We made no
+changes to our second and third recommendations.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013)
+TABLE OF CONTENTS
+INTRODUCTION............................................................................................................................... 1
+Why We Did This Audit....................................................................................................... 1
+Objective............................................................................................................................. 1
+Background ......................................................................................................................... 2
+Medicare Advantage Program................................................................................ 2
+Risk Adjustment Program ....................................................................................... 2
+High-Risk Groups of Diagnoses............................................................................... 4
+HumanaChoice........................................................................................................ 6
+How We Conducted This Audit........................................................................................... 6
+FINDINGS......................................................................................................................................... 7
+Federal Requirements......................................................................................................... 8
+Most of the Selected High-Risk Diagnosis Codes That HumanaChoice Submitted to CMS
+Did Not Comply With Federal Requirements................................................................... 9
+Incorrectly Submitted Diagnosis Codes for Acute Stroke....................................... 9
+Incorrectly Submitted Diagnosis Codes for Acute Heart Attack........................... 10
+Incorrectly Submitted Diagnosis Codes for Acute Stroke and
+Acute Heart Attack Combination....................................................................... 12
+Incorrectly Submitted Diagnosis Codes for Embolism.......................................... 14
+Incorrectly Submitted Diagnosis Codes for Vascular Claudication....................... 15
+Incorrectly Submitted Diagnosis Codes for Major Depressive Disorder .............. 15
+Potentially Miskeyed Diagnosis Codes ................................................................. 16
+Summary of Net Overpayments for Incorrectly Submitted Diagnosis Codes ...... 17
+The Policies and Procedures That HumanaChoice Had To Prevent, Detect, and Correct
+Noncompliance With Federal Requirements Could Be Improved................................. 17
+HumanaChoice Received Net Overpayments................................................................... 17
+RECOMMENDATIONS ................................................................................................................... 18
+HUMANACHOICE COMMENTS AND OFFICE OF INSPECTOR GENERAL RESPONSE ...................... 18
+HumanaChoice Did Not Agree With OIG’s Recommendation That HumanaChoice
+Refund Estimated Overpayments.................................................................................. 19
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013)
+HumanaChoice Did Not Agree With OIG's Findings for 9 Sampled
+Enrollee-Years ..................................................................................................... 19
+HumanaChoice Did Not Agree With How OIG Incorporated Underpayments Into
+Its Estimates . ...................................................................................................... 21
+HumanaChoice Stated That OIG’s Extrapolation Methodology Did Not Apply
+Certain CMS Requirements................................................................................. 23
+HumanaChoice Noted That Similar OIG Audits Used Different
+Overpayment Calculations.................................................................................. 25
+HumanaChoice Noted That OIG Did Not Follow CMS’s Established Risk
+Adjustment Data Validation Methodology......................................................... 26
+HumanaChoice Did Not Agree With OIG’s Use of the 90-Percent Confidence
+Interval in Estimating Overpayments. ................................................................ 28
+HumanaChoice Stated That OIG’s Recommended Recovery is Duplicative of
+Recoveries Identified by HumanaChoice’s Self-Audits....................................... 29
+HumanaChoice Did Not Agree With OIG’s Recommendation To Perform Additional
+Reviews Before and After the Audit Period.................................................................... 30
+HumanaChoice Did Not Agree With OIG’s Recommendation That HumanaChoice
+Enhance Its Existing Policies and Procedures ................................................................. 32
+APPENDICES
+A: Audit Scope and Methodology..................................................................................... 34
+B: Related Office of Inspector General Reports................................................................ 38
+C: Statistical Sampling Methodology................................................................................ 39
+D: Sample Results and Estimates...................................................................................... 42
+E: Federal Regulations Regarding Compliance Programs That
+Medicare Advantage Organizations Must Follow........................................................ 44
+F: Details of Potentially Miskeyed Diagnosis Codes ......................................................... 46
+G: HumanaChoice Comments........................................................................................... 49
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 1
+INTRODUCTION
+WHY WE DID THIS AUDIT
+Under the Medicare Advantage (MA) program, the Centers for Medicare & Medicaid Services
+(CMS) makes monthly payments to MA organizations based in part on the characteristics of the
+enrollees being covered. Using a system of risk adjustment, CMS pays MA organizations the
+anticipated cost of providing Medicare benefits to a given enrollee, depending on such risk
+factors as the age, gender, and health status of that individual. Accordingly, MA organizations
+are paid more for providing benefits to enrollees with diagnoses associated with more intensive
+use of health care resources relative to healthier enrollees, who would be expected to require
+fewer health care resources. To determine the health status of enrollees, CMS relies on MA
+organizations to collect diagnosis codes from their providers and submit these codes to CMS.1
+We are auditing MA organizations because some diagnoses are at higher risk for being
+miscoded, which may result in overpayments from CMS.
+This audit is part of a series of audits in which we are reviewing the accuracy of diagnosis codes
+that MA organizations submitted to CMS. Using data mining techniques and considering
+discussions with medical professionals, we identified diagnoses that were at higher risk for
+being miscoded and consolidated those diagnoses into specific groups. (For example, we
+consolidated 27 major depressive disorder diagnoses into 1 group.) This audit covered
+HumanaChoice, for contract number H6609, and focused on seven groups of high-risk diagnosis
+codes for payment years 2015 and 2016.2 (See Appendix B for a list of related Office of
+Inspector General reports on MA organizations.)
+OBJECTIVE
+Our objective was to determine whether selected diagnosis codes that HumanaChoice
+submitted to CMS for use in CMS’s risk adjustment program complied with Federal
+requirements.
+1 Providers code diagnoses using the International Classification of Diseases (ICD), Clinical Modification (CM),
+Official Guidelines for Coding and Reporting (ICD Coding Guidelines). The ICD is a coding system that is used by
+physicians and other health care providers to classify and code all diagnoses, symptoms, and procedures. Effective
+October 1, 2015, CMS transitioned from the ninth revision of the ICD coding guidelines (ICD-9-CM) to the tenth
+revision (ICD-10-CM). Each revision includes different diagnosis code sets.
+2 HumanaChoice is a Medicare Advantage plan administered by Humana, Inc. All subsequent references to
+“HumanaChoice” in this report refer solely to contract number H6609. We are addressing our recommendations
+to Humana, Inc.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 2
+BACKGROUND
+Medicare Advantage Program
+The MA program offers beneficiaries managed care options by allowing them to enroll in
+private health care plans rather than having their care covered through Medicare’s traditional
+fee-for-service program.3 Beneficiaries who enroll in these plans are known as enrollees. To
+provide benefits to enrollees, CMS contracts with MA organizations, which in turn contract with
+providers (including hospitals) and physicians.
+Under the MA program, CMS makes advance payments each month to MA organizations for
+the expected costs of providing health care coverage to enrollees. These payments are not
+adjusted to reflect the actual costs that the organizations incurred for providing benefits and
+services. Thus, MA organizations will either realize profits if their actual costs of providing
+coverage are less than the CMS payments or incur losses if their costs exceed the CMS
+payments.
+For 2020, CMS paid MA organizations $317.1 billion, which represented 34 percent of all
+Medicare payments for that year.
+Risk Adjustment Program
+Federal requirements mandate that payments to MA organizations be based on the anticipated
+cost of providing Medicare benefits to a given enrollee and, in doing so, also account for
+variations in the demographic characteristics and health status of each enrollee.4
+CMS uses two principal components to calculate the risk-adjusted payment that it will make to
+an MA organization for an enrollee: (1) a base rate that CMS sets using bid amounts received
+from the MA organization and (2) the risk score for that enrollee. These are described as
+follows:
+• Base rate: Before the start of each year, each MA organization submits bids to CMS that
+reflect the MA organization’s estimate of the monthly revenue required to cover an
+enrollee with an average risk profile.5 CMS compares each bid to a specific benchmark
+3 The Balanced Budget Act of 1997, P.L. No. 105-33, as modified by section 201 of the Medicare Prescription Drug,
+Improvement, and Modernization Act, P.L. No. 108-173, established the MA program.
+4 The Social Security Act (the Act) §§ 1853(a)(1)(C) and (a)(3); 42 CFR § 422.308(c).
+5 The Act § 1854(a)(6); 42 CFR § 422.254 et seq.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 3
+amount for each geographic area to determine the base rate that an MA organization is
+paid for each of its enrollees.6
+• Risk score: A risk score is a relative measure that reflects the additional or reduced costs
+that each enrollee is expected to incur compared with the costs incurred by enrollees on
+average. CMS calculates risk scores based on an enrollee’s health status (discussed
+below) and demographic characteristics (such as the enrollee’s age and gender). This
+process results in an individualized risk score for each enrollee, which CMS calculates
+annually.
+To determine an enrollee’s health status for purposes of calculating the risk score, CMS uses
+diagnoses that the enrollee receives from acceptable data sources, including certain physicians
+and hospitals. MA organizations collect the diagnosis codes from providers based on
+information documented in the medical records and submit these codes to CMS. CMS then
+maps certain diagnosis codes, on the basis of similar clinical characteristics and severity and
+cost implications, into Hierarchical Condition Categories (HCCs).7 Each HCC has a factor (which
+is a numerical value) assigned to it for use in each enrollee’s risk score.
+As a part of the risk adjustment program, CMS consolidates certain HCCs into related-disease
+groups. Within each of these groups, CMS assigns an HCC for only the most severe
+manifestation of a disease in a related-disease group. Thus, if MA organizations submit
+diagnosis codes for an enrollee that map to more than one of the HCCs in a related-disease
+group, only the most severe HCC will be used in determining the enrollee’s risk score.
+For enrollees who have certain combinations of HCCs (in either the Version 12 model or the
+Version 22 model), CMS assigns a separate factor that further increases the risk score. CMS
+refers to these combinations as disease interactions. For example, if MA organizations submit
+diagnosis codes (in the Version 12 model) for an enrollee that map to the HCCs for acute stroke,
+acute myocardial infarction, and chronic obstructive pulmonary disease (COPD), CMS assigns a
+separate factor for this disease interaction. By doing so, CMS increases the enrollee’s risk score
+for each of the three HCC factors and by an additional factor for the disease interaction.
+The risk adjustment program is prospective. Specifically, CMS uses the diagnosis codes that the
+enrollee received for 1 calendar year (known as the service year) to determine HCCs and
+calculate risk scores for the following calendar year (known as the payment year). Thus, an
+enrollee’s risk score does not change for the year in which a diagnosis is made. Instead, the risk
+6 CMS’s bid-benchmark comparison also determines whether the MA organization must offer supplemental
+benefits or must charge a basic beneficiary premium for the benefits.
+7 CMS transitioned from one HCC model to another during our audit period. As part of this transition, for 2015,
+CMS calculated risk scores based on both models. CMS refers to these models as the Version 12 model and the
+Version 22 model, each of which has unique HCCs. CMS blended the two separate risk scores into a single risk
+score that it used to calculate a risk-adjusted payment. Accordingly, for 2015, an enrollee’s blended risk score is
+based on the HCCs from both models. For 2016, CMS calculated risk scores based on the Version 22 model.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 4
+score changes for the entirety of the year after the diagnosis has been made. Further, the risk
+score calculation is an additive process: As HCC factors (and, when applicable, disease
+interaction factors) accumulate, an enrollee’s risk score increases, and the monthly risk-
+adjusted payment to the MA organization also increases. In this way, the risk adjustment
+program compensates MA organizations for the additional risk of providing coverage to
+enrollees expected to require more health care resources.
+CMS multiplies the risk scores by the base rates to calculate the total Medicare monthly
+payment that an MA organization receives for each enrollee before applying the budget
+sequestration reduction.8 Thus, if the factors used to determine an enrollee’s risk score are
+incorrect, CMS will make an improper payment to an MA organization. Specifically, if medical
+records do not support the diagnosis codes that an MA organization submitted to CMS, the
+HCCs are unvalidated, which causes overstated enrollee risk scores and overpayments from
+CMS.9 Conversely, if medical records support diagnosis codes that an MA organization did not
+submit to CMS, validated HCCs may not have been included in enrollees’ risk scores, which may
+cause those risk scores to be understated and may result in underpayments.
+High-Risk Groups of Diagnoses
+Using data mining techniques and discussions with medical professionals, we identified
+diagnoses that were at higher risk for being miscoded and consolidated those diagnoses into
+specific groups. For this audit, we focused on seven high-risk groups:10
+• Acute stroke: An enrollee received one acute stroke diagnosis (that mapped to the HCCs
+for Ischemic or Unspecified Stroke) on one physician claim during the service year but
+did not have that diagnosis on a corresponding inpatient or outpatient hospital claim. In
+these instances, a diagnosis of history of stroke (which does not map to an HCC)
+typically should have been used.
+• Acute heart attack: An enrollee received one diagnosis that mapped to either the HCC
+for Acute Myocardial Infarction or to the HCC for Unstable Angina and Other Acute
+Ischemic Heart Disease (Acute Heart Attack HCCs) on only one physician or outpatient
+claim during the service year but did not have that diagnosis on a corresponding
+8 Budget sequestration refers to automatic spending cuts that occurred through the withdrawal of funding for
+certain Federal Government programs, including the MA program, as provided in the Budget Control Act of 2011
+(BCA) (P.L. No. 112-25 (8-2-2011)). Under the BCA, the sequestration of mandatory spending began in April 2013.
+9 42 CFR § 422.310(e) requires MA organizations (when undergoing an audit conducted by the Secretary) to submit
+“medical records for the validation of risk adjustment data.” For purposes of this report, we use the terms
+“supported” or “unsupported” to denote whether or not the reviewed diagnoses were evidenced in the medical
+records. If our audit determines that the diagnoses are supported or unsupported, we accordingly use the terms
+“validated” or “unvalidated” with respect to the associated HCC.
+10 Unless otherwise specified, the HCCs described in this report have the same name under both the Version 12
+and Version 22 models.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 5
+inpatient hospital claim (either within 60 days before or 60 days after the physician or
+outpatient claim). In these instances, a diagnosis for a less severe manifestation of a
+disease in the related-disease group typically should have been used.
+• Acute stroke and acute heart attack combination: An enrollee met the conditions of
+both the acute stroke and acute heart attack high-risk groups in the same year.11
+• Embolism: An enrollee received one diagnosis that mapped to either the HCC for
+Vascular Disease or to the HCC for Vascular Disease With Complications (Embolism
+HCCs) during the service year but did not have an anticoagulant medication dispensed
+on his or her behalf. An anticoagulant medication is typically used to treat an embolism.
+In these instances, a diagnosis of history of embolism (an indication that the provider is
+evaluating a prior acute embolism diagnosis, which does not map to an HCC) typically
+should have been used.
+• Vascular claudication: An enrollee received one diagnosis related to vascular
+claudication (that mapped to the HCCs for Vascular Disease) during the service year but
+had not received one of these diagnoses during the 2 preceding years and had
+medication dispensed on his or her behalf that is frequently dispensed for a diagnosis of
+neurogenic claudication.12 In these instances, the diagnosis related to vascular
+claudication may not be supported in the medical records.
+• Major depressive disorder: An enrollee received one major depressive disorder diagnosis
+(that mapped to the HCCs for Major Depressive, Bipolar, and Paranoid Disorders) during
+the service year but did not have an antidepressant medication dispensed on his or her
+behalf. In these instances, the major depressive disorder diagnoses may not be
+supported in the medical records.
+• Potentially miskeyed diagnosis codes: An enrollee received multiple diagnoses for a
+condition but received only one—potentially miskeyed—diagnosis for an unrelated
+condition (that mapped to a possibly unvalidated HCC). For example, ICD-9 diagnosis
+code 250.00 (which maps to the HCC for Diabetes Without Complication) could be
+transposed as diagnosis code 205.00 (which maps to the HCC for Metastatic Cancer and
+11 We combined these enrollees into one group because an individual’s risk scores could have been further
+increased if that enrollee also had a COPD diagnosis (which was not part of our audit). If our audit identified an
+error that invalidated either the Acute Stroke or Acute Heart Attack HCC, then the disease interaction factor would
+also be identified as an error. By combining these enrollees in one group, we eliminated the possibility of including
+the disease interaction factor twice in overpayment calculations (if any).
+12 Vascular claudication and neurogenic claudication are different diagnoses. Vascular claudication is a condition
+that can result in leg pain while walking and is caused by insufficient blood flow. Neurogenic claudication is a
+condition that can also result in leg pain but is caused by damage to the neurological system, namely the spinal
+cord and nerves.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 6
+Acute Leukemia and in this example would be unvalidated). Using an analytical tool that
+we developed, we identified 832 scenarios in which diagnosis codes could have been
+miskeyed because numbers were transposed, or other data-entry errors occurred that
+could have resulted in the assignment of an unvalidated HCC.
+In this report, we refer to the diagnosis codes associated with these groups as “high-risk
+diagnosis codes.”
+HumanaChoice
+HumanaChoice is an MA Preferred Provider Organization based in Wisconsin. As of
+December 31, 2016, HumanaChoice provided coverage under contract number H6609 to
+approximately 665,000 enrollees. For the 2015 and 2016 payment years (audit period),13 CMS
+paid HumanaChoice approximately $14 billion to provide coverage to its enrollees.14
+HOW WE CONDUCTED THIS AUDIT
+Our audit included enrollees on whose behalf providers documented diagnosis codes that
+mapped to one of the seven high-risk groups during the 2014 and 2015 service years, for which
+HumanaChoice received increased risk-adjusted payments for payment years 2015 and 2016,
+respectively. Because enrollees could be classified into more than one high-risk group or could
+have high-risk diagnosis codes documented in more than 1 year, we classified these individuals
+according to the condition and the payment year, which we refer to as “enrollee-years.” We
+identified 18,483 unique enrollee-years and limited our review to the portions of the payments
+that were associated with these high-risk diagnosis codes ($47,928,028). We selected for audit
+a sample of 210 enrollee-years, which comprised: (1) a stratified random sample of 180 (out of
+18,453) enrollee-years for the first 6 high-risk groups and (2) a nonstatistical sample of 30
+enrollee-years for the remaining high-risk group.
+Table 1 on the following page details the number of sampled enrollee-years (of the 210) for
+each of the 7 high-risk groups.
+13 The 2015 and 2016 payment year data were the most recent data available at the start of the audit.
+14 All of the payment amounts that CMS made to HumanaChoice and the overpayment amounts that we identified
+in this report reflect the budget sequestration reduction.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 7
+Table 1: Sampled Enrollee-Years for Each High-Risk Group
+High-Risk Group
+Number of
+Sampled
+Enrollee-Years
+1. Acute stroke 30
+2. Acute heart attack 30
+3. Acute stroke/acute heart attack combination 30
+4. Embolism 30
+5. Vascular claudication 30
+6. Major depressive disorder 30
+Total for Stratified Random Sample 180
+7. Potentially miskeyed diagnosis codes 30
+Total for All High-Risk Groups 210
+HumanaChoice provided medical records as support for the selected diagnosis codes associated
+with 208 of the 210 sampled enrollee-years.15 We used an independent medical review
+contractor to review the medical records to determine whether the HCCs associated with the
+sampled enrollee-years were validated. For the HCCs that were not validated, if the contractor
+identified a diagnosis code that should have been submitted to CMS instead of the selected
+diagnosis code, or we identified another diagnosis code (on CMS’s systems) that mapped to an
+HCC in the related-disease group, we included the financial impact of the resulting HCC (if any)
+in our calculation of overpayments.
+We conducted this performance audit in accordance with generally accepted government
+auditing standards. Those standards require that we plan and perform the audit to obtain
+sufficient, appropriate evidence to provide a reasonable basis for our findings and conclusions
+based on our audit objectives. We believe that the evidence obtained provides a reasonable
+basis for our findings and conclusions based on our audit objectives.
+Appendix A contains the details of our audit scope and methodology, Appendix C contains our
+statistical sampling methodology, Appendix D contains our sample results and estimates, and
+Appendix E contains the Federal regulations regarding MA organizations’ compliance programs.
+FINDINGS
+With respect to the seven high-risk groups covered by our audit, most of the selected diagnosis
+codes that HumanaChoice submitted to CMS for use in CMS’s risk adjustment program did not
+comply with Federal requirements. For 53 of the 210 sampled enrollee-years, the medical
+records validated the reviewed HCCs, or we identified another diagnosis code (on CMS’s
+15 HumanaChoice could not locate medical records for the remaining 2 sampled enrollee-years.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 8
+systems) that mapped to the HCC under review. For the remaining 157 enrollee-years,
+however, either the medical records that HumanaChoice provided did not support the
+diagnosis codes or HumanaChoice could not locate the medical records to support the diagnosis
+codes, and the associated HCCs were therefore not validated. As a result, HumanaChoice
+received $480,295 in net overpayments.
+As demonstrated by the errors we identified, HumanaChoice’s policies and procedures to
+prevent, detect, and correct noncompliance with CMS’s program requirements, as mandated
+by Federal regulations, could be improved. On the basis of our sample results, we estimated
+that HumanaChoice received at least $27,388,180 of net overpayments for 2015 and 2016.16
+FEDERAL REQUIREMENTS
+Payments to MA organizations are adjusted for risk factors, including the health status of each
+enrollee (the Social Security Act § 1853(a)). CMS applies a risk factor based on data obtained
+from the MA organizations (42 CFR § 422.308).
+Federal regulations state that MA organizations must follow CMS’s instructions and submit to
+CMS the data necessary to characterize the context and purposes of each service provided to a
+Medicare enrollee by a provider, supplier, physician, or other practitioner (42 CFR
+§ 422.310(b)). MA organizations must obtain risk adjustment data required by CMS from the
+provider, supplier, physician, or other practitioner that furnished the item or service (42 CFR
+§ 422.310(d)(3)).
+Federal regulations also state that MA organizations are responsible for the accuracy,
+completeness, and truthfulness of the data submitted to CMS for payment purposes and that
+such data must conform to all relevant national standards (42 CFR § 422.504(l) and 42 CFR
+§ 422.310(d)(1)). In addition, MA organizations must contract with CMS and agree to follow
+CMS’s instructions, including the Medicare Managed Care Manual (the Manual) (see 42 CFR
+§ 422.504(a)).
+CMS has provided instructions to MA organizations regarding the submission of data for risk
+scoring purposes (the Manual, chap. 7 (last rev. Sept. 19, 2014)). Specifically, CMS requires all
+submitted diagnosis codes to be documented in the medical record and to be documented as a
+result of a face-to-face encounter (the Manual, ch. 7 § 40). The diagnosis must be coded
+according to the International Classification of Diseases (ICD), Clinical Modification (CM),
+Official Guidelines for Coding and Reporting (ICD Coding Guidelines) (42 CFR § 422.310(d)(1)
+and 45 CFR §§ 162.1002(b)(1) and (c)(2)-(3)). Further, MA organizations must implement
+16 Specifically, we estimated that HumanaChoice received at least $27,388,180 of net overpayments ($27,260,354
+for the statistically sampled groups plus $127,826 for the group of potentially miskeyed diagnosis codes). To be
+conservative, we estimate net overpayments at the lower limit of a two-sided 90-percent confidence interval.
+Lower limits calculated in this manner are designed to be less than the actual overpayment total 95 percent of the
+time.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 9
+procedures to ensure that diagnoses come only from acceptable data sources, which include
+hospital inpatient facilities, hospital outpatient facilities, and physicians (the Manual, ch. 7
+§ 40).
+Federal regulations state that MA organizations must monitor the data that they receive from
+providers and submit to CMS. Federal regulations also state that MA organizations must “adopt
+and implement an effective compliance program, which must include measures that prevent,
+detect, and correct non-compliance with CMS’ program requirements . . . .” Further, MA
+organizations must establish and implement an effective system for routine monitoring and
+identification of compliance risks (42 CFR § 422.503(b)(4)(vi)).
+MOST OF THE SELECTED HIGH-RISK DIAGNOSIS CODES THAT HUMANACHOICE SUBMITTED TO
+CMS DID NOT COMPLY WITH FEDERAL REQUIREMENTS
+Most of the selected high-risk diagnosis codes that HumanaChoice submitted to CMS for use in
+CMS’s risk adjustment program did not comply with Federal requirements. As shown in the
+figure, the medical records for 157 of the 210 sampled enrollee-years did not support the
+diagnosis codes. In these instances, HumanaChoice should not have submitted the diagnosis
+codes to CMS and received the resulting overpayments.
+Figure: Analysis of High-Risk Groups
+Incorrectly Submitted Diagnosis Codes for Acute Stroke
+HumanaChoice incorrectly submitted diagnosis codes for acute stroke for all 30 sampled
+enrollee-years. Specifically:
+30 29 30
+25
+6
+10
+27
+0 1 0
+5
+24
+20
+3
+0
+5
+10
+15
+20
+25
+30
+35
+Acute Stroke Acute Heart
+Attack
+Acute Stroke and
+Heart Attack
+Combination
+Embolism Vascular
+Claudication
+Major Depressive
+Disorder
+Potentially Mis-
+keyed Diagnosis
+Codes
+Not Supported
+Supported
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 10
+• For 16 enrollee-years, the medical records indicated in each case that the individual had
+previously had a stroke, but the records did not justify an acute stroke diagnosis at the
+time of the physician’s service.
+For example, for 1 enrollee-year, the independent medical review contractor stated that
+“. . . there is no evidence of an acute stroke or any related condition that would result in
+an assignment of the [reviewed] HCC or a related HCC. There is mention of a history of
+a stroke [diagnosis] but no description of residuals or sequelae that should be coded.”17
+• For 13 enrollee-years, the medical records in each case did not support an acute stroke
+diagnosis.
+For example, for 1 enrollee-year, the independent medical review contractor stated that
+“. . . there is no evidence of an acute stroke or any related condition that would result in
+an assignment of the [reviewed] HCC or a related HCC [for Ischemic or Unspecified
+Stroke].”
+• For 1 enrollee-year, HumanaChoice submitted an acute stroke diagnosis code (which
+was not supported in the medical records) instead of a diagnosis code for hemiparesis
+(which was supported in the medical records).18 This error caused an underpayment.
+For this enrollee-year, the independent medical review contractor did not find support
+for an acute stroke but noted that “. . . [the] HCC [for Hemiplegia/Hemiparesis] is
+substantiated based on the assessment of hemiparesis from an old stroke [diagnosis].”
+As a result of these errors, the HCCs for Ischemic or Unspecified Stroke were not validated, and
+HumanaChoice received $70,174 of net overpayments for these 30 sampled enrollee-years.
+Incorrectly Submitted Diagnosis Codes for Acute Heart Attack
+HumanaChoice incorrectly submitted diagnosis codes for acute heart attack for 29 of 30
+sampled enrollee-years. Specifically:
+• For 17 enrollee-years, the medical records in each case did not support either an acute
+myocardial infarction diagnosis or a diagnosis of a less severe manifestation of the
+related-disease group.
+17 Residuals or sequelae are lasting effects after the acute phase of an illness or injury has ended.
+18 Hemiparesis is a mild or partial weakness or loss of strength on one side of the body primarily caused by stroke
+but can also be caused by injuries or diseases that impact the brain and spinal cord.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 11
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in assignment of [a
+diagnosis] code that translates to the assignment of HCC [Unstable Angina and Other
+Acute Ischemic Heart Disease]. There is documentation of chest pain [diagnosis code]
+which does not result in an HCC.”
+• For 12 enrollee-years, the medical records in each case did not support an acute
+myocardial infarction diagnosis. However, we identified support for another diagnosis
+that should have been included in the enrollee-years’ risk scores. In some instances, the
+diagnosis mapped to a less severe manifestation of the related-disease group as
+detailed below:
+o For 6 enrollee-years, which occurred in payment year 2015, the old myocardial
+infarction diagnosis mapped to an HCC for a less severe manifestation of the
+related-disease group.19 Accordingly, HumanaChoice should not have received an
+increased payment for the acute myocardial infarction diagnosis but should have
+received a lesser increased payment for the old myocardial infarction diagnosis.
+For example, for 1 enrollee-year, the independent medical review contractor
+noted that “. . . there is no documentation of any condition that will result in
+assignment of [a diagnosis] code that translates to the assignment of HCC
+[Unstable Angina and Other Acute Ischemic Heart Disease]. There is
+documentation of a history of myocardial infarction [diagnosis] which results in
+HCC [Old Myocardial Infarction] which should have been assigned instead of the
+submitted HCC.”
+o For 4 enrollee-years, which occurred in either payment year 2015 or 2016, we
+identified support for the diagnosis of other and unspecified angina pectoris,
+which mapped to an HCC for a less severe manifestation of the related-disease
+group.20 Accordingly, HumanaChoice should not have received an increased
+payment for the acute myocardial infarction diagnosis but should have received a
+lesser increased payment for the less severe diagnoses.
+For example, for 1 enrollee-year (payment year 2016), the independent medical
+review contractor noted that “. . . there is no documentation of any condition
+that will result in assignment of [a diagnosis] code that translates to the
+assignment of HCC [Unstable Angina and Other Acute Ischemic Heart Disease].
+19 An “old myocardial infarction” is a distinct diagnosis that represents a myocardial infarction that occurred more
+than 4 weeks previously and has no current symptoms directly associated with that myocardial infarction and
+requires no current care.
+20 Angina pectoris is a disease marked by brief sudden attacks of chest pain or discomfort caused by deficient
+oxygenation of the heart muscles, usually due to impaired blood flow to the heart.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 12
+There is documentation of . . . atherosclerosis of autologous vein coronary artery
+bypass graft(s) with other forms of angina pectoris [diagnosis code] that results in
+HCC [Angina Pectoris] which should have been assigned instead of the submitted
+HCC.”21
+o For 2 enrollee-years, which occurred in payment year 2015, we identified support
+for both the diagnosis of an old myocardial infarction and the diagnosis of other
+and unspecified angina pectoris, which mapped to an HCC for a less severe
+manifestation of the related-disease group. Accordingly, HumanaChoice should
+not have received an increased payment for the acute myocardial infarction
+diagnosis but should have received a lesser increased payment for the less severe
+diagnoses.
+For example, for 1 enrollee-year, the independent medical review contractor
+noted that “. . . there is no documentation of any condition that will result in the
+assignment of HCC [Unstable Angina and Other Acute Ischemic Heart Disease].”
+However, we identified both a diagnosis code for an old myocardial infarction and
+other and unspecified angina pectoris on CMS’s systems that mapped to HCC
+[Angina Pectoris/Old Myocardial Infarction] and HCC [Angina Pectoris] which are
+less severe manifestations of the related-disease group.
+As a result of these errors, the Acute Heart Attack HCCs were not validated, and HumanaChoice
+received $51,251 of overpayments for these 29 sampled enrollee-years.
+Incorrectly Submitted Diagnosis Codes for Acute Stroke and Acute Heart Attack Combination
+For 30 sampled enrollee-years, HumanaChoice had submitted diagnosis codes in which
+physicians had documented conditions for both the acute stroke and acute heart attack high-
+risk groups in the same year (footnote 11). However, we found errors for all 30 of the enrollee-
+years because the medical records in each case did not support either the acute stroke
+diagnosis, the acute myocardial infarction diagnosis, or both.
+Table 2 on the following page details the findings for the 30 enrollee-years for which the
+medical records did not support the submitted diagnosis codes.
+21 A coronary artery bypass graft (CABG) is a surgical procedure used to treat coronary heart disease. It diverts
+blood around narrowed or clogged parts of the major arteries to improve blood flow and oxygen supply to the
+heart.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 13
+Table 2: Acute Stroke and Acute Heart Attack Combination Findings
+Count of
+Enrollee-
+Years
+Acute Stroke HCC Acute Heart Attack HCC
+Medical
+Record
+Validated
+HCC
+Support for Different
+HCC Found
+Medical
+Record
+Validated
+HCC
+Support for Different
+HCC Found
+18 No No No No
+4* No No No
+Yes – Old Myocardial
+Infarction
+2** No No No Yes – Angina Pectoris
+1** No No No
+Yes – Angina
+Pectoris/Old
+Myocardial Infarction
+(Version 12)/Angina
+Pectoris (Version 22)
+1*** No
+Yes - Cerebral Palsy and
+Other Paralytic
+Syndromes (Version
+12)/Monoplegia, Other
+Paralytic Syndromes
+(Version 22) No
+Yes – Old Myocardial
+Infarction
+1**** No
+Yes -
+Hemiplegia/Hemiparesis No No
+2 Yes Not Applicable No No
+1 No No Yes Not Applicable
+* For these 4 enrollee-years, which occurred in payment year 2015, the old myocardial infarction
+diagnosis mapped to an HCC for a less severe manifestation of the related-disease group (footnote
+19). Accordingly, HumanaChoice should not have received an increased payment for the acute
+myocardial infarction diagnosis but should have received a lesser increased payment for the old
+myocardial infarction diagnosis.
+** For these 3 enrollee-years, which occurred in either payment year 2015 or 2016, we identified
+support for the diagnosis of other and unspecified angina pectoris, which mapped to an HCC for a
+less severe manifestation of the related-disease group (footnote 20). Accordingly, HumanaChoice
+should not have received an increased payment for the acute myocardial infarction diagnosis but
+should have received a lesser increased payment for the less severe diagnoses.
+*** For this enrollee-year, HumanaChoice submitted an acute stroke diagnosis code (which was
+not supported in the medical records) instead of a diagnosis code for history of stroke with
+weakness of bilateral lower extremities (which was supported in the medical records). Accordingly,
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 14
+HumanaChoice should not have received an increased payment for the Ischemic or Unspecified
+Stroke HCCs but should have received increased payments for the HCCs identified in Table 2. In
+addition, the old myocardial infarction diagnosis, which occurred in payment year 2015, mapped to
+an HCC for a less severe manifestation of the related-disease group (footnote 19). Accordingly,
+HumanaChoice should not have received an increased payment for the acute myocardial infarction
+diagnosis but should have received a lesser increased payment for the old myocardial infarction
+diagnosis.
+**** For this enrollee-year, HumanaChoice submitted an acute stroke diagnosis code (which was
+not supported in the medical records) instead of a diagnosis code for hemiparesis resulting in an
+HCC for Hemiplegia/Hemiparesis (which was supported in the medical records) (footnote 18). This
+error caused an underpayment.
+As a result of these errors, the HCCs for either Ischemic or Unspecified Stroke or Acute Heart
+Attack, or both, were not validated, and HumanaChoice received $113,962 of net
+overpayments for these 30 sampled enrollee-years.
+Incorrectly Submitted Diagnosis Codes for Embolism
+HumanaChoice incorrectly submitted diagnosis codes for embolism for 25 of 30 sampled
+enrollee-years. Specifically:
+• For 16 enrollee-years, the medical records in each case did not support an embolism
+diagnosis.
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in the assignment of [an
+Embolism] HCC.”
+• For 8 enrollee-years, the medical records in each case indicated that the individual had
+previously had an embolism, but the records did not justify an embolism diagnosis at
+the time of the physician’s service.
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in assignment of [a
+diagnosis] code that translates to the assignment of [an Embolism] HCC. There is
+documentation of history of deep vein thrombosis[22] [diagnosis] that does not result in
+an HCC. . . .”
+22 Deep vein thrombosis occurs when a blood clot forms in one or more of the deep veins in the body, usually in
+the legs.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 15
+• For 1 enrollee-year, the medical record showed support for a peripheral vascular
+disease diagnosis,23 which mapped to an HCC for a less severe manifestation of the
+related-disease group. Accordingly, HumanaChoice should not have received an
+increased payment for vascular disease with complications diagnosis but should have
+received a lesser increased payment for the vascular disease diagnosis.
+As a result of these errors, the Embolism HCCs were not validated, and HumanaChoice received
+$76,777 of overpayments for these 25 sampled enrollee-years.
+Incorrectly Submitted Diagnosis Codes for Vascular Claudication
+HumanaChoice incorrectly submitted diagnosis codes for vascular claudication for 6 of 30
+sampled enrollee-years. Specifically:
+• For 5 enrollee-years, the medical records in each case did not support a vascular
+claudication diagnosis.
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in the assignment of
+[the] HCC [for Vascular Disease].”
+• For the 1 remaining enrollee-year, HumanaChoice could not locate any medical records
+to support the vascular claudication diagnosis; therefore, the HCCs for Vascular Disease
+were not validated.
+As a result of these errors, the HCCs for Vascular Disease were not validated, and
+HumanaChoice received $15,125 of overpayments for these 6 sampled enrollee-years.
+Incorrectly Submitted Diagnosis Codes for Major Depressive Disorder
+HumanaChoice incorrectly submitted diagnosis codes for major depressive disorder for 10 of 30
+sampled enrollee-years. Specifically:
+• For 8 enrollee-years, the medical records in each case did not support a major
+depressive disorder diagnosis.
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in assignment of [the]
+HCC [for Major Depression, Bipolar and Paranoid Disorders]. There is documentation of
+depression [diagnosis] that does not result in an HCC.”
+23 Peripheral vascular disease is a circulatory system disorder that causes blood vessels to become narrow,
+blocked, and spasm.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 16
+• For 1 enrollee-year, the medical record in each case indicated that the individual had
+previously had a major depressive disorder, but the record did not justify a major
+depressive disorder diagnosis at the time of the physician’s service.
+• For the 1 remaining enrollee-year, HumanaChoice could not locate any medical records
+to support the major depressive disorder diagnosis; therefore, the HCCs for Major
+Depression, Bipolar and Paranoid Disorders were not validated.
+As a result of these errors, the HCCs for Major Depressive, Bipolar, and Paranoid Disorders were
+not validated, and HumanaChoice received $25,180 of overpayments for these 10 sampled
+enrollee-years.
+Potentially Miskeyed Diagnosis Codes
+HumanaChoice submitted potentially miskeyed diagnosis codes for 27 of 30 sampled enrollee-
+years. In each of these cases, the beneficiaries associated with these enrollee-years received
+multiple diagnoses for a condition but received only one—potentially miskeyed—diagnosis for
+an unrelated condition.
+• For 19 enrollee-years, the medical records in each case did not support the diagnosis for
+the unrelated condition. Because of these errors, HumanaChoice submitted to CMS
+unsupported diagnosis codes that mapped to unvalidated HCCs.
+For example, for 1 enrollee-year, HumanaChoice submitted four diagnosis codes for
+malignant neoplasm of female breast unspecified site (174.9) and only one diagnosis
+code for unspecified inflammatory polyarthropathy (714.9), which is a type of arthritis
+of multiple joints. The independent medical review contractor noted that “. . . there is
+no documentation of any condition that will result in the assignment of HCC
+[Rheumatoid Arthritis and Inflammatory Connective Tissue Disease].”
+• For 8 enrollee-years, the medical records in each case did not support the diagnosis for
+the unrelated condition. However, we identified support for another diagnosis, which
+mapped to an HCC for a less severe manifestation of the related-disease group.
+Accordingly, for 7 of these enrollee-years, HumanaChoice received an overpayment, in
+that it should not have received an increased payment for the submitted diagnosis but
+should have received a lesser increased payment for the other diagnosis identified. For
+the 1 remaining enrollee-year, there was no payment effect.24
+For example, for 1 enrollee-year, the independent medical review contractor noted that
+“. . . there is no documentation of any condition that will result in assignment of [the]
+24 The HCC risk factor for the less severe manifestation is the same as the HCC risk factor for the unrelated
+condition; therefore, the risk score will not change.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 17
+HCC [for Vascular Disease with Complications]. There is documentation of peripheral
+vascular disease [diagnosis] that results in [the] HCC [for Vascular Disease], which should
+have been assigned instead of the submitted HCC.”
+Appendix F contains the HCCs that were not validated for the 27 enrollee-years (Table 6) and
+the HCCs for the less severe manifestation of the related-disease group that were supported for
+the 8 enrollee-years (Table 7).
+As a result of these errors, the HCCs associated with the potentially miskeyed diagnosis codes
+were not validated, and HumanaChoice received $127,826 of overpayments for these 27
+sampled enrollee-years.
+Summary of Net Overpayments for Incorrectly Submitted Diagnosis Codes
+In summary and with respect to the 7 high-risk groups covered by our audit, HumanaChoice
+received $480,295 in net overpayments for the 157 sampled enrollee-years.
+THE POLICIES AND PROCEDURES THAT HUMANACHOICE HAD TO PREVENT, DETECT, AND
+CORRECT NONCOMPLIANCE WITH FEDERAL REQUIREMENTS COULD BE IMPROVED
+As demonstrated by the errors we identified, the policies and procedures that HumanaChoice
+had to prevent, detect, and correct noncompliance with CMS’s program requirements, as
+mandated by Federal regulations (42 CFR § 422.503(b)(4)(vi)), could be improved.
+HumanaChoice officials stated that HumanaChoice had compliance procedures for determining
+whether the diagnosis codes that it submitted to CMS to calculate risk-adjusted payments were
+correct. According to the officials, these procedures included a provider education program
+that was designed to promote accurate diagnosis codes, which provided instructions to its
+providers on the proper coding of several risk adjustment diagnoses, including those in the
+seven high-risk groups reviewed in our audit. In addition, the officials stated that
+HumanaChoice’s compliance procedures included routine internal medical reviews to compare
+diagnosis codes from a random sample of claims to the diagnoses that were documented on
+the associated medical records. However, these internal medical reviews did not focus on any
+specific high-risk diagnosis codes, including those we identified as being at a higher risk for
+being miscoded. For this reason, HumanaChoice’s compliance procedures to prevent, detect,
+and correct miscoded high-risk diagnoses during our audit period could be improved.
+HUMANACHOICE RECEIVED NET OVERPAYMENTS
+As a result of the errors we identified, the HCCs for these high-risk diagnosis codes were not
+validated. On the basis of our sample results, we estimated that HumanaChoice received at
+least $27,388,180 of net overpayments ($27,260,354 for the statistically sampled high-risk
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 18
+groups plus $127,826 for the high-risk group with the potentially miskeyed diagnosis codes) for
+2015 and 2016. (See Appendix D for sample results and estimates.)
+Due to Federal regulations that limit the use of extrapolation in Risk Adjustment Data Validation
+(RADV) audits for recovery purposes, we are reporting the estimated net overpayment amount
+but are recommending a refund of only the $480,295 in net overpayments that HumanaChoice
+received for the 157 sampled enrollee-years.25
+RECOMMENDATIONS
+We recommend that Humana, Inc.:
+• refund to the Federal Government the $480,295 of net overpayments;
+• identify, for the high-risk diagnoses included in this report, similar instances of
+noncompliance that occurred before or after our audit period and refund any resulting
+overpayments to the Federal Government; and
+• examine its existing compliance procedures to identify areas where improvements can
+be made to ensure that diagnosis codes that are at high risk for being miscoded comply
+with Federal requirements (when submitted to CMS for use in CMS’s risk adjustment
+program) and take the necessary steps to enhance those procedures.
+HUMANACHOICE COMMENTS AND OFFICE OF INSPECTOR GENERAL RESPONSE
+In written comments on our draft report, HumanaChoice disagreed with our findings and
+recommendations. Although HumanaChoice did not specifically disagree with 150 of the 159
+enrollee-years identified in our draft report as not having medical records to support the
+associated diagnosis codes, HumanaChoice disagreed with our findings for the remaining 9
+enrollee-years.26 For each of the 9 enrollee-years, HumanaChoice provided additional
+information regarding why it believed that either the associated HCCs were validated or an HCC
+for a less severe manifestation of the related disease group was validated.
+HumanaChoice also stated that our audit methodology departed from governing statistical and
+actuarial principles, the statutory requirements of the MA program, CMS’s Risk Adjustment
+Data Validation (RADV) processes, and the methodology used in similar OIG audits.
+25 After we had issued our draft report, CMS updated Federal regulations that limit the use of extrapolation in
+RADV audits to payment years 2018 and forward (88 Fed. Reg. 6643, (Feb. 1, 2023)).
+26HumanaChoice identified what it referred to as 12 “appeals” or disagreements with our determinations. These
+12 “appeals” included 1 enrollee-year with 2 HCCs in the acute stroke and acute heart attack combination high-risk
+group, 2 enrollee-years that were not identified as errors in our draft report and therefore did not impact our audit
+results, and 9 enrollee-years for which HumanaChoice believed the HCCs should have been validated.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 19
+Additionally, HumanaChoice did not agree with our overpayment estimation methodology.
+Lastly, HumanaChoice stated that our recommendation to identify similar instances of
+noncompliance does not align with CMS’s requirements and that its compliance program
+satisfies all legal and regulatory requirements.
+After reviewing HumanaChoice’s comments and the additional information it provided, we
+reduced the number of enrollee-years in error from 159 to 157. After we had issued our draft
+report, CMS updated Federal regulations for RADV audits to specify that extrapolated
+overpayments could only be recouped beginning with payment year 2018. Because our audit
+period covered payment years 2015 and 2016, we changed our first recommendation to specify
+a refund of only the net overpayments of $480,295 that HumanaChoice received for the 157
+sampled enrollee-years. We made no changes to our second and third recommendations.
+A summary of HumanaChoice’s comments and our responses follows. HumanaChoice’s
+comments are included as Appendix G.27
+HUMANACHOICE DID NOT AGREE WITH OIG’S RECOMMENDATION THAT HUMANACHOICE
+REFUND ESTIMATED OVERPAYMENTS
+HumanaChoice Did Not Agree With OIG’s Findings for 9 Sampled Enrollee-Years
+HumanaChoice Comments
+HumanaChoice did not agree with our draft report findings for 9 sampled enrollee-years (as
+shown in Table 3 on the following page) and requested that we reconsider our findings and
+modify our estimate of overpayments.
+Table 3: Summary of Enrollee-Years for Which HumanaChoice Disagreed With Our Findings
+High-Risk Group
+Number of
+Sampled Enrollee-
+Years
+(1) Major depressive disorder 2
+(2) Acute stroke 2
+(3) Acute heart attack 3
+(4) Acute stroke and acute heart attack
+combination
+1
+(5) Embolism 1
+Total for All High-Risk Groups 9
+27 We excluded an attachment that contained personally identifiable information. We are separately providing
+HumanaChoice’s comments and attachments in their entirety to CMS.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 20
+For the 9 sampled enrollee-years, HumanaChoice provided additional information (including
+medical records and explanations) supporting its belief that the HCCs for the sampled enrollee-
+years were validated. For 1 of the 9 enrollee-years, HumanaChoice stated that there was
+support for a diagnosis that mapped to an HCC for a less severe manifestation of the related-
+disease group.28
+Office of Inspector General Response
+Our independent medical review contractor reviewed the additional information that
+HumanaChoice referred to in its comments for the 9 enrollee-years and confirmed that the
+HCCs for 6 of the 9 enrollee-years were not validated.
+For example, for 1 enrollee-year from the acute stroke high-risk group, our contractor upheld
+its original decision upon reconsideration and noted:
+Although there is notation of an assessment of a cerebrovascular accident (CVA) prior
+to CT scan, the provider clearly documented the diagnosis as a differential diagnosis.
+The ICD-9-CM Official Guidelines for Coding and Reporting indicates that uncertain
+diagnoses are not to be coded for outpatient services. A differential diagnosis is a
+suspected, but unconfirmed, diagnosis and therefore not to be reported as an
+established condition on outpatient records. The physician documented a final
+impression of Paresthesia [diagnosis] and a Transient Ischemic Attack (TIA) [diagnosis].
+Neither of these diagnoses result in assignment of [the] HCC [for Ischemic or
+Unspecified Stroke].
+For 2 enrollee-years, our contractor reversed its original decision as follows:
+• For 1 enrollee-year, our contractor found support for a diagnosis of major depressive
+affective disorder, single episode, unspecified, reversed its original decision, and
+validated the HCC for Major Depressive Disorder.
+• For 1 enrollee-year, our contractor found support for a diagnosis of other pulmonary
+embolism and infarction, reversed its original decision, and validated the HCC for
+Embolism.
+For the remaining enrollee-year in the acute stroke and acute heart attack combination high-
+risk group, our contractor found support for a diagnosis of cerebral artery occlusion unspecified
+with cerebral infarction, reversed its original decision, and validated the HCC for Acute Stroke.
+However, our contractor also confirmed that the HCC for Acute Heart Attack was not validated.
+28 HumanaChoice provided a medical record, for an enrollee in the Acute Heart Attack high-risk group, it believed
+supported a diagnosis of acute myocardial infarction of other anterior wall episode of care unspecified, which
+translates to the assignment of an HCC for Unstable Angina and Other Acute Ischemic Heart Disease, a less severe
+HCC in the same hierarchy as the audited HCC for Acute Myocardial Infarction.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 21
+Although we adjusted our calculation of net overpayments for the validated HCC, we did not
+reduce the number of errors because this enrollee-year had an unvalidated HCC.
+Our independent medical review contractor confirmed that HumanaChoice’s written comments
+and additional explanations had no impact on the decisions that the contractor made for other
+sampled enrollee-years and stated that there were no “systemic issues identified” in its
+reviews.
+HumanaChoice’s request that we review a diagnosis that mapped to an HCC for a less severe
+manifestation of disease in a related-disease group (footnote 28) was beyond the scope of our
+audit. Specifically, HumanaChoice provided a new medical record for which the associated
+claim, when originally submitted to CMS, did not have a diagnosis code that mapped to the HCC
+under review. Accordingly, it was not possible for the less severe diagnosis to have been
+included on the medical record instead of a diagnosis that mapped to the audited HCC. We did,
+however, review this medical record for the HCC under review and did not identify support for
+any of the diagnoses that map to this HCC.
+As a result, we reduced the number of enrollee-years in error from 159 (as reported in our draft
+report) to 157. We also revised our findings and reduced the associated monetary
+recommendation.
+HumanaChoice Did Not Agree With How OIG Incorporated Underpayments Into Its Estimates
+HumanaChoice Comments
+HumanaChoice stated that our estimate of overpayments significantly devalued
+underpayments and is statistically unsupported. Specifically, HumanaChoice stated that, based
+on its understanding of our audit procedures and methodology, our findings are “systematically
+skewed towards identifying overpayments rather than underpayments, rendering its results
+inherently unreliable.” HumanaChoice stated that “OIG has indeed been clear in the response
+to comments submitted for related audits that such an analysis of potential underpayments is
+beyond the scope of OIG’s review. OIG and the MA industry therefore appear to be at an
+impasse on this critical issue.” In this regard, HumanaChoice made two related points:
+• For OIG’s sampled enrollee-years, HumanaChoice stated that it “was tasked only with
+supplying medical records to substantiate specific HCCs actually submitted to CMS, not
+to collect and submit medical records to substantiate all HCCs that could have been
+submitted to CMS (i.e., potential underpayments)” (emphasis in original).
+• HumanaChoice also stated that “OIG excluded from its sampling frame all non ‘high-risk’
+diagnosis codes associated with payment years 2015 and 2016 for [HumanaChoice]
+enrollees as well as those for which Humana[Choice] did not submit any risk-adjusting
+diagnosis codes.” According to HumanaChoice, this exclusion systematically reduced
+the probability of identifying underpayments.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 22
+Accordingly, HumanaChoice stated that, “[b]ecause OIG’s audit methodology did not conduct a
+systematic or statistically valid search for substantiated but unsubmitted HCCs, OIG’s
+extrapolation methodology is statistically unsupported.” In addition, HumanaChoice noted that
+“OIG should consider such underpayment credits in its overpayment estimates.”
+HumanaChoice also asked that “OIG modify its recommended estimated repayment amount”
+and requested that we justify our approach under applicable government auditing standards.
+Office of Inspector General Response
+As stated above, our recommendation to refund overpayments is no longer based on an
+estimation and is now limited to the net overpayments associated with the sampled enrollee-
+years. However, we believe that our sample results continue to provide a reasonable basis for
+our findings and conclusions.
+We disagree with HumanaChoice’s statements regarding underpayments. In accordance with
+the Inspector General Act of 1978, 5 U.S.C. App., our audits are intended to provide an
+independent assessment of Department of Health and Human Services (HHS) programs and
+operations. We conduct our audits in accordance with generally accepted government auditing
+standards, which require that audits be planned and performed so as to obtain sufficient,
+appropriate evidence to provide a reasonable basis for our findings and conclusions. Our
+objective was to determine whether selected high-risk diagnosis codes that HumanaChoice
+submitted to CMS for use in CMS’s risk adjustment program complied with Federal
+requirements. In this regard, the identification of: (1) all possible diagnosis codes that
+HumanaChoice could have submitted on behalf of the sampled enrollee-years and (2) enrollee-
+years for which HumanaChoice did not submit any risk-adjusting diagnosis codes was beyond
+the scope of our audit.
+HumanaChoice’s description of our overpayment calculations as skewed is not accurate. A valid
+estimate of overpayments does not need to take into consideration all potential HCCs or
+underpayments within the audit period. Our estimate of overpayments addresses only the
+portion of payments related to the reviewed HCCs and does not extend to HCCs that were
+beyond the scope of our audit. In accordance with our objective and as detailed in Appendices
+C and D, we properly executed a statistically valid sampling methodology in that we defined our
+sampling frame (enrollee-years with a high-risk diagnosis) and sample unit, randomly selected
+our sample, applied relevant criteria to evaluate the sample, and used statistical sampling
+software to apply the correct formulas to estimate the overpayments in the sampling frame
+made to HumanaChoice.
+Additionally, we asked our independent medical review contractor to review all medical records
+that HumanaChoice submitted to determine whether the documentation supported any
+diagnosis codes that mapped to the reviewed HCCs. In this regard, we considered instances in
+which our contractor found a diagnosis or HCC that should have been used instead of the
+diagnosis or HCC that HumanaChoice submitted to CMS. If our contractor identified a diagnosis
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 23
+code that HumanaChoice should have submitted to CMS instead of the selected diagnosis code,
+we included the financial impact of the resulting HCC (described by HumanaChoice as
+“underpayment credits”) in our calculation of overpayments and the resulting estimate. Thus,
+we did not change our first recommendation based upon HumanaChoice’s comments; rather,
+we made the change based upon the Federal regulations that CMS updated.
+HumanaChoice Stated That OIG’s Extrapolation Methodology Did Not Apply
+Certain CMS Requirements
+HumanaChoice Comments
+HumanaChoice stated that our extrapolation methodology did not apply certain CMS
+requirements and thus “improperly equates individual unsubstantiated HCC submissions with
+risk adjustment data validation overpayments.” Moreover, HumanaChoice stated that our
+recommendation that it refund estimated overpayments violates a payment principle known as
+“actuarial equivalence.”
+HumanaChoice cited the provision of the Act that mandates that risk-adjusted payments be
+made in a manner that ensures actuarial equivalence between CMS payments for health care
+coverage under MA and CMS payments under Medicare’s traditional fee-for-service (FFS)
+program. According to HumanaChoice, actuarial equivalence “requires risk-adjusted payments
+to [MA organizations] based on actuarially supportable calculations of the expected cost to
+CMS if the [MA organizations’] enrollees received their health benefits through the Medicare
+FFS program.” HumanaChoice stated, “[i]n its recent reports, OIG does not seem to seriously
+contest these principles, instead deferring to CMS on the issue. Because the issue is subject to
+pending rulemaking at CMS, however, Humana[Choice] reiterates its positions here.”
+HumanaChoice asserted that identifying diagnosis codes that were incorrect under MA would
+create a data inconsistency issue because these diagnosis codes would be subjected to different
+documentation standards than those that exist under the Medicare FFS program.29
+HumanaChoice further stated that “[a]udits of so-called ‘high-risk’ codes perfectly exemplify
+the importance of addressing the [d]ata [i]nconsistency [i]ssue in an actuarially sound manner:
+such codes are likely to be equally unsubstantiated in the FFS context.”
+HumanaChoice stated that, to address the data inconsistency issue, CMS announced in CY 2012
+“that it would determine a contract-level payment error in RADV audits only after applying a
+Fee-for-Service Adjuster (‘FFSA’) to account for the rate of unsubstantiated diagnosis codes in
+the Medicare FFS claims data from which CMS’s HCC [factors] were initially derived.”
+HumanaChoice additionally stated that “[t]he Medicare Advantage program requirements,
+which apply to CMS’s audits and overpayment determinations, are equally applicable to OIG’s
+audits and calculation of estimated repayment amounts for the same program.”
+29 Although different diagnosis codes affect payment methodologies in the MA program, they do not have the
+same effect in the Medicare FFS program.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 24
+HumanaChoice stated that, in its bid to CMS for payment years 2015 and 2016, it notified CMS
+that it was “relying on CMS’s plan to develop and apply an FFSA as part of any RADV process.”
+Further, HumanaChoice stated, “CMS did not respond to this bid certification or otherwise
+suggest to Humana[Choice] that Humana[Choice]’s bid should be modified.” HumanaChoice
+also cited a November 2018 proposed rule by CMS to eliminate the FFSA. HumanaChoice
+stated that this was only a proposal; therefore, the RADV methodology (using the FFSA) that
+CMS introduced in CY 2012 remains operative.
+In this regard, HumanaChoice stated that our draft report does not appear to reference the
+Act’s actuarial equivalence requirement of applying an FFSA; therefore, we did not appear to
+take the necessary steps to resolve the data inconsistency issue in our overpayment calculation.
+HumanaChoice also referenced a related report that we issued in which we stated, “we
+recognize that CMS, not OIG, is responsible for making operational and program payment
+determinations for the MA program, including the application of any FFSA…[i]f CMS deems it
+appropriate to apply an FFSA, it will adjust our overpayment finding by whatever amount it
+determines is necessary.” HumanaChoice stated that “[i]t is misleading, arbitrary and
+capricious for OIG to issue a report that suggests a certain level of overpayment when OIG is
+already aware that there are statutory requirements that will need to be addressed by CMS
+before any actual overpayment can be measured.”
+Office of Inspector General Response
+Our audit methodology correctly applied CMS requirements to properly identify the
+overpayment amount associated with unsubstantiated HCCs for each sample item. Specifically,
+we used the results of the independent medical review contractor’s review to determine which
+HCCs were not substantiated and, in some instances, to identify HCCs that should have been
+used but were not used in the associated enrollees’ risk score calculations. We followed CMS’s
+risk adjustment program requirements to determine the payment that CMS should have made
+for each enrollee and used the overpayments or underpayments (if any) to estimate net
+overpayments.
+Regarding HumanaChoice’s statement that we did not consider “actuarial equivalence” in our
+overpayment calculations, we note that CMS stated, after we issued our draft report, that it
+“will not apply an adjustment factor (known as a Fee-For-Service (FFS) Adjuster) in RADV
+audits.”30 Further, we do not agree with HumanaChoice’s assertion that it is “misleading,
+arbitrary and capricious” for us to issue an audit report that identifies estimated overpayments
+and recognizes that CMS will make certain determinations while we were aware that CMS
+needed to address statutory requirements. On the contrary, HumanaChoice’s statement
+expresses exactly what we were supposed to do. Our audits are intended to provide an
+30 88 Fed. Reg. 6643 (Feb. 1, 2023).
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 25
+independent assessment of HHS programs and operations in accordance with the Inspector
+General Act of 1978, 5 U.S.C. App. Thus, we believe that our audit methodology provides a
+reasonable basis for our findings and recommendations, including our estimation of
+overpayments.31 Any OIG audit findings and recommendations do not represent final
+determinations by CMS. We continue to recognize that CMS—not OIG—is responsible for
+making operational and program payment determinations for the MA program. In this respect
+and as discussed above, we reiterate that we updated our monetary recommendation for this
+report in response to the CMS’s updated guidance. CMS will determine whether an
+overpayment exists and will recoup any overpayments consistent with its policies and
+procedures.
+HumanaChoice Noted That Similar OIG Audits Used Different Overpayment Calculations
+HumanaChoice Comments
+HumanaChoice stated that we should reconsider our monetary recommendation because our
+“use of different repayment calculation methodologies” for other audits of MA organizations is
+“arbitrary and capricious.” HumanaChoice noted that, as of September 2022, we issued 10
+similar audits of “so-called ‘high-risk’ diagnosis codes” submitted by MA organizations to CMS.
+HumanaChoice stated that these audits focused on different high-risk diagnosis codes, defined
+the scope of the audited high-risk diagnosis codes differently, and applied different
+methodologies (judgmental samples without extrapolation for two audits and statistical
+sampling with extrapolation for eight audits) for calculating overpayments. Further,
+HumanaChoice stated that OIG has not defined what it means for a diagnosis code to be “high-
+risk.” To these points, HumanaChoice stated that we have “never acknowledged that [our]
+audit methodology is in constant flux” and must “explain why [we are] justified in adopting
+such dissimilar practices in audits that all purport to cover so-called ‘high-risk’ diagnosis code
+submissions by [MA organizations].”
+Office of Inspector General Response
+Our use of statistical sampling to estimate overpayments is not arbitrary and capricious. As
+stated earlier, our audits are planned and performed in accordance with generally accepted
+government auditing standards so as to obtain sufficient, appropriate evidence to provide a
+reasonable basis for our findings and conclusions. Accordingly, we designed this audit to
+determine whether the diagnosis codes that HumanaChoice submitted to CMS for use in the
+risk adjustment program were adequately supported in the medical records and thus complied
+with Federal requirements.
+31 Action officials at CMS will determine whether an overpayment exists and will recoup any overpayments
+consistent with its policies and procedures. In accordance with 42 CFR § 422.311, which addresses audits
+conducted by the Secretary (including those conducted by OIG), if a disallowance is taken, MA organizations have
+the right to appeal the determination that an overpayment occurred through the Secretary’s RADV appeals
+process.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 26
+Federal courts have consistently upheld statistical sampling and extrapolation as a valid means
+to determine overpayment amounts in Medicare and Medicaid.32 Although our initial audits of
+high-risk diagnosis codes only included non-statistical sampling, we determined that the best
+use of our resources was to transition to statistical sampling and estimation for subsequent
+audits in this area. As a result, the methodology used in this audit did not mirror the
+methodology used in the initial audits, nor did it have to.
+We also disagree with HumanaChoice’s comment that we did not disclose how a diagnosis code
+was defined as high-risk. We provided this information multiple times throughout the audit
+and in our draft report (see page 4 and Appendix C of this final report). Additionally, the
+methodology and approaches that we have used to identify high-risk diagnosis codes and
+calculate overpayments for our series of audits of MA organizations have evolved over time.
+Thus, we did not change our first recommendation based upon HumanaChoice’s comments;
+rather, we made the change based upon the regulations that CMS updated.
+HumanaChoice Noted That OIG Did Not Follow CMS’s Established Risk Adjustment
+Data Validation Methodology
+HumanaChoice Comments
+HumanaChoice “agrees that OIG should not apply an audit methodology that enforces different
+standards than CMS, particularly one that has not been subject to required notice-and-
+comment rulemaking.” HumanaChoice noted that our audit methodology “departs from CMS’s
+established RADV methodology in several important respects.” Specifically:
+• HumanaChoice took exception to our use of a physician (as described in Appendix A) as
+a “tiebreaker” in instances when two coding reviewers disagree. HumanaChoice stated
+that we should use the same method that CMS uses during a RADV audit, which is to
+consider the code validated as long as one of two coders substantiates a diagnosis code
+for the HCC under review. HumanaChoice stated that “CMS’s approach reflects a true
+coding analysis” and believes the number of HCCs that we determined unsubstantiated
+would be reduced if we followed CMS’s coding methodology.
+• HumanaChoice stated that “it is unclear what specific diagnosis coding guidance” our
+independent medical review contractor followed and “it does not appear to have
+complied with the notice-and-comment requirements of Azar v. Allina Health Services,
+139 S. Ct. 1804 (2019).” As an example, HumanaChoice questioned whether we
+followed CMS’s “2017 RADV Medical Record Reviewer Guidance,” which, according to
+32 See Yorktown Med. Lab., Inc. v. Perales, 948 F.2d 84 (2d Cir. 1991); Illinois Physicians Union v. Miller, 675 F.2d
+151 (7th Cir. 1982); Momentum EMS, Inc. v. Sebelius, 2013 U.S. Dist. LEXIS 183591 at *26-28 (S.D. Tex. 2013),
+adopted by 2014 U.S. Dist. LEXIS 4474 (S.D. Tex. 2014); Anghel v. Sebelius, 912 F. Supp. 2d 4 (E.D.N.Y. 2012); Miniet
+v. Sebelius, 2012 U.S. Dist. LEXIS 99517 at *17 (S.D. Fla. 2012); Bend v. Sebelius, 2010 U.S. Dist. LEXIS 127673 (C.D.
+Cal. 2010).
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 27
+HumanaChoice, “expressly states that ‘reviewers should evaluate all listed conditions for
+consistency within the full provider documentation with the understanding that specific
+management and treatment of every chronic condition is not always going to be clearly
+documented in the one record submitted to validate the [HCC].’” Moreover,
+HumanaChoice stated that “[t]o the extent the contractor’s review underlying OIG’s
+audit findings did not conform to CMS diagnosis coding guidance, the contractor’s
+approach would have biased OIG’s results and recommendations.”
+In addition, HumanaChoice stated that it does not understand the legal basis for our
+recommendation that it repay funds based on an audit methodology that is inconsistent with
+the methodology used by CMS in its RADV audits. HumanaChoice stated that holding MA
+organizations to different risk-adjustment data standards based on whether CMS or OIG
+conducts the audit would be “arbitrary and capricious under the Administrative Procedure Act
+(APA).”33
+Office of Inspector General Response
+As stated earlier, our audits are intended to provide an independent assessment of HHS
+programs and operations in accordance with the Inspector General Act of 1978, 5 U.S.C. App.
+Although our approach was generally consistent with the methodology CMS uses in its RADV
+audits, it did not mirror CMS’s approach in all aspects, nor did it have to. No new requirements
+were imposed and thus there was no need for notice-and-comment rulemaking.
+Further, we disagree that the differences between our approach and CMS’s approach would
+hold MA organizations to different risk-adjustment documentation standards that would be
+considered arbitrary or capricious under the APA. Specifically:
+• The independent medical review contractor’s use of senior coders to perform coding
+reviews, as well as its use of a physician—who was board-certified and did not apply
+clinical judgment when serving as the final decisionmaker—reflected a reasonable
+method to determine whether the medical record adequately supported the reported
+diagnosis codes.
+• Regarding HumanaChoice’s statement about the guidance our independent medical
+review contractor followed, we note that, prior to the issuance of the draft report, we
+informed HumanaChoice that our contractor performed its review to determine
+whether diagnoses were coded according to the ICD Coding Guidelines and CMS’s 2017
+RADV Medical Record Reviewer Guidance. We did not apply any new regulatory
+requirements that would be subject to notice-and-comment rulemaking. In addition, as
+previously stated, our contractor reviewed all medical records that HumanaChoice
+33 The APA governs the process by which Federal agencies develop and issue regulations. It includes requirements
+for publishing notices of proposed and final rulemaking in the Federal Register and provides opportunities for the
+public to comment on notices of proposed rulemaking.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 28
+submitted to determine whether the reviewed HCCs were supported in the medical
+records. With respect to the “chronic condition” example that HumanaChoice cited, our
+contractor’s methodology complied with applicable CMS guidance, and we provided this
+guidance to HumanaChoice prior to the issuance of the draft report.
+HumanaChoice Did Not Agree With OIG’s Use of the 90-Percent Confidence Interval in
+Estimating Overpayments
+HumanaChoice Comments
+HumanaChoice disagreed with how we calculated our estimated overpayments. Specifically,
+HumanaChoice stated that our use of the two-sided 90-percent confidence interval in
+estimating overpayments is inconsistent with CMS’s practice for RADV audits. HumanaChoice
+stated that “[a]bsent a prospective process involving appropriate and necessary notice-and-
+comment rulemaking, OIG must be consistent with CMS practice for RADV audits by using the
+lower bound of a 99[-percent] confidence interval.” HumanaChoice requested that we
+recalculate the extrapolated overpayment amount using the lower limit of a 99-percent
+confidence interval to be consistent with CMS’s practice for RADV audits.
+Office of Inspector General Response
+OIG is an independent oversight agency; therefore, we are not required to mirror CMS’s
+estimation methodology. Although we have limited the recommended recovery in this final
+report to the overpayments associated with the sampled enrollee-years, our policy is to
+recommend recovery at the lower limit of a two-sided 90-percent confidence interval. We
+believe that the lower limit of a two-sided 90-percent confidence interval provided a
+reasonably conservative estimate of the total amount overpaid to HumanaChoice for the
+enrollee-years and time period covered in our sampling frame. Further, we note that this
+approach, which is routinely used by HHS for recovery calculations,34 results in a lower limit
+(the estimated overpayment amount to refund) that is designed to be less than the actual
+overpayment amount 95 percent of the time.
+34 HHS has used the two-sided 90-percent percent confidence interval when calculating recoveries in both the
+Administration for Child and Families and Medicaid programs. See, for example, New York State Department of
+Social Services, DAB No. 1358, 13 (1992); and Arizona Health Care Cost Containment System, DAB No. 2981, 4-5
+(2019). In addition, HHS contractors rely on the one-sided 90-percent confidence interval, which is less
+conservative than the two-sided interval, for recoveries arising from Medicare FFS overpayments. See, for
+example, Maxmed Healthcare, Inc. v. Burwell, 152 F. Supp. 3d 619, 634–37 (W.D. Tex. 2016), aff’d, 860 F.3d 335
+(5th Cir. 2017); and Anghel v. Sebelius, 912 F. Supp. 2d 4, 17-18 (E.D.N.Y. 2012).
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 29
+Additionally, the legal standard for use of sampling and extrapolation is that it must be based
+on a statistically valid methodology, not the most precise methodology.35 As detailed in
+Appendix C, we properly executed a statistically valid sampling methodology in that we defined
+our sampling frame and sample unit, randomly selected our sample, applied relevant criteria in
+evaluating the sample, and used statistical sampling software (i.e., RAT-STATS) to apply the
+correct formulas for the extrapolation.
+HumanaChoice Stated That OIG’s Recommended Recovery Is Duplicative of Recoveries
+Identified by HumanaChoice’s Self-Audits
+HumanaChoice Comments
+HumanaChoice stated that one aspect of its MA compliance program is “regular internal RADV-
+like [self-audits]” to confirm the accuracy of CMS risk adjusted payments.36 According to
+HumanaChoice, the self-audits consist of reviews of all HCCs submitted to CMS for a sample of
+enrollees. HumanaChoice stated that a data correction is submitted for every HCC that
+HumanaChoice determines is not supported and HumanaChoice calculates a corresponding
+payment recovery amount. HumanaChoice then applies an “estimated FFSA” to the calculated
+payment recovery amount to determine the final estimated recovery amount. HumanaChoice
+asserted that it is duplicative of OIG to recommend refunds of payment amounts other than
+those found by the self-audits.37
+Office of Inspector General Response
+Regarding HumanaChoice’s argument that our recommended recovery amount is duplicative of
+the recovery amounts identified by the self-audits, HumanaChoice did not provide the
+information that would be needed to determine whether there is duplication. Specifically,
+HumanaChoice did not indicate whether a self-audit was performed for our audit period; nor
+did HumanaChoice indicate whether it paid CMS estimated recovery amounts calculated using
+the self-audit results for our audit period.
+35 See John Balko & Assoc. v. Sebelius, 2012 U.S. Dist. LEXIS 183052 at *34-35 (W.D. Pa. 2012), aff’d 555 F. App’x
+188 (3d Cir. 2014); Maxmed Healthcare, Inc. v. Burwell, 152 F. Supp. 3d 619, 634–37 (W.D. Tex. 2016), aff’d, 860
+F.3d 335 (5th Cir. 2017); Anghel v. Sebelius, 912 F. Supp. 2d 4, 18 (E.D.N.Y. 2012); Miniet v. Sebelius, 2012 U.S. Dist.
+LEXIS 99517 at *17 (S.D. Fla. 2012); Transyd Enters., LLC v. Sebelius, 2012 U.S. Dist. LEXIS 42491 at *13 (S.D. Tex.
+2012).
+36 The self-audits are conducted by Humana, Inc.
+37 HumanaChoice made these statements in footnote 77 of its comments.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 30
+HUMANACHOICE DID NOT AGREE WITH OIG’S RECOMMENDATION TO PERFORM ADDITIONAL
+REVIEWS BEFORE AND AFTER THE AUDIT PERIOD
+HumanaChoice Comments
+HumanaChoice disagreed with our second recommendation—that it perform additional
+reviews to determine whether similar instances of high-risk diagnoses occurred before or after
+the audit period and to refund any overpayments—because, according to HumanaChoice,
+“[MA] regulations do not require the sort of audits that OIG recommends.” Moreover,
+HumanaChoice stated that, ”OIG has not provided Humana[Choice] with sufficient information
+to replicate its process for identifying ‘potentially miskeyed diagnoses.’”
+HumanaChoice stated that CMS regulations require MA organizations to “take reasonable steps
+to ensure the ‘accuracy, completeness, and truthfulness’ of the risk adjustment data they
+submit” but do not impose a requirement of 100-percent accuracy for those data. Moreover,
+HumanaChoice stated that CMS recognizes that MA organizations receive risk adjustment data
+from many different sources, which presents “significant verification challenges” and that OIG
+guidance recognizes that MA organizations’ certification of these data does not constitute an
+absolute guarantee of accuracy.
+In this respect, HumanaChoice stated that our citations of Federal regulations mischaracterize
+the requirements for MA organizations to monitor the data that they receive from providers
+and submit to CMS. HumanaChoice stated that these citations imply that MA organizations are
+responsible for monitoring every piece of risk adjustment data and must “unequivocally
+guarantee that risk adjustment data are accurate, complete and truthful.” However, according
+to HumanaChoice, MA regulations afford MA organizations “broad discretion” in designing
+compliance programs and require only a certification of the accuracy, completeness, and
+truthfulness of the data that they submit to CMS based on “best knowledge, information and
+belief.” Thus, according to HumanaChoice, our second recommendation “conflicts with CMS’s
+regulations and guidance” and imposes new regulatory requirements. HumanaChoice stated
+that new requirements would be subject to notice-and-comment rulemaking.
+HumanaChoice also stated that it does not have the necessary information, such as OIG’s
+underlying algorithm, to replicate our process for identifying “‘potentially miskeyed diagnosis
+codes’” and requests that we reconsider our second recommendation.
+Office of Inspector General Response
+We do not agree with HumanaChoice’s interpretation of Federal requirements. We recognize
+that MA organizations have the latitude to design their own federally mandated compliance
+programs. We also recognize that the requirement that MA organizations certify the data they
+submit to CMS is based on “best knowledge, information, and belief.” However, contrary to
+HumanaChoice’s assertions, we believe that our second recommendation conforms to the
+requirements specified in Federal regulations (42 CFR § 422.503(b)(4)(vi) (see Appendix E)).
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 31
+These Federal regulations state that MA organizations must “implement an effective
+compliance program, which must include measures that prevent, detect, and correct
+noncompliance with CMS’s program requirements.” Further, the regulations specify that
+HumanaChoice’s compliance plan “must, at a minimum, include [certain] core requirements,”
+such as “an effective system for routine monitoring and identification of compliance risks . . .
+[including] internal monitoring and audits and, as appropriate, external audits to evaluate . . .
+compliance with CMS requirements and the overall effectiveness of the compliance program.”
+These regulations also require MA organizations to implement procedures and a system for
+investigating “potential compliance problems as identified in the course of self-evaluations and
+audits, correcting such problems promptly and thoroughly to reduce the potential for
+recurrence.” Thus, CMS has, through the issuance of these Federal regulations, assigned the
+responsibility for dealing with potential compliance issues to the MA organizations themselves.
+In this regard, CMS has provided additional guidance in chapter 7 § 40 of the Manual, which
+states:
+If upon conducting an internal review of submitted diagnosis codes, the [MA
+organization] determines that any diagnosis codes that have been submitted do not
+meet risk adjustment submission requirements, the plan sponsor is responsible for
+deleting the submitted diagnosis codes as soon as possible. . . . Once CMS calculates
+the final risk scores for a payment year, [MA organizations] may request a
+recalculation of payment upon discovering the submission of inaccurate diagnosis
+codes that CMS used to calculate a final risk score for a previous payment year and
+that had an impact on the final payment. [MA organizations] must inform CMS
+immediately upon such a finding.
+When an MA organization identifies overpayments, the Overpayment Rule (42 U.S.C. §§ 1301-
+1320d-8, 1395-1395hhh) requires that, if the MA organization learns a diagnosis it submitted to
+CMS for payment lacks support in the associated individual’s medical record, the MA
+organization must refund that payment within 60 days.
+Regarding HumanaChoice’s statement about not being provided sufficient information to
+replicate our process for identifying potentially miskeyed diagnosis codes, we provided
+HumanaChoice, subsequent to the issuance of our draft report, with our list of 832 scenarios
+representing potentially miskeyed diagnosis codes (each of which mapped to a potentially
+unvalidated HCC) and multiple instances of diagnosis codes that were likely keyed correctly.38
+In summary, we believe that the error rates identified in this report demonstrate that
+HumanaChoice has compliance issues that need to be addressed. These issues may extend to
+periods of time beyond our scope. Accordingly, we maintain that our second recommendation
+is valid.
+38 Our draft report showed 811 scenarios of potentially miskeyed diagnosis codes. We verified that there were
+actually 832 scenarios and have made clarifications for this final report.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 32
+HUMANACHOICE DID NOT AGREE WITH OIG’S RECOMMENDATION THAT HUMANACHOICE
+ENHANCE ITS EXISTING POLICIES AND PROCEDURES
+HumanaChoice Comments
+HumanaChoice stated that neither MA program requirements nor OIG guidance offer specific
+direction related to the high-risk diagnosis codes that are the subject of this audit.
+HumanaChoice reiterated that MA organizations are instead afforded broad discretion in
+designing compliance programs. In this respect, HumanaChoice stated that it has designed a
+risk adjustment compliance program that HumanaChoice believes satisfies its obligations under
+applicable MA program requirements and that the presence of some data inaccuracies does not
+indicate a failure in HumanaChoice’s policies and procedures. Further, according to
+HumanaChoice, it has never been informed by CMS of any deficiencies in its risk adjustment
+compliance program.
+HumanaChoice requested that we reconsider our third recommendation—that HumanaChoice
+take the necessary steps to enhance its procedures for ensuring that diagnosis codes that are at
+high-risk for being miscoded comply with Federal requirements—because our description of
+HumanaChoice’s policies and procedures as not always effective imposes an unreasonable
+standard.
+HumanaChoice stated that it is unclear “from OIG’s recommendations to date what policies and
+procedures would be acceptable, as OIG arbitrarily and capriciously provides this
+recommendation to a variety of circumstances: in one report stating that it did not review the
+full compliance program, but still issuing this same overarching recommendation; in the report
+for a prior Humana[Choice] audit, providing this recommendation even with an incredibly high
+87[percent] accuracy rate; and giving this recommendation in two other reports after
+acknowledging that the plans had already made improvements.”
+Office of Inspector General Response
+We limited our audit to selected diagnoses that we determined to be at high risk for being
+miscoded. Our audit revealed a significant error rate for some of these high-risk areas. We
+acknowledge that HumanaChoice had compliance procedures in place to promote the accuracy
+of diagnosis codes submitted to CMS to calculate risk-adjusted payments, including procedures
+related to the high-risk diagnosis codes that are the subject of this audit. While, according to
+HumanaChoice, it has never been informed by CMS of deficiencies in HumanaChoice’s
+compliance program, this does not mean HumanaChoice should not take action to enhance its
+compliance procedures. Federal regulations require MA organizations to implement
+procedures for “promptly responding to compliance issues as they are raised” and “[correct]
+such problems promptly and thoroughly to reduce the potential for recurrence” (42 CFR
+§ 422.503(b)(4)(vi)(G) (see Appendix E)). Improvement of HumanaChoice’s existing procedures,
+based on the results of this audit, as well as the results of HumanaChoice’s internal medical
+reviews, will assist HumanaChoice in attaining better assurance regarding the “accuracy,
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 33
+completeness and truthfulness” of the risk adjustment data that it submits in the future.
+Accordingly, we maintain that our third recommendation is valid.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 34
+APPENDIX A: AUDIT SCOPE AND METHODOLOGY
+SCOPE
+CMS paid HumanaChoice $13,956,617,930 to provide coverage to its enrollees for 2015 and
+2016. We identified a sampling frame of 18,483 unique enrollee-years on whose behalf
+providers documented high-risk diagnosis codes during the 2014 and 2015 service years;
+HumanaChoice received $308,223,406 in payments from CMS for these enrollee-years for 2015
+and 2016. We selected for audit 210 enrollee-years with payments totaling $3,645,990.
+The 210 enrollee-years included 30 acute stroke diagnoses, 30 acute heart attack diagnoses, 30
+acute stroke diagnosis and acute heart attack diagnosis combinations, 30 embolism diagnoses,
+30 vascular claudication diagnoses, 30 major depressive disorder diagnoses, and 30 potentially
+miskeyed diagnoses. We limited our review to the portions of the payments that were
+associated with these high-risk diagnosis codes, which totaled $694,939 for our sample.
+We reviewed HumanaChoice’s internal controls for ensuring that diagnosis codes it submitted
+to CMS were coded in accordance with Federal requirements.
+We performed audit work from January 2019 through July 2022.
+METHODOLOGY
+To accomplish our objective, we performed the following steps:
+• We reviewed applicable Federal laws, regulations, and guidance.
+• We discussed with CMS program officials the Federal requirements that MA
+organizations should follow when submitting diagnosis codes to CMS.
+• We identified, through data mining and discussions with medical professionals at a
+Medicare administrative contractor, diagnosis codes and HCCs that were at high risk for
+noncompliance. We also identified the diagnosis codes that potentially should have
+been used for cases in which the high-risk diagnoses were miscoded.
+• We consolidated the high-risk diagnosis codes into specific groups, which included:
+o 6 diagnosis codes for acute stroke,
+o 35 diagnosis codes for acute heart attack,
+o 58 diagnosis codes for embolism,
+o 4 diagnosis codes for vascular claudication, and
+o 27 diagnosis codes for major depressive disorder.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 35
+• We developed an analytical tool that identified 832 scenarios in which either ICD-9 or
+ICD-10 diagnosis codes, when miskeyed into an electronic claim because of a data
+transposition or other data-entry error, could result in the assignment of an incorrect
+HCC to an enrollee’s risk score. For each of the 832 occurrences, the tool identified a
+potentially miskeyed diagnosis code and the likely correct diagnosis code. Accordingly,
+we considered the potentially miskeyed diagnosis codes to be high risk.
+• We used CMS’s systems to identify the enrollee-years on whose behalf providers
+documented the high-risk diagnosis codes. Specifically, we used extracts from CMS’s:
+o Risk Adjustment Processing System (RAPS)39 to identify enrollees who received
+high-risk diagnosis codes from a physician during the service years;
+o Risk Adjustment System (RAS)40 to identify enrollees who received an HCC for
+the high-risk diagnosis codes;
+o Medicare Advantage Prescription Drug System (MARx)41 to identify enrollees for
+whom CMS made monthly Medicare payments to HumanaChoice, before
+applying the budget sequestration reduction, for the relevant portions of the
+service and payment years (Appendix C);
+o Encounter Data System (EDS)42 to identify enrollees who received specific
+procedures; and
+o Prescription Drug Event (PDE) file43 to identify enrollees who had Medicare
+claims with certain medications dispensed on their behalf.
+• We interviewed HumanaChoice officials to gain an understanding of: (1) the policies and
+procedures that HumanaChoice followed to submit diagnosis codes to CMS for use in
+the risk adjustment program and (2) HumanaChoice’s monitoring of those diagnosis
+codes to identify and correct noncompliance with Federal requirements.
+39 MA organizations use the RAPS to submit diagnosis codes to CMS.
+40 The RAS identifies the HCCs that CMS factors into each enrollee’s risk score calculation.
+41 The MARx identifies the payments made to MA organizations.
+42 The EDS contains information on each item (including procedures) and service provided to an enrollee.
+43 The PDE file contains claims with prescription drugs that have been dispensed to enrollees through the Medicare
+Part D (prescription drug coverage) program.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 36
+• We selected for audit a sample of 210 enrollee-years, which comprised: (1) a stratified
+random sample of 180 (out of 18,453) enrollee-years for the first 6 high-risk groups and
+(2) a nonstatistical sample of 30 enrollee-years for the remaining high-risk group.
+• We used an independent medical review contractor to perform a coding review for the
+210 enrollee-years to determine whether the high-risk diagnosis codes submitted to
+CMS complied with Federal requirements.44
+• The independent medical review contractor’s coding review followed a specific process
+to determine whether there was support for a diagnosis code and the associated HCC:
+o If the first senior coder found support for the diagnosis code on the medical
+record, the HCC was considered validated.
+o If the first senior coder did not find support on the medical record, a second
+senior coder performed a separate review of the same medical record:
+ If the second senior coder also did not find support, the HCC was
+considered to be not validated.
+ If the second senior coder found support, then a physician independently
+reviewed the medical record to make the final determination.
+o If either the first or second senior coder asked a physician for assistance, the
+physician’s decision became the final determination.
+• We used the results of the independent medical review contractor to calculate
+overpayments or underpayments (if any) for each enrollee-year. Specifically, we
+calculated:
+o a revised risk score in accordance with CMS’s risk adjustment program and
+o the payment that CMS should have made for each enrollee-year.
+• We estimated the total net overpayment made to HumanaChoice during the audit
+period.
+44 Our independent medical review contractor used senior coders, all of whom possessed one or more of the
+following qualifications and certifications: Registered Health Information Technician (RHIT), Certified Coding
+Specialist (CCS), Certified Coding Specialist – Physician-Based (CCS-P), Certified Professional Coder (CPC), and
+Certified Risk Adjustment Coder (CRC). RHITs have completed a 2-year degree program and have passed an
+American Health Information Management Association (AHIMA) certification exam. The AHIMA also credentials
+individuals with CCS and CCS-P certifications and the American Academy of Professional Coders credentials both
+CPCs and CRCs.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 37
+• We limited the total net overpayment that we recommended for recovery to the
+sampled enrollee-years.45
+• We discussed the results of our audit with HumanaChoice officials.
+We conducted this performance audit in accordance with generally accepted government
+auditing standards. Those standards require that we plan and perform the audit to obtain
+sufficient, appropriate evidence to provide a reasonable basis for our findings and conclusions
+based on our audit objectives. We believe that the evidence obtained provides a reasonable
+basis for our findings and conclusions based on our audit objectives.
+45 Federal regulations (42 CFR § 422.311(a)) state: “. . . the Secretary annually conducts RADV audits to ensure
+risk-adjusted payment integrity and accuracy.” Recovery of improper payments from MA organizations will be
+conducted in accordance with the Secretary’s payment error extrapolation and recovery methodologies. CMS may
+apply extrapolation to audits for payment year 2018 and subsequent payment years. 88 Fed. Reg. 6643, 6655
+(Feb. 1, 2023)
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 38
+APPENDIX B: RELATED OFFICE OF INSPECTOR GENERAL REPORTS
+Report Title Report Number Date Issued
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Peoples Health Network (Contract
+H1961) Submitted to CMS
+A-06-18-05002 5/22/2022
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Tufts Health Plan (Contract H2256)
+Submitted to CMS
+A-01-19-00500 2/14/2022
+Medicare Advantage Compliance Audit of Diagnosis
+Codes That SCAN Health Plan (Contract H5425) Submitted
+to CMS
+A-07-17-01169 2/3/2022
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Healthfirst Health Plan, Inc.
+(Contract H3359) Submitted to CMS
+A-02-18-01029 1/5/2022
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That UPMC Health Plan, Inc. (Contract
+H3907) Submitted to CMS
+A-07-19-01188 11/5/2021
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Coventry Health Care of Missouri,
+Inc. (Contract H2663) Submitted to CMS
+A-07-17-01173 10/28/2021
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Anthem Community Insurance
+Company, Inc. (Contract H3655) Submitted to CMS
+A-07-19-01187 5/21/2021
+Medicare Advantage Compliance Audit of Diagnosis
+Codes That Humana, Inc. (Contract H1036) Submitted to
+CMS
+A-07-16-01165 4/19/2021
+Medicare Advantage Compliance Audit of Specific
+Diagnosis Codes That Blue Cross Blue Shield of Michigan
+(Contract H9572) Submitted to CMS
+A-02-18-01028 2/24/2021
+Some Diagnosis Codes That Essence Healthcare, Inc.,
+Submitted to CMS Did Not Comply With Federal
+Requirements
+A-07-17-01170 4/30/2019
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 39
+APPENDIX C: STATISTICAL SAMPLING METHODOLOGY
+SAMPLING FRAME
+We identified HumanaChoice enrollees who: (1) were continuously enrolled under contract
+H6609 throughout all of the 2014 or 2015 service year and January of the following year,
+(2) were not classified as being enrolled in hospice or as having end-stage renal disease status
+at any time during 2014 or 2015 or in January of the following year, and (3) received a high-risk
+diagnosis during 2014 or 2015 that caused an increased payment to HumanaChoice for 2015 or
+2016, respectively.
+We presented the data for these enrollees to HumanaChoice for verification and performed an
+analysis of the data included on CMS’s systems to ensure that the high-risk diagnosis codes
+increased CMS’s payments to HumanaChoice. After we performed these steps, our finalized
+sampling frame consisted of 18,483 enrollee-years.
+SAMPLE UNIT
+The sample unit was an enrollee-year, which covered either payment year 2015 or 2016.
+SAMPLE DESIGN
+The design for our statistical sample comprised of six strata of enrollee-years with either:
+• an acute stroke diagnosis (that mapped to the HCCs for Ischemic or Unspecified Stroke)
+on only one physician claim during the service year but did not have that diagnosis on a
+corresponding inpatient or outpatient hospital claim (5,763 enrollee-years);
+• a diagnosis (that mapped to an Acute Heart Attack HCC) on only one physician or
+outpatient claim during the service year but did not have that diagnosis on a
+corresponding inpatient hospital claim either 60 days before or 60 days after the
+physician or outpatient claim (4,147 enrollee-years);
+• an acute stroke diagnosis and a diagnosis that mapped to an Acute Heart Attack HCC in
+the same year and that met the criteria mentioned in the previous two bullets (70
+enrollee-years);
+• a diagnosis (that mapped to an Embolism HCC) on only one claim during the service year
+but did not have an anticoagulant medication dispensed on his or her behalf (1,948
+enrollee-years);
+• a vascular claudication diagnosis (that mapped to the HCCs for Vascular Disease) on only
+one claim during the service year (and had not been documented during the 2 years
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 40
+that preceded the service year), but had medication dispensed on his or her behalf for
+neurogenic claudication (2,721 enrollee-years); or
+• a major depressive disorder diagnosis (that mapped to the HCCs for Major Depressive,
+Bipolar, and Paranoid Disorders) on only one claim during the service year but did not
+have an antidepressant medication dispensed on his or her behalf (3,804 enrollee-
+years).
+The specific strata are shown in Table 2.
+Table 3: Sample Design for Audited High-Risk Groups
+Stratum
+(High-Risk Groups)
+Frame Count of
+Enrollee-Years
+CMS Payment for
+HCCs in Audited
+High-Risk Groups* Sample Size
+1 – Acute stroke 5,763 $15,197,317 30
+2 – Acute heart attack 4,147 9,284,489 30
+3 – Acute stroke/acute
+heart attack combination 70 325,496 30
+4 – Embolism 1,948 5,448,418 30
+5 – Vascular claudication 2,721 6,619,003 30
+6 – Major depressive
+disorder 3,804 10,892,073 30
+Total – First Six Strata 18,453 $47,766,796 180
+*Rounded to the nearest whole dollar amount.
+After we selected the 180 enrollee-years, we identified an additional group of 30 enrollee-years
+that represented individuals who received 1 of the 832 potentially miskeyed diagnosis codes
+(each of which mapped to a potentially unvalidated HCC) and multiple instances of diagnosis
+codes that were likely keyed correctly. Thus, we selected for audit a total of 210 enrollee-years.
+SOURCE OF RANDOM NUMBERS
+We generated the random numbers with the Office of Inspector General (OIG), Office of Audit
+Services (OAS), statistical software.
+METHOD FOR SELECTING SAMPLE ITEMS
+We sorted the items in each stratum by beneficiary identification number and then
+consecutively numbered the items in each stratum in the stratified sampling frame. After
+generating 180 random numbers according to our sample design, we selected the
+corresponding frame items for review. We also selected all 30 nonstatistical sample items from
+the potentially miskeyed group.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 41
+ESTIMATION METHODOLOGY
+We used the OIG, OAS, statistical software to estimate the total amount of net overpayments
+to HumanaChoice at the lower limit of the two-sided 90-percent confidence interval (Appendix
+D). Lower limits calculated in this manner are designed to be less than the actual overpayment
+total 95 percent of the time. We also identified the overpayments from the nonstatistical
+sample of 30 items for the potentially miskeyed diagnosis codes and added that amount to the
+estimate for the statistical sample to obtain the total net overpayments.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 42
+APPENDIX D: SAMPLE RESULTS AND ESTIMATES
+Table 4: Sample Results
+Audited
+High-Risk
+Groups
+Frame
+Size
+CMS Payment
+for HCCs in
+Audited
+High-Risk
+Groups (for
+Enrollee-
+Years in
+Frame)
+Sample
+Size
+CMS
+Payment
+for HCCs in
+Audited
+High-Risk
+Groups
+(for Sampled
+Enrollee-
+Years)
+Number of
+Sampled
+Enrollee-
+Years With
+Unvalidated
+HCCs
+Net
+Overpayment
+for
+Unvalidated
+HCCs (for
+Sampled
+Enrollee-
+Years)
+1 – Acute
+stroke 5,763 $15,197,317 30 $75,350 30 $70,174
+2 – Acute
+heart attack 4,147 9,284,489 30 67,159 29 51,251
+3 – Acute
+stroke/acute
+heart attack
+combination 70 325,496 30 135,234 30 113,962
+4 – Embolism 1,948 5,448,418 30 100,270 25 76,777
+5 – Vascular
+claudication 2,721 6,619,003 30 71,518 6 15,125
+6 – Major
+depressive
+disorder 3,804 10,892,073 30 84,176 10 25,180
+Totals for
+Statistical
+Sample 18,453 $47,766,796 180 $533,707 130 $352,469
+7 – Potentially
+miskeyed
+diagnoses 30 161,232 30 161,232 27 127,826
+Totals – All 18,483 $47,928,028 210 $694,939 157 $480,295
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 43
+Table 5: Estimated Net Overpayments in the Sampling Frame
+(Limits Calculated at the 90-Percent Confidence Level)
+Estimated Net
+Overpayment for
+Statistically Sampled
+High-Risk Groups
+Overpayment for
+High-Risk Group With
+Potentially Miskeyed
+Diagnosis Codes
+Total
+Estimated Net
+Overpayments
+Point estimate $30,380,815 $127,826 $30,508,641
+Lower limit 27,260,354 127,826 27,388,180
+Upper limit 33,501,275 127,826 33,629,101
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 44
+APPENDIX E: FEDERAL REGULATIONS REGARDING COMPLIANCE PROGRAMS
+THAT MEDICARE ADVANTAGE ORGANIZATIONS MUST FOLLOW
+Federal regulations (42 CFR § 422.503(b)) state:
+Any entity seeking to contract as an MA organization must . . . .
+(4) Have administrative and management arrangements satisfactory to CMS,
+as demonstrated by at least the following . . . .
+(vi) Adopt and implement an effective compliance program, which must
+include measures that prevent, detect, and correct non-compliance
+with CMS’ program requirements as well as measures that prevent,
+detect, and correct fraud, waste, and abuse. The compliance
+program must, at a minimum, include the following core
+requirements:
+(A) Written policies, procedures, and standards of conduct that—
+(1) Articulate the organization’s commitment to comply with all
+applicable Federal and State standards;
+(2) Describe compliance expectations as embodied in the
+standards of conduct;
+(3) Implement the operation of the compliance program;
+(4) Provide guidance to employees and others on dealing with
+potential compliance issues;
+(5) Identify how to communicate compliance issues to
+appropriate compliance personnel;
+(6) Describe how potential compliance issues are investigated and
+resolved by the organization; and
+(7) Include a policy of non-intimidation and non-retaliation for
+good faith participation in the compliance program, including
+but not limited to reporting potential issues, investigating
+issues, conducting self-evaluations, audits and remedial
+actions, and reporting to appropriate officials. . . .
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice (H6609)
+Submitted to CMS (A-05-19-00013) 45
+(F) Establishment and implementation of an effective system for
+routine monitoring and identification of compliance risks. The
+system should include internal monitoring and audits and, as
+appropriate, external audits, to evaluate the MA organization,
+including first tier entities’, compliance with CMS requirements
+and the overall effectiveness of the compliance program.
+(G) Establishment and implementation of procedures and a system
+for promptly responding to compliance issues as they are raised,
+investigating potential compliance problems as identified in the
+course of self-evaluations and audits, correcting such problems
+promptly and thoroughly to reduce the potential for recurrence,
+and ensure ongoing compliance with CMS requirements.
+(1) If the MA organization discovers evidence of misconduct
+related to payment or delivery of items or services under the
+contract, it must conduct a timely, reasonable inquiry into
+that conduct.
+(2) The MA organization must conduct appropriate corrective
+actions (for example, repayment of overpayments,
+disciplinary actions against responsible employees) in
+response to the potential violation referenced in paragraph
+(b)(4)(vi)(G)(1) of this section.
+(3) The MA organization should have procedures to voluntarily
+self-report potential fraud or misconduct related to the MA
+program to CMS or its designee.
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 46
+APPENDIX F: DETAILS OF POTENTIALLY MISKEYED DIAGNOSIS CODES
+Table 6: Potentially Miskeyed Diagnosis Codes and Associated Overpayments
+Number of
+Sampled
+Enrollee-
+Years
+One Diagnosis for a Condition
+(Determined To Be Incorrect)
+Multiple Diagnoses for a
+Condition (Not Reviewed)
+Overpayment
+Diagnosis
+Code
+Diagnosis Code
+Description
+Hierarchical
+Condition Category
+That Was Not
+Validated
+Diagnosis
+Code
+Diagnosis Code
+Description
+4 482.0
+Pneumonia due
+to Klebsiella
+pneumoniae
+Aspiration and
+Specified Bacterial
+Pneumonias 428.0
+Congestive heart
+failure,
+unspecified $14,213
+2 714.9
+Unspecified
+inflammatory
+polyarthropathy
+Rheumatoid Arthritis
+and Inflammatory
+Connective Tissue
+Disease 174.9
+Malignant
+neoplasm of
+breast (female),
+unspecified 6,312
+2 205.00
+Acute myeloid
+leukemia,
+without mention
+of having
+achieved
+remission
+Metastatic Cancer
+and Acute Leukemia 250.00
+Diabetes mellitus
+without mention
+of complications,
+type II or
+unspecified type,
+not stated as
+uncontrolled 33,758
+2 441.00
+Dissection of
+aorta,
+unspecified site
+Vascular Disease
+With Complications 414.00
+Coronary
+atherosclerosis
+of unspecified
+type of vessel,
+native or graft 6,500
+2 441.01
+Dissection of
+aorta, thoracic
+Vascular Disease
+With Complications 414.01
+Coronary
+atherosclerosis
+of native
+coronary artery 3,916
+2 E32.9
+Disease of
+thymus,
+unspecified
+Other Significant
+Endocrine and
+Metabolic Disorders F32.9
+Major depressive
+disorder, single
+episode,
+unspecified 2,749
+1 249.20
+Secondary
+diabetes mellitus
+with
+hyperosmolarity,
+not stated as
+uncontrolled, or
+unspecified
+Diabetes With Acute
+Complications 294.20
+Dementia,
+unspecified,
+without
+behavioral
+disturbance 0
+1 I24.9
+Acute ischemic
+heart disease,
+unspecified
+Unstable Angina and
+Other Acute Ischemic
+Heart Disease I42.9
+Cardiomyopathy,
+unspecified 942
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 47
+Number of
+Sampled
+Enrollee-
+Years
+One Diagnosis for a Condition
+(Determined To Be Incorrect)
+Multiple Diagnoses for a
+Condition (Not Reviewed)
+Overpayment
+Diagnosis
+Code
+Diagnosis Code
+Description
+Hierarchical
+Condition Category
+That Was Not
+Validated
+Diagnosis
+Code
+Diagnosis Code
+Description
+1 493.20
+Chronic
+obstructive
+asthma,
+unspecified
+Chronic Obstructive
+Pulmonary Disease 493.02
+Extrinsic asthma
+with (acute)
+exacerbation $3,029
+1 200.00
+Reticulosarcoma,
+unspecified site,
+extranodal and
+solid organ sites
+Lymphatic, Head and
+Neck, Brain, and
+Other Major Cancers
+(Version 12 model)
+and Lymphoma and
+Other Cancers
+(Version 22 model) 250.00
+Diabetes mellitus
+without mention
+of complication,
+type II or
+unspecified type,
+not stated as
+uncontrolled 6,238
+1 205.02
+Acute myeloid
+leukemia, in
+relapse
+Metastatic Cancer
+and Acute Leukemia 250.02
+Diabetes mellitus
+without mention
+of complication,
+type II or
+unspecified type,
+uncontrolled 20,175
+1 205.80
+Other myeloid
+leukemia,
+without mention
+of having
+achieved
+remission
+Lung, Upper
+Digestive Tract, and
+Other Severe Cancers
+(Version 12 Model)
+and Lung and Other
+Severe Cancers
+(Version 22 Model) 250.80
+Diabetes with
+other specified
+manifestations,
+type II or
+unspecified type,
+not stated as
+uncontrolled 8,371
+1 402.01
+Malignant
+hypertensive
+heart disease
+with heart failure
+Congestive Heart
+Failure 402.10
+Benign
+hypertensive
+heart disease
+without heart
+failure 5,463
+1 433.01
+Occlusion and
+stenosis of
+basilar artery
+with cerebral
+infarction
+Ischemic or
+Unspecified Stroke 433.10
+Occlusion and
+stenosis of
+carotid artery
+without mention
+of cerebral
+infarction 2,460
+1 707.01
+Pressure ulcer,
+elbow
+Decubitus Ulcer of
+Skin 707.10
+Ulcer of lower
+limb, unspecified 6,470
+1 707.21
+Pressure ulcer,
+stage I
+Decubitus Ulcer of
+Skin 707.12 Ulcer of calf $4,107
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 48
+Number of
+Sampled
+Enrollee-
+Years
+One Diagnosis for a Condition
+(Determined To Be Incorrect)
+Multiple Diagnoses for a
+Condition (Not Reviewed)
+Overpayment
+Diagnosis
+Code
+Diagnosis Code
+Description
+Hierarchical
+Condition Category
+That Was Not
+Validated
+Diagnosis
+Code
+Diagnosis Code
+Description
+1 174.9
+Malignant
+neoplasm of
+breast (female),
+unspecified
+Breast, Prostate,
+Colorectal and Other
+Cancers and Tumors
+(Version 12 Model)
+and Breast, Prostate,
+and Other Cancers
+and Tumors (Version
+22 Model) 714.9
+Unspecified
+inflammatory
+polyarthritis 1,558
+1 802.5
+Open fracture of
+malar and
+maxillary bones Major Head Injury 805.2
+Closed fracture
+of dorsal
+[thoracic]
+vertebra without
+mention of spinal
+cord injury 1,375
+1 I24.8
+Other forms of
+acute ischemic
+heart disease
+Unstable Angina and
+Other Acute Ischemic
+Heart Disease I42.8
+Other cardio-
+myopathies 190
+27 $127,826
+Table 7: Hierarchical Condition Categories (HCCs) That Were Not Validated,
+but We Found Support for an HCC for a Less Severe Manifestation of the
+Related-Disease Group
+Count of
+Sampled
+Enrollee-
+Years
+More Severe
+Hierarchical Condition Category
+That Was Not Validated
+Less Severe
+Hierarchical Condition Category
+That Was Supported
+3
+Vascular Disease With
+Complications Vascular Disease
+2 Decubitus Ulcer of Skin Chronic Ulcer of Skin, Except Decubitus
+1
+Metastatic Cancer and Acute
+Leukemia Lymphoma and Other Cancers
+1 Diabetes With Acute Complications Diabetes With Chronic Complications
+1
+Aspiration and Specified Bacterial
+Pneumonias
+Pneumococcal Pneumonia, Emphysema,
+Lung Abscess
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 49
+APPENDIX G: HUMANACHOICE COMMENTS
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 50
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 51
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 52
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 53
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 54
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 55
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 56
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 57
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 58
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 59
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 60
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 61
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 62
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 63
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 64
+Medicare Advantage Compliance Audit of Specific Diagnosis Codes That HumanaChoice, (H6609)
+Submitted to CMS (A-05-19-00013) 65
+

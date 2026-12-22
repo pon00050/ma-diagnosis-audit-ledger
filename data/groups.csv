@@ -1,0 +1,340 @@
+report_no,group_as_written,sampled,unsupported,page,path
+A-07-17-01170,Acute stroke,52,48,4,hand
+A-07-17-01170,Major depressive disorder,166,27,4,hand
+A-02-18-01028,Acute Stroke,56,56,30,A
+A-02-18-01028,Acute Heart Attack,30,28,30,A
+A-02-18-01028,Acute Stroke/ Acute Heart Attack Combination,24,24,30,A
+A-02-18-01028,Embolism,30,19,30,A
+A-02-18-01028,Vascular Claudication,30,7,30,A
+A-02-18-01028,Major Depressive Disorder,30,16,30,A
+A-02-18-01028,Potentially Miskeyed Diagnoses,48,38,30,A
+A-07-19-01187,Acute stroke,30,26,38,A
+A-07-19-01187,Acute heart attack,30,25,38,A
+A-07-19-01187,Acute stroke/acute heart attack combination,9,9,38,A
+A-07-19-01187,Embolism,30,19,38,A
+A-07-19-01187,Vascular claudication,30,8,38,A
+A-07-19-01187,Major depressive disorder,30,6,38,A
+A-07-19-01187,Potentially mis-keyed diagnoses,44,30,38,A
+A-07-17-01173,Acute stroke,98,96,15,hand
+A-07-17-01173,Acute heart attack,71,69,16,hand
+A-07-17-01173,Embolism,34,28,17,hand
+A-07-17-01173,Vascular claudication,30,6,18,hand
+A-07-17-01173,Major depressive disorder,12,3,18,hand
+A-07-17-01173,Potentially mis-keyed diagnosis codes,30,24,19,hand
+A-07-19-01188,Acute stroke,30,28,47,A
+A-07-19-01188,Acute heart attack,30,26,47,A
+A-07-19-01188,Acute stroke / acute heart attack combination,6,6,47,A
+A-07-19-01188,Major depressive disorder,30,5,47,A
+A-07-19-01188,Embolism,30,14,47,A
+A-07-19-01188,Vascular claudication,30,7,47,A
+A-07-19-01188,Lung cancer,30,26,47,A
+A-07-19-01188,Breast cancer,30,28,47,A
+A-07-19-01188,Colon cancer,30,28,47,A
+A-07-19-01188,Potentially Mis-keyed Diagnoses,34,26,47,A
+A-02-18-01029,Acute Stroke,49,49,37,A
+A-02-18-01029,Acute Heart Attack,30,30,37,A
+A-02-18-01029,Acute Stroke/ Acute Heart Attack Combination,11,11,37,A
+A-02-18-01029,Embolism,30,27,37,A
+A-02-18-01029,Vascular Claudication,35,4,37,A
+A-02-18-01029,Major Depressive Disorder,45,4,37,A
+A-02-18-01029,Potentially Mis-keyed Diagnoses,40,30,37,A
+A-01-19-00500,Acute Stroke,30,24,38,A
+A-01-19-00500,Acute Heart Attack,30,27,38,A
+A-01-19-00500,Acute Stroke/ Acute Heart Attack Combination,4,3,38,A
+A-01-19-00500,Embolism,30,23,38,A
+A-01-19-00500,Vascular Claudication,30,8,38,A
+A-01-19-00500,Major Depressive Disorder,30,16,38,A
+A-01-19-00500,Potentially Mis-keyed Diagnoses,58,53,38,A
+A-06-18-05002,Acute stroke,54,52,36,A
+A-06-18-05002,Acute heart attack,30,26,36,A
+A-06-18-05002,Acute stroke / acute heart attack combination,18,18,36,A
+A-06-18-05002,Major depressive disorder,30,1,36,A
+A-06-18-05002,Embolism,30,22,36,A
+A-06-18-05002,Vascular claudication,58,9,36,A
+A-06-18-05002,Potentially mis-keyed diagnoses,22,16,36,A
+A-02-20-01009,Acute Stroke,30,29,42,A
+A-02-20-01009,Acute Heart Attack,30,30,42,A
+A-02-20-01009,Embolism,30,23,42,A
+A-02-20-01009,Vascular Claudication,30,7,42,A
+A-02-20-01009,Lung Cancer,30,29,42,A
+A-02-20-01009,Breast Cancer,30,30,42,A
+A-02-20-01009,Colon Cancer,30,28,42,A
+A-02-20-01009,Prostate Cancer,30,29,42,A
+A-02-20-01009,Major Depressive Disorder,30,1,42,A
+A-04-19-07084,Major Depressive Disorder,71,13,40,A
+A-04-19-07084,Acute Stroke,30,28,40,A
+A-04-19-07084,Acute Heart Attack,30,28,40,A
+A-04-19-07084,Acute Stroke / Acute Heart Attack Combination,9,9,40,A
+A-04-19-07084,Vascular Claudication,30,13,40,A
+A-04-19-07084,Embolism,30,23,40,A
+A-04-19-07084,Potentially Mis-keyed Diagnoses,50,39,40,A
+A-09-20-03009,Acute stroke,36,34,42,A
+A-09-20-03009,Acute heart attack,30,30,42,A
+A-09-20-03009,Acute stroke/acute heart attack combination,4,4,42,A
+A-09-20-03009,Embolism,30,21,42,A
+A-09-20-03009,Vascular claudication,30,7,42,A
+A-09-20-03009,Major depressive disorder,30,2,42,A
+A-09-20-03009,Potentially mis-keyed diagnoses,19,13,42,A
+A-03-19-00001,Acute Stroke,30,29,37,A
+A-03-19-00001,Acute Heart Attack,30,30,37,A
+A-03-19-00001,Embolism,30,23,37,A
+A-03-19-00001,Vascular Claudication,30,8,37,A
+A-03-19-00001,Major Depressive Disorder,30,8,37,A
+A-03-19-00001,Potentially Mis-Keyed Diagnoses,76,62,37,A
+A-07-19-01195,Acute stroke,30,29,44,A
+A-07-19-01195,Acute heart attack,30,30,44,A
+A-07-19-01195,Embolism,30,28,44,A
+A-07-19-01195,Vascular claudication,30,5,44,A
+A-07-19-01195,Major depressive disorder,30,7,44,A
+A-07-19-01195,Lung cancer,30,26,44,A
+A-07-19-01195,Breast cancer,30,30,44,A
+A-07-19-01195,Colon cancer,30,28,44,A
+A-07-19-01195,Prostate cancer,30,27,44,A
+A-05-19-00039,Major depressive disorder,30,2,45,A
+A-05-19-00039,Acute stroke,30,30,45,A
+A-05-19-00039,Acute heart attack,30,28,45,A
+A-05-19-00039,Embolism,30,27,45,A
+A-05-19-00039,Vascular claudication,30,4,45,A
+A-05-19-00039,Lung cancer,30,29,45,A
+A-05-19-00039,Breast cancer,30,30,45,A
+A-05-19-00039,Colon cancer,30,29,45,A
+A-05-19-00039,Prostate cancer,30,28,45,A
+A-09-19-03001,Acute stroke,30,28,45,A
+A-09-19-03001,Acute heart attack,30,23,45,A
+A-09-19-03001,Acute stroke/acute heart attack combination,9,9,45,A
+A-09-19-03001,Embolism,30,25,45,A
+A-09-19-03001,Vascular claudication,30,7,45,A
+A-09-19-03001,Major depressive disorder,41,2,45,A
+A-09-19-03001,Potentially mis-keyed diagnoses,26,23,45,A
+A-01-20-00500,Acute stroke,30,30,40,A
+A-01-20-00500,Acute heart attack,30,27,40,A
+A-01-20-00500,Major depressive disorder,30,9,40,A
+A-01-20-00500,Embolism,30,28,40,A
+A-01-20-00500,Vascular claudication,30,7,40,A
+A-01-20-00500,Lung cancer,30,27,40,A
+A-01-20-00500,Breast cancer,30,30,40,A
+A-01-20-00500,Colon cancer,30,28,40,A
+A-01-20-00500,Prostate cancer,30,26,40,A
+A-07-19-01193,Acute stroke,30,26,52,A
+A-07-19-01193,Acute heart attack,30,29,52,A
+A-07-19-01193,Acute stroke /acute heart attack combination,9,9,52,A
+A-07-19-01193,Major depressive disorder,30,1,52,A
+A-07-19-01193,Embolism,30,25,52,A
+A-07-19-01193,Vascular claudication,30,3,52,A
+A-07-19-01193,Lung cancer,30,23,52,A
+A-07-19-01193,Breast cancer,30,27,52,A
+A-07-19-01193,Colon cancer,30,27,52,A
+A-07-19-01193,Prostate cancer,30,25,52,A
+A-09-21-03011,Acute stroke,30,30,45,A
+A-09-21-03011,Acute heart attack,30,30,45,A
+A-09-21-03011,Embolism,30,27,45,A
+A-09-21-03011,Vascular claudication,30,14,45,A
+A-09-21-03011,Major depressive disorder,30,8,45,A
+A-09-21-03011,Lung cancer,30,27,45,A
+A-09-21-03011,Breast cancer,30,30,45,A
+A-09-21-03011,Colon cancer,30,29,45,A
+A-09-21-03011,Prostate cancer,30,29,45,A
+A-02-20-01008,Major depressive disorder,40,4,43,A
+A-02-20-01008,Acute stroke,30,28,43,A
+A-02-20-01008,Vascular claudication,30,6,43,A
+A-02-20-01008,Breast cancer,30,25,43,A
+A-02-20-01008,Colon cancer,30,26,43,A
+A-02-20-01008,Prostate cancer,30,21,43,A
+A-02-20-01008,Lung cancer,30,22,43,A
+A-02-20-01008,Acute heart attack,30,29,43,A
+A-02-20-01008,Embolism,30,22,43,A
+A-07-19-01192,Acute stroke,30,29,52,A
+A-07-19-01192,Acute heart attack,30,29,52,A
+A-07-19-01192,Major depressive disorder,60,3,52,A
+A-07-19-01192,Embolism,30,22,52,A
+A-07-19-01192,Vascular claudication,30,7,52,A
+A-07-19-01192,Lung cancer,30,28,52,A
+A-07-19-01192,Breast cancer,30,28,52,A
+A-07-19-01192,Colon cancer,30,28,52,A
+A-07-19-01192,Prostate cancer,30,26,52,A
+A-05-19-00013,Acute stroke,30,30,48,A
+A-05-19-00013,Acute heart attack,30,29,48,A
+A-05-19-00013,Acute stroke/acute heart attack combination,30,30,48,A
+A-05-19-00013,Embolism,30,25,48,A
+A-05-19-00013,Vascular claudication,30,6,48,A
+A-05-19-00013,Major depressive disorder,30,10,48,A
+A-05-19-00013,Potentially miskeyed diagnoses,30,27,48,A
+A-03-20-00001,Acute stroke,30,30,37,A
+A-03-20-00001,Acute heart attack,30,30,37,A
+A-03-20-00001,Embolism,30,22,37,A
+A-03-20-00001,Vascular claudication,30,1,37,A
+A-03-20-00001,Lung cancer,30,27,37,A
+A-03-20-00001,Breast cancer,30,30,37,A
+A-03-20-00001,Colon cancer,30,30,37,A
+A-03-20-00001,Prostate cancer,30,29,37,A
+A-03-20-00001,Major depressive disorder,30,6,37,A
+A-07-20-01202,Acute stroke,30,30,45,A
+A-07-20-01202,Acute myocardial infarction,30,30,45,A
+A-07-20-01202,Embolism,30,27,45,A
+A-07-20-01202,Lung cancer,30,28,45,A
+A-07-20-01202,Breast cancer,30,29,45,A
+A-07-20-01202,Colon cancer,30,30,45,A
+A-07-20-01202,Prostate cancer,30,28,45,A
+A-07-20-01197,Acute stroke,30,30,40,A
+A-07-20-01197,Acute myocardial infarction,30,30,40,A
+A-07-20-01197,Embolism,30,25,40,A
+A-07-20-01197,Lung cancer,31,29,40,A
+A-07-20-01197,Breast cancer,30,29,40,A
+A-07-20-01197,Colon cancer,30,29,40,A
+A-07-20-01197,Prostate cancer,30,26,40,A
+A-01-18-00504,Acute Stroke,30,30,46,A
+A-01-18-00504,Acute Heart Attack,30,30,46,A
+A-01-18-00504,Acute Stroke/Acute Heart Attack Combination,30,30,46,A
+A-01-18-00504,Embolism,30,24,46,A
+A-01-18-00504,Vascular Claudication,30,7,46,A
+A-01-18-00504,Major Depressive Disorder,30,6,46,A
+A-01-18-00504,Potentially Mis-keyed Diagnoses,30,28,46,A
+A-06-19-05002,Acute stroke,30,29,40,A
+A-06-19-05002,Acute heart attack,30,28,40,A
+A-06-19-05002,Major depressive disorder,30,8,40,A
+A-06-19-05002,Embolism,30,24,40,A
+A-06-19-05002,Vascular claudication,30,12,40,A
+A-06-19-05002,Lung cancer,30,24,40,A
+A-06-19-05002,Breast cancer,30,27,40,A
+A-06-19-05002,Colon cancer,30,28,40,A
+A-06-19-05002,Prostate cancer,30,28,40,A
+A-06-19-05002,Potentially mis-keyed diagnoses,15,12,40,A
+A-07-20-01198,Acute stroke,30,30,42,A
+A-07-20-01198,Acute myocardial infarction,30,29,42,A
+A-07-20-01198,Embolism,30,20,42,A
+A-07-20-01198,Lung cancer,30,28,42,A
+A-07-20-01198,Breast cancer,30,28,42,A
+A-07-20-01198,Colon cancer,30,30,42,A
+A-07-20-01198,Prostate cancer,30,24,42,A
+A-07-19-01194,Acute stroke,30,30,42,A
+A-07-19-01194,Acute heart attack,30,29,42,A
+A-07-19-01194,Embolism,30,27,42,A
+A-07-19-01194,Lung cancer,30,30,42,A
+A-07-19-01194,Breast cancer,30,30,42,A
+A-07-19-01194,Colon cancer,30,29,42,A
+A-07-19-01194,Prostate cancer,30,28,42,A
+A-07-19-01194,Potentially mis- keyed diagnoses,37,27,42,A
+A-05-22-00020,Acute stroke,30,29,49,A
+A-05-22-00020,Acute myocardial infarction,30,28,49,A
+A-05-22-00020,Embolism,30,26,49,A
+A-05-22-00020,Lung cancer,30,26,49,A
+A-05-22-00020,Breast cancer,30,29,49,A
+A-05-22-00020,Colon cancer,30,30,49,A
+A-05-22-00020,Prostate cancer,30,28,49,A
+A-05-22-00020,Sepsis,30,17,49,A
+A-05-22-00020,Pressure Ulcer,29,9,49,A
+A-02-22-01001,Acute stroke,30,30,48,A
+A-02-22-01001,Acute myocardial infarction,30,30,48,A
+A-02-22-01001,Embolism,30,25,48,A
+A-02-22-01001,Sepsis,30,9,48,A
+A-02-22-01001,Lung cancer,30,26,48,A
+A-02-22-01001,Breast cancer,30,27,48,A
+A-02-22-01001,Colon cancer,30,29,48,A
+A-02-22-01001,Prostate cancer,30,26,48,A
+A-04-21-07095,Major depressive disorder,30,1,41,A
+A-04-21-07095,Vascular claudication,30,3,41,A
+A-04-21-07095,Acute stroke,30,30,41,A
+A-04-21-07095,Colon cancer,30,27,41,A
+A-04-21-07095,Breast cancer,30,27,41,A
+A-04-21-07095,Prostate cancer,30,24,41,A
+A-04-21-07095,Acute heart attack,30,29,41,A
+A-04-21-07095,Embolism,30,26,41,A
+A-04-21-07095,Lung cancer,41,37,41,A
+A-06-20-02000,Acute stroke,30,30,44,A
+A-06-20-02000,Acute myocardial infarction,30,28,44,A
+A-06-20-02000,Embolism,30,24,44,A
+A-06-20-02000,Lung cancer,30,29,44,A
+A-06-20-02000,Breast cancer,30,28,44,A
+A-06-20-02000,Colon cancer,30,30,44,A
+A-06-20-02000,Prostate cancer,30,23,44,A
+A-07-22-01209,Acute stroke,30,30,44,A
+A-07-22-01209,Acute myocardial infarction,30,30,44,A
+A-07-22-01209,Embolism,30,25,44,A
+A-07-22-01209,Lung cancer,30,29,44,A
+A-07-22-01209,Breast cancer,30,30,44,A
+A-07-22-01209,Colon cancer,30,30,44,A
+A-07-22-01209,Prostate cancer,30,29,44,A
+A-07-22-01209,Ovarian cancer,30,29,44,A
+A-07-22-01209,Sepsis,30,13,44,A
+A-07-22-01209,Pressure Ulcer,24,9,44,A
+A-02-22-01020,Acute stroke,30,29,46,hand
+A-02-22-01020,Acute myocardial infarction,30,28,46,hand
+A-02-22-01020,Embolism,30,26,46,hand
+A-02-22-01020,Sepsis,30,14,46,hand
+A-02-22-01020,Pressure Ulcer,30,11,46,hand
+A-02-22-01020,Lung cancer,30,24,46,hand
+A-02-22-01020,Breast cancer,30,30,46,hand
+A-02-22-01020,Colon cancer,30,29,46,hand
+A-02-22-01020,Prostate cancer,30,29,46,hand
+A-02-22-01020,Ovarian cancer,30,29,46,hand
+A-06-21-02001,Acute stroke,30,29,45,A
+A-06-21-02001,Acute myocardial infarction,30,29,45,A
+A-06-21-02001,Embolism,30,28,45,A
+A-06-21-02001,Sepsis,30,17,45,A
+A-06-21-02001,Lung cancer,30,29,45,A
+A-06-21-02001,Breast cancer,30,29,45,A
+A-06-21-02001,Colon cancer,30,30,45,A
+A-06-21-02001,Prostate cancer,30,27,45,A
+A-07-22-01207,Acute stroke,30,30,36,A
+A-07-22-01207,Acute myocardial infarction,30,30,36,A
+A-07-22-01207,Embolism,30,29,36,A
+A-07-22-01207,Lung cancer,30,30,36,A
+A-07-22-01207,Breast cancer,30,28,36,A
+A-07-22-01207,Colon cancer,30,29,36,A
+A-07-22-01207,Prostate cancer,30,30,36,A
+A-07-22-01207,Sepsis,30,27,36,A
+A-07-22-01207,Pressure ulcer,31,14,36,A
+A-03-22-00004,Acute stroke,30,29,46,A
+A-03-22-00004,Acute myocardial infarction,30,30,46,A
+A-03-22-00004,Embolism,30,26,46,A
+A-03-22-00004,Sepsis,30,15,46,A
+A-03-22-00004,Pressure ulcer,30,11,46,A
+A-03-22-00004,Lung cancer,30,23,46,A
+A-03-22-00004,Breast cancer,30,30,46,A
+A-03-22-00004,Colon cancer,30,30,46,A
+A-03-22-00004,Prostate cancer,30,23,46,A
+A-03-22-00004,Ovarian cancer,16,15,46,A
+A-07-22-01208,Acute stroke,30,30,44,A
+A-07-22-01208,Acute myocardial infarction,30,27,44,A
+A-07-22-01208,Embolism,30,26,44,A
+A-07-22-01208,Lung cancer,30,27,44,A
+A-07-22-01208,Breast cancer,30,30,44,A
+A-07-22-01208,Colon cancer,30,29,44,A
+A-07-22-01208,Prostate cancer,30,26,44,A
+A-07-22-01208,Ovarian cancer,30,28,44,A
+A-07-22-01208,Sepsis,30,14,44,A
+A-07-22-01208,Pressure ulcer,30,15,44,A
+A-02-23-01020,Acute stroke,100,97,8,hand
+A-05-24-00010,Acute stroke,20,20,48,A
+A-05-24-00010,Acute myocardial infarction,20,19,48,A
+A-05-24-00010,Embolism,20,16,48,A
+A-05-24-00010,Lung cancer,20,18,48,A
+A-05-24-00010,Breast cancer,20,19,48,A
+A-05-24-00010,Colon cancer,20,19,48,A
+A-05-24-00010,Prostate cancer,20,16,48,A
+A-05-24-00010,Ovarian cancer,20,19,48,A
+A-05-24-00010,Sepsis,20,13,48,A
+A-05-24-00010,Pressure Ulcer,20,9,48,A
+A-05-24-00010,Potentially mis-keyed diagnoses,20,10,48,A
+A-07-24-01214,Acute stroke,20,19,44,A
+A-07-24-01214,Acute myocardial infarction,20,19,44,A
+A-07-24-01214,Embolism,20,16,44,A
+A-07-24-01214,Lung cancer,20,15,44,A
+A-07-24-01214,Breast cancer,20,20,44,A
+A-07-24-01214,Colon cancer,20,20,44,A
+A-07-24-01214,Prostate cancer,20,18,44,A
+A-07-24-01214,Ovarian cancer,20,19,44,A
+A-07-24-01214,Sepsis,20,6,44,A
+A-07-24-01214,Pressure ulcer,20,9,44,A
+A-07-24-01214,Potentially mis-keyed diagnoses,50,22,44,A
+A-07-24-01215,Acute stroke,20,19,43,A
+A-07-24-01215,Acute myocardial infarction,20,17,43,A
+A-07-24-01215,Embolism,20,15,43,A
+A-07-24-01215,Lung cancer,20,18,43,A
+A-07-24-01215,Breast cancer,20,18,43,A
+A-07-24-01215,Colon cancer,20,18,43,A
+A-07-24-01215,Prostate cancer,20,19,43,A
+A-07-24-01215,Ovarian cancer,20,18,43,A
+A-07-24-01215,Sepsis,20,7,43,A
+A-07-24-01215,Pressure ulcer,20,5,43,A
+A-07-24-01215,Potentially mis-keyed diagnoses,30,18,43,A

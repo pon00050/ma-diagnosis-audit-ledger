@@ -1,0 +1,66 @@
+# Sensitivity classification
+
+Every organization named on the site or in the data, with its source and class. Classes:
+
+- **public-record fact**: named in a public HHS-OIG audit report, with OIG's finding stated neutrally and the
+  organization's own response quoted from the same report.
+- **needs review**: accurate as far as the record shows, but its wording or context should be checked before publication.
+- **remove**: must not be published.
+
+No individual person is named anywhere in the ledger. OIG officials are not named. The ledger does not cite the
+commentary that prompted it.
+
+| organization | contract | report | class | note |
+|---|---|---|---|---|
+| Essence Healthcare, Inc. | H2610 | [A-07-17-01170](https://oig.hhs.gov/reports/all/2019/some-diagnosis-codes-that-essence-healthcare-inc-submitted-to-cms-did-not-comply-with-federal-requirements/) | public-record fact | response: agreed (quoted, p.4) |
+| Blue Cross Blue Shield of Michigan | H9572 | [A-02-18-01028](https://oig.hhs.gov/reports/all/2021/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-blue-cross-blue-shield-of-michigan-contract-h9572-submitted-to-cms/) | public-record fact | response: agreed (quoted, p.4) |
+| Anthem Community Insurance Company, Inc. | H3655 | [A-07-19-01187](https://oig.hhs.gov/reports/all/2021/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-anthem-community-insurance-company-inc-contract-h3655-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Coventry Health Care of Missouri, Inc. | H2663 | [A-07-17-01173](https://oig.hhs.gov/reports/all/2021/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-coventry-health-care-of-missouri-inc-contract-h2663-submitted-to-cms/) | public-record fact | response: concurred in part (quoted, p.4) |
+| UPMC Health Plan, Inc. | H3907 | [A-07-19-01188](https://oig.hhs.gov/reports/all/2021/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-upmc-health-plan-inc-contract-h3907-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Healthfirst Health Plan, Inc. | H3359 | [A-02-18-01029](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-healthfirst-health-plan-inc-contract-h3359-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.28) |
+| Tufts Health Plan | H2256 | [A-01-19-00500](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-tufts-health-plan-contract-h2256-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Peoples Health Network | H1961 | [A-06-18-05002](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-peoples-health-network-contract-h1961-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Cariten Health Plan, Inc. | H4461 | [A-02-20-01009](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-cariten-health-plan-inc-contract-h4461-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| WellCare of Florida, Inc. | H1032 | [A-04-19-07084](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-wellcare-of-florida-inc-contract-h1032-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| Regence BlueCross BlueShield of Oregon | H3817 | [A-09-20-03009](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-regence-bluecross-blueshield-of-oregon-contract-h3817-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Highmark Senior Health Company | H3916 | [A-03-19-00001](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-highmark-senior-health-company-contract-h3916-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| BlueCross BlueShield of Tennessee, Inc. | H7917 | [A-07-19-01195](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-bluecross-blueshield-of-tennessee-inc-contract-h7917-submitted-to-cms/) | public-record fact | response: concurred in part (quoted, p.4) |
+| HumanaChoice | R5826 | [A-05-19-00039](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humanachoice-contract-r5826-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| California Physicians' Service, Inc. | H0504 | [A-09-19-03001](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-california-physicians-service-inc-contract-h0504-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| BCBS of Rhode Island | H4152 | [A-01-20-00500](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-bcbs-of-rhode-island-contract-h4152-submitted-to-cms/) | public-record fact | response: concurred in part (quoted, p.4) |
+| Cigna-HealthSpring of Tennessee, Inc. | H4454 | [A-07-19-01193](https://oig.hhs.gov/reports/all/2022/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-cigna-healthspring-of-tennessee-inc-contract-h4454-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Geisinger Health Plan | H3954 | [A-09-21-03011](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-geisinger-health-plan-contract-h3954-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| MCS Advantage, Inc. | H5577 | [A-02-20-01008](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-mcs-advantage-inc-contract-h5577-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| Cigna-HealthSpring Life & Health Insurance Company, Inc. | H4513 | [A-07-19-01192](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-cigna-healthspring-life-health-insurance-company-inc-contract-h4513-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| HumanaChoice | H6609 | [A-05-19-00013](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humanachoice-contract-h6609-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Keystone Health Plan East, Inc. | H3952 | [A-03-20-00001](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-keystone-health-plan-east-inc-contract-h3952-submitted-to-cms/) | public-record fact | response: concurred in part (quoted, p.4) |
+| Excellus Health Plan, Inc. | H3351 | [A-07-20-01202](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-excellus-health-plan-inc-contract-h3351-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Presbyterian Health Plan, Inc. | H3204 | [A-07-20-01197](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-presbyterian-health-plan-inc-contract-h3204-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| Aetna, Inc. | H5521 | [A-01-18-00504](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-aetna-inc-contract-h5521-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.4) |
+| SelectCare of Texas, Inc. | H4506 | [A-06-19-05002](https://oig.hhs.gov/reports/all/2023/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-selectcare-of-texas-inc-contract-h4506-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| MediGold | H3668 | [A-07-20-01198](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-medigold-contract-h3668-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| Independent Health Association, Inc. | H3362 | [A-07-19-01194](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-independent-health-association-inc-contract-h3362-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| Humana Health Plan, Inc. | H2649 | [A-02-22-01001](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humana-health-plan-inc-contract-h2649-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| HealthAssurance, Pennsylvania, Inc. | H5522 | [A-05-22-00020](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-healthassurance-pennsylvania-inc-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.4) |
+| Triple-S Advantage, Inc. | H5774 | [A-04-21-07095](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-triple-s-advantage-inc-contract-h5774-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.22) |
+| Blue Care Network of Michigan | H5883 | [A-06-20-02000](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-blue-care-network-of-michigan-contract-h5883-submitted-to-cms/) | public-record fact | response: disagreed (quoted, p.21) |
+| UCare Minnesota | H2459 | [A-07-22-01209](https://oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-ucare-minnesota-contract-h2459-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.24) |
+| Coventry Health and Life Insurance Company | H1608 | [A-02-22-01020](https://oig.hhs.gov/reports/all/2025/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-coventry-health-and-life-insurance-company-contract-h1608-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.23) |
+| Humana Health Benefit of Louisiana | H1951 | [A-06-21-02001](https://oig.hhs.gov/reports/all/2025/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-humana-health-benefit-of-louisiana-contract-h1951-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.22) |
+| Blue Cross and Blue Shield of Alabama | H0104 | [A-07-22-01207](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-blue-cross-and-blue-shield-of-alabama-contract-h0104-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.21) |
+| Gateway Health Plan, Inc. | H5932 | [A-03-22-00004](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-gateway-health-plan-inc-contract-h5932-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.24) |
+| Priority Health | H2320 | [A-07-22-01208](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-priority-health-contract-h2320-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.22) |
+| 63 MA organizations (not named in the report) | — | [A-02-23-01020](https://oig.hhs.gov/reports/all/2026/cms-potentially-overpaid-medicare-advantage-organizations-462-million-based-on-certain-unsupported-acute-stroke-diagnosis-codes/) | public-record fact | response: CMS: no position (quoted, p.14) |
+| HumanaChoice | H5216 | [A-05-24-00010](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humanachoice-contract-h5216-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.25) |
+| UnitedHealthcare of Wisconsin, Inc. | H5253 | [A-07-24-01214](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-unitedhealthcare-of-wisconsin-inc-contract-h5253-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.24) |
+| UnitedHealthcare Benefits of Texas, Inc. | H0609 | [A-07-24-01215](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-unitedhealthcare-benefits-of-texas-inc-contract-h0609-submitted-to-cms/) | public-record fact | response: disagreed in part (quoted, p.24) |
+
+Organizations named only in `data/related.csv` (excluded reports) are named in the titles of public OIG reports: public-record fact.
+
+## Sentences reviewed for accusation beyond the record
+
+- The site never uses "fraud", "owed" or "overbilled" about a named plan. It says what OIG found ("the medical records
+  did not support the diagnosis codes") and quotes the plan's response beside it.
+- No ranking of plans: the by-audit table is sorted by issue date, and the page states that headline rates are not
+  comparable across plans.
+- No total of dollars across reports is computed or shown anywhere.

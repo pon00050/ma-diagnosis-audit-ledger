@@ -1,0 +1,9 @@
+toolkit_group,sampled,unsupported,stated_pct,page,source
+Acute stroke,945,908,96,3,"A-07-23-01213 p.3, Figure: Errors in High-Risk Groups as of November 2023"
+Acute heart attack,791,751,95,3,"A-07-23-01213 p.3"
+Embolism,754,593,79,3,"A-07-23-01213 p.3"
+Lung cancer,391,345,88,3,"A-07-23-01213 p.3"
+Breast cancer,390,373,96,3,"A-07-23-01213 p.3"
+Colon cancer,390,368,94,3,"A-07-23-01213 p.3"
+Prostate cancer,360,322,89,3,"A-07-23-01213 p.3"
+Potentially mis-keyed diagnosis codes,522,421,81,3,"A-07-23-01213 p.3"

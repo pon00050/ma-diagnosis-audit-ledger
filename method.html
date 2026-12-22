@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method</title><meta name="description" content="How the audits were enumerated, scoped, extracted and checked, and the full reconciliation with OIG&#x27;s toolkit.">
+<link rel="canonical" href="https://pon00050.github.io/ma-diagnosis-audit-ledger/method.html">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
+nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600}
+h1{font-size:1.9rem;line-height:1.2;margin:.6em 0 .2em} h2{font-size:1.3rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+p,li{max-width:72ch} a{color:var(--accent)}
+.sub{color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
+.stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
+.box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--tint);position:sticky;top:0;cursor:pointer;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--ok);font-weight:600} .warn{color:var(--warn);font-weight:600}
+details{margin:2px 0} summary{cursor:pointer;color:var(--accent)}
+.q{color:var(--muted);font-style:italic}
+code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font:13px/1.5 system-ui,sans-serif;border-top:1px solid var(--line)}
+</style>
+<script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head><body>
+<nav aria-label="Site"><a href="index.html">Ledger</a><a href="method.html" aria-current="page">Method</a><a href="corrections.html">Corrections</a><a href="about.html">About & disclosure</a><a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">Data &amp; code</a></nav>
+<main>
+
+<h1>Method</h1>
+<p class=sub>How the 42 audits were found, which were kept, how the figures were taken out, and how they were checked.</p>
+
+<h2>1. Enumeration: from OIG's own listing only</h2>
+<p>Every report came from <a href="https://oig.hhs.gov/reports/all/">oig.hhs.gov/reports/all/</a>, which is server-rendered. The filter names and values were read from the
+page's own form HTML. The text-search box was <b>not</b> used: it is ignored server-side, so a search result can never
+show that something is absent. All 293 pages of Audit-type reports (5,856 reports, every agency) were read at one request
+per second and cached. A title screen picked 58 candidates to <i>read</i>, and each report's own Objective section and
+sample design then decided scope. No report number was guessed.</p>
+<h3>Controls</h3>
+<ul>
+<li><b>Known-answer:</b> A-07-20-01198 (MediGold) and A-02-22-01001 (Humana H2649), fixed in advance, both found. No pre-2019 report of
+this design exists; older reports back to 1990 are in the listing.</li>
+<li><b>Null, fixed in advance: failed as specified.</b> CMS reports with a 1990 date range were expected to return 0 and returned 15.
+OIG really does hold 1990 reports; the control's assumption was wrong. It is recorded as failed, not re-specified. Supplementary
+nulls (CMS 1970–1979, a 2030 date range, an agency value not in the form) each return 0.</li>
+<li><b>Second paths:</b> the listing's own <code>managed-care</code> filter (the same 51 candidates), OIG's three work-plan series pages
+(every completed project is in the ledger; 3 active projects have no report yet), and a <code>site:oig.hhs.gov</code> search. No report was found only by a second path.</li>
+</ul>
+<p>Full log: <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/blob/main/data/enumeration_log.md"><code>data/enumeration_log.md</code></a>.</p>
+
+<h2>2. Scope: decided from each report's Objective and sample design</h2>
+<p>A report is in the ledger only if its Objective names selected, specific or high-risk diagnosis codes <b>and</b> its sample is drawn by
+high-risk group. That keeps the 2019–2026 "specific diagnosis codes" series and the 2026 national acute-stroke audit, whose whole sample is
+one high-risk group. It excludes the 2012–2013 risk-adjustment validation audits and eight 2021–2024 audits of "200 enrollees with at least one HCC".
+Their Objectives name no specific codes and their samples are not split by group. It also excludes a 2020 audit of codes from
+traditional-Medicare physicians. Each decision and its reason: <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/blob/main/data/scope.csv"><code>data/scope.csv</code></a>.</p>
+
+<h2>3. Extraction: by rule, two paths to each count</h2>
+<p>Each PDF was converted to text three ways with <code>pdftotext</code>: plain for prose, <code>-layout</code>, and <code>-raw</code>. The
+<code>-layout</code> mode scrambles most results tables, so it is kept for reference only. The <code>-raw</code> mode gives one row per group.
+The per-group counts come from each report's appendix "Sample Details and Results" table. A report is extracted automatically only when its group rows add up to its own
+headline ("for X of the Y sampled enrollee-years"). Some reports print one table per payment year; those are summed by group. A report that fails goes to a hand list and is read from the PDF page:
+<b>38 reports were extracted automatically, 4 by hand, 0 left unextracted.</b> A random sample of 3 automatic rows was
+checked against the PDF pages; all matched. Money is quoted exactly as stated, with its page. No model or AI call reads the reports.</p>
+
+<h2>4. Checks</h2>
+<p><code>tools/check.py</code> exits non-zero if any hard check fails:</p>
+<ul><li>the sha256 of every source file;</li>
+<li>the groups summing to the headline for every report;</li>
+<li>every rate recomputed from counts;</li>
+<li>every cited page existing, with each quote found on its page;</li>
+<li>every group name present in <code>data/group_map.csv</code>, which was written before extraction.</li></ul>
+<p>The group-map check caught a real parser bug before release (see <a href="corrections.html">corrections</a>).</p>
+
+<h2 id="reconciliation">5. Reconciliation with the toolkit (never graded, always published)</h2>
+<p>Only an exact match counts as a pass. Two filters were fixed before the data was seen: (a) reports issued on or before 2023-11-30;
+(b) reports whose payment years are all 2019 or earlier. The 65–75% band for "approximately 70 percent" was also fixed in advance.</p>
+<h3>Filter (a): issued on or before 2023-11-30</h3>
+<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody><tr><td>Acute stroke</td><td class=n>908 / 945</td><td class=n>908 / 945</td><td class=n>26</td><td class='ok'>exact match</td><td></td></tr><tr><td>Acute heart attack</td><td class=n>751 / 791</td><td class=n>751 / 791</td><td class=n>25</td><td class='ok'>exact match</td><td></td></tr><tr><td>Embolism</td><td class=n>593 / 754</td><td class=n>593 / 754</td><td class=n>25</td><td class='ok'>exact match</td><td></td></tr><tr><td>Lung cancer</td><td class=n>345 / 391</td><td class=n>345 / 391</td><td class=n>13</td><td class='ok'>exact match</td><td></td></tr><tr><td>Breast cancer</td><td class=n>373 / 390</td><td class=n>373 / 390</td><td class=n>13</td><td class='ok'>exact match</td><td></td></tr><tr><td>Colon cancer</td><td class=n>368 / 390</td><td class=n>368 / 390</td><td class=n>13</td><td class='ok'>exact match</td><td></td></tr><tr><td>Prostate cancer</td><td class=n>322 / 360</td><td class=n>322 / 360</td><td class=n>12</td><td class='ok'>exact match</td><td></td></tr><tr><td>Potentially mis-keyed diagnosis codes</td><td class=n>421 / 522</td><td class=n>421 / 522</td><td class=n>14</td><td class='ok'>exact match</td><td></td></tr><tr><td>TOTAL (8 groups)</td><td class=n>4081 / 4543</td><td class=n>4,081 / 4,543</td><td class=n>26</td><td class='ok'>exact match</td><td></td></tr><tr><td>ALL GROUPS vs &#x27;approximately 70 percent&#x27;</td><td class=n> / </td><td class=n>4,574 / 6,374</td><td class=n>26</td><td class='ok'>71.8% - inside the 65-75% band</td><td></td></tr></tbody></table></div>
+<h3>Filter (b): payment years all ≤ 2019</h3>
+<div class=scroll><table><thead><tr><th>Group</th><th class=n>Toolkit</th><th class=n>Ledger</th><th class=n>Reports</th><th>Result</th><th>Cause</th></tr></thead><tbody><tr><td>Acute stroke</td><td class=n>908 / 945</td><td class=n>1,264 / 1,305</td><td class=n>38</td><td class='warn'>mismatch</td><td>Filter (b) admits 12 reports issued after the toolkit&#x27;s &#x27;as of November 2023&#x27; date (2024-02-16 to 2026-03-31) whose payment years are all &lt;= 2019. The toolkit cannot contain them. Restricting the same rows to reports issued by 2023-11-30 gives the toolkit&#x27;s figure exactly (column cause_test). Not an enumeration gap: every report issued by 2023-11-30 is already in filter (a), which matches exactly.<br><span class=sub>908/945 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Acute heart attack</td><td class=n>751 / 791</td><td class=n>1,098 / 1,151</td><td class=n>37</td><td class='warn'>mismatch</td><td>Same cause as acute stroke: 12 reports issued after November 2023 with payment years &lt;= 2019 (see cause_test).<br><span class=sub>751/791 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Embolism</td><td class=n>593 / 754</td><td class=n>901 / 1,114</td><td class=n>37</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>593/754 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Lung cancer</td><td class=n>345 / 391</td><td class=n>683 / 762</td><td class=n>25</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>345/391 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Breast cancer</td><td class=n>373 / 390</td><td class=n>719 / 750</td><td class=n>25</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>373/390 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Colon cancer</td><td class=n>368 / 390</td><td class=n>720 / 750</td><td class=n>25</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>368/390 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Prostate cancer</td><td class=n>322 / 360</td><td class=n>639 / 720</td><td class=n>24</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>322/360 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>Potentially mis-keyed diagnosis codes</td><td class=n>421 / 522</td><td class=n>448 / 559</td><td class=n>15</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test).<br><span class=sub>421/522 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>TOTAL (8 groups)</td><td class=n>4081 / 4543</td><td class=n>6,472 / 7,111</td><td class=n>38</td><td class='warn'>mismatch</td><td>Same cause: 12 reports issued after November 2023 (see cause_test). Note also that the toolkit&#x27;s footnote 2 says its audits span payment years 2013-2019, but the reports issued by 2023-11-30 cover payment years 2013-2018 only; no issued report with a 2019 payment year predates the toolkit.<br><span class=sub>4081/4543 from reports issued by 2023-11-30; equals the toolkit</span></td></tr><tr><td>ALL GROUPS vs &#x27;approximately 70 percent&#x27;</td><td class=n> / </td><td class=n>7,265 / 9,522</td><td class=n>38</td><td class='warn'>76.3% - outside the 65-75% band</td><td>76.3% is outside the 65-75% band because filter (b) adds the 12 post-November-2023 reports, whose pooled rate is 2,691 of 3,148 (85.5%), higher than the earlier reports&#x27; 4,574 of 6,374 (71.8%). Under filter (a) the figure is 71.8%, inside the band.</td></tr></tbody></table></div>
+<p>The toolkit's footnote 2 says its audits span payment years 2013–2019. The reports issued by 2023-11-30 cover 2013–2018 only.
+That difference is reported, not resolved. No later revision of the toolkit was found in OIG's listing (checked 2026-12-22).</p>
+
+<h2>6. Recommendation status</h2>
+<p>Read from each report's own page on 2026-12-22 ("Recommendation Details": e.g. "Open Unimplemented"), as a count of recommendations per status.
+A status is not evidence that money was or was not recovered. 0 reports show no status.</p>
+
+</main>
+<footer>Built 2026-12-22 from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<code>python -I -B -X utf8 tools/check.py</code> in the <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
+
+</body></html>

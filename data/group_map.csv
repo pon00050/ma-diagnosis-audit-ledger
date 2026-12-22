@@ -1,0 +1,36 @@
+group_as_written,normalized_group,toolkit_group,basis
+Acute Heart Attack,Acute heart attack,Acute heart attack,toolkit 'Acute heart attack'; reports write 'acute myocardial infarction' for the same HCC (e.g. A-07-20-01198 p.10)
+Acute heart attack,Acute heart attack,Acute heart attack,toolkit 'Acute heart attack'; reports write 'acute myocardial infarction' for the same HCC (e.g. A-07-20-01198 p.10)
+Acute myocardial infarction,Acute heart attack,Acute heart attack,toolkit 'Acute heart attack'; reports write 'acute myocardial infarction' for the same HCC (e.g. A-07-20-01198 p.10)
+Acute Stroke,Acute stroke,Acute stroke,same name in the toolkit figure
+Acute stroke,Acute stroke,Acute stroke,same name in the toolkit figure
+Acute stroke / acute heart attack combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Acute Stroke / Acute Heart Attack Combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Acute stroke /acute heart attack combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Acute Stroke/ Acute Heart Attack Combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Acute stroke/acute heart attack combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Acute Stroke/Acute Heart Attack Combination,Acute stroke/acute heart attack combination,,"not a toolkit group: enrollee-years with both diagnoses (e.g. A-07-19-01188 table); the toolkit does not say where, or whether, it counts them"
+Breast cancer,Breast cancer,Breast cancer,same name in the toolkit figure
+Breast Cancer,Breast cancer,Breast cancer,same name in the toolkit figure
+Colon cancer,Colon cancer,Colon cancer,same name in the toolkit figure
+Colon Cancer,Colon cancer,Colon cancer,same name in the toolkit figure
+Embolism,Embolism,Embolism,same name in the toolkit figure
+Lung Cancer,Lung cancer,Lung cancer,same name in the toolkit figure
+Lung cancer,Lung cancer,Lung cancer,same name in the toolkit figure
+Major depressive disorder,Major depressive disorder,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Major Depressive Disorder,Major depressive disorder,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Ovarian cancer,Ovarian cancer,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Potentially mis- keyed diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially Mis-keyed Diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially mis-keyed diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially Mis-Keyed Diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially Miskeyed Diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Potentially miskeyed diagnoses,Potentially mis-keyed diagnosis codes,Potentially mis-keyed diagnosis codes,toolkit 'Potentially mis-keyed diagnosis codes'
+Pressure Ulcer,Pressure ulcer,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Pressure ulcer,Pressure ulcer,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Prostate cancer,Prostate cancer,Prostate cancer,same name in the toolkit figure
+Prostate Cancer,Prostate cancer,Prostate cancer,same name in the toolkit figure
+Sepsis,Sepsis,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Vascular claudication,Vascular claudication,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"
+Vascular Claudication,Vascular claudication,,"not in the toolkit figure (the toolkit lists only high-error groups, footnote 1)"

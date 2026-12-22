@@ -1,0 +1,20 @@
+report_no,group_as_written,sampled,unsupported,page,how_read
+A-07-17-01170,Acute stroke,52,48,4,"Report in Brief: '52 diagnoses of acute stroke ... 48 acute stroke' (judgmental selection; no results table)"
+A-07-17-01170,Major depressive disorder,166,27,4,"Report in Brief: '166 diagnoses of major depressive disorder ... 27 major depressive disorder'"
+A-07-17-01173,Acute stroke,98,96,15,"'for acute stroke for 96 of 98 sampled enrollee-years' (group figure is an image; Table 1 p.12 gives the 98)"
+A-07-17-01173,Acute heart attack,71,69,16,"'for acute heart attack for 69 of 71 sampled enrollee-years'"
+A-07-17-01173,Embolism,34,28,17,"'for embolism for 28 of 34 sampled enrollee-years'"
+A-07-17-01173,Vascular claudication,30,6,18,"'for vascular claudication for 6 of 30 sampled enrollee-years'"
+A-07-17-01173,Major depressive disorder,12,3,18,"'for major depressive disorder for 3 of 12 sampled enrollee-years'"
+A-07-17-01173,Potentially mis-keyed diagnosis codes,30,24,19,"'potentially mis-keyed diagnosis codes for 24 of 30 sampled enrollee-years'"
+A-02-22-01020,Acute stroke,30,29,46,appendix table
+A-02-22-01020,Acute myocardial infarction,30,28,46,"appendix table; pdftotext glues footnote marker 42 to the count ('2842'); 28 confirmed by the prose ('28 of 30') and by the headline (other nine groups sum to 221; 221 + 28 = 249)"
+A-02-22-01020,Embolism,30,26,46,appendix table
+A-02-22-01020,Sepsis,30,14,46,appendix table
+A-02-22-01020,Pressure Ulcer,30,11,46,appendix table
+A-02-22-01020,Lung cancer,30,24,46,appendix table
+A-02-22-01020,Breast cancer,30,30,46,appendix table
+A-02-22-01020,Colon cancer,30,29,46,appendix table
+A-02-22-01020,Prostate cancer,30,29,46,appendix table
+A-02-22-01020,Ovarian cancer,30,29,46,appendix table
+A-02-23-01020,Acute stroke,100,97,8,"national audit: the whole sample is one high-risk group (acute stroke); strata are by payment amount, not group"

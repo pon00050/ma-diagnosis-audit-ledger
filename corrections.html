@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corrections</title><meta name="description" content="Corrections to the Medicare Advantage diagnosis-audit ledger, with dates and causes.">
+<link rel="canonical" href="https://pon00050.github.io/ma-diagnosis-audit-ledger/corrections.html">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5c5b57;--line:#dedbd2;--accent:#1f5f8b;--tint:#f1eee6;--ok:#2e6b3a;--warn:#8a4b0f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a9a79f;--line:#3a3935;--accent:#7fb6de;--tint:#22211f;--ok:#8fcf9b;--warn:#e3a66a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font:14px/1.4 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto}
+nav a{color:var(--accent);text-decoration:none} nav a[aria-current]{color:var(--fg);font-weight:600}
+h1{font-size:1.9rem;line-height:1.2;margin:.6em 0 .2em} h2{font-size:1.3rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+p,li{max-width:72ch} a{color:var(--accent)}
+.sub{color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stat{background:var(--tint);border:1px solid var(--line);padding:12px 14px}
+.stat b{display:block;font:600 1.5rem/1.2 system-ui,sans-serif} .stat span{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
+.box{border-left:4px solid var(--accent);background:var(--tint);padding:10px 14px;margin:16px 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font:13.5px/1.4 system-ui,sans-serif}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--tint);position:sticky;top:0;cursor:pointer;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--ok);font-weight:600} .warn{color:var(--warn);font-weight:600}
+details{margin:2px 0} summary{cursor:pointer;color:var(--accent)}
+.q{color:var(--muted);font-style:italic}
+code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font:13px/1.5 system-ui,sans-serif;border-top:1px solid var(--line)}
+</style>
+<script data-goatcounter="https://pon00050.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head><body>
+<nav aria-label="Site"><a href="index.html">Ledger</a><a href="method.html">Method</a><a href="corrections.html" aria-current="page">Corrections</a><a href="about.html">About & disclosure</a><a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">Data &amp; code</a></nav>
+<main>
+
+<h1>Corrections</h1>
+<p>Any error found after publication is listed here, with the date, the old and new values, and the cause. Report one by opening an
+issue at <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/issues">github.com/pon00050/ma-diagnosis-audit-ledger/issues</a>.</p>
+<h2>Since publication</h2>
+<p>None.</p>
+<h2>Found and fixed before publication (2026-12-22)</h2>
+<ul>
+<li><b>A group name carried footnote text.</b> In WellCare (A-04-19-07084) a footnote prints between table rows, and the parser read it
+into the next group's name. <code>check.py</code> failed on the unmapped name. Before the fix, the toolkit reconciliation was short by
+exactly that row (39 of 50 mis-keyed codes). The parser was fixed and the filter was left as it was. After the fix, all 8 groups match exactly.</li>
+<li><b>Payment years read from the wrong sentence.</b> The first rule matched "payment years 2018 and forward" in the extrapolation-rule text,
+which gave 2018 for audits of earlier years. It now reads the audit-period sentence. Filter (b) depends on this field.</li>
+<li><b>Refund figures taken from plans' comment letters.</b> The first rule searched sentence by sentence. OIG's recommendation
+lists have no full stops, so the rule skipped them and matched a later figure in the plan's appended letter (e.g. Blue Care Network, UPMC).
+For five reports it found nothing. The rule now searches OIG's own page text, and every refund comes from OIG's summary or brief page.</li>
+<li><b>A footnote marker glued to a count.</b> In Coventry (A-02-22-01020) the text extract reads "2842" for "28" with footnote 42. The row
+was read by hand: the prose says 28 of 30, and the headline confirms it.</li>
+<li><b>The pre-registered null control failed as specified</b> (see <a href="method.html">method</a>, §1). It is kept as failed.</li>
+</ul>
+
+</main>
+<footer>Built 2026-12-22 from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<code>python -I -B -X utf8 tools/check.py</code> in the <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
+
+</body></html>

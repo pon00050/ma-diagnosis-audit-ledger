@@ -1,0 +1,11 @@
+filter,toolkit_group,cause
+b,Acute stroke,"Filter (b) admits 12 reports issued after the toolkit's 'as of November 2023' date (2024-02-16 to 2026-03-31) whose payment years are all <= 2019. The toolkit cannot contain them. Restricting the same rows to reports issued by 2023-11-30 gives the toolkit's figure exactly (column cause_test). Not an enumeration gap: every report issued by 2023-11-30 is already in filter (a), which matches exactly."
+b,Acute heart attack,"Same cause as acute stroke: 12 reports issued after November 2023 with payment years <= 2019 (see cause_test)."
+b,Embolism,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,Lung cancer,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,Breast cancer,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,Colon cancer,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,Prostate cancer,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,Potentially mis-keyed diagnosis codes,"Same cause: 12 reports issued after November 2023 (see cause_test)."
+b,TOTAL,"Same cause: 12 reports issued after November 2023 (see cause_test). Note also that the toolkit's footnote 2 says its audits span payment years 2013-2019, but the reports issued by 2023-11-30 cover payment years 2013-2018 only; no issued report with a 2019 payment year predates the toolkit."
+b,ALL,"76.3% is outside the 65-75% band because filter (b) adds the 12 post-November-2023 reports, whose pooled rate is 2,691 of 3,148 (85.5%), higher than the earlier reports' 4,574 of 6,374 (71.8%). Under filter (a) the figure is 71.8%, inside the band."

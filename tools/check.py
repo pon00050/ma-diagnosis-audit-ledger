@@ -203,7 +203,9 @@ def release_files():
     skip = {"cache", ".git", "__pycache__"}          # cache/ is the crawl cache: regenerable, not published
     private = {"PLAN.md", "REVIEW.md"}                # the build plan stays local (.gitignore)
     out = []
-    for p in sorted(ROOT.rglob("*")):
+    # sort by the POSIX path string: Path objects sort case-insensitively on Windows and case-sensitively on Linux,
+    # which would reorder SHA256SUMS between a local build and the CI build
+    for p in sorted(ROOT.rglob("*"), key=lambda q: q.relative_to(ROOT).as_posix()):
         rel = p.relative_to(ROOT)
         if p.is_file() and not (set(rel.parts) & skip) and rel.as_posix() != "SHA256SUMS" and rel.as_posix() not in private:
             out.append(rel.as_posix())

@@ -22,7 +22,7 @@ Site: https://pon00050.github.io/ma-diagnosis-audit-ledger/
    matches it in every group and in total; across all groups in those reports the rate is 71.8%.
 4. Per-audit rates run from 34% to 100%. **They are not comparable across plans**, because each audit tested a
    different mix of groups.
-5. Money is quoted exactly as each report states it, with the page, and is **never added up**. On 2026-12-22, OIG's
+5. Money is quoted exactly as each report states it, with the page, and is **never added up**. On 2026-12-28, OIG's
    report pages showed every recommendation still "Open" for 41 of the 42 audits.
 <!-- answer:end -->
 

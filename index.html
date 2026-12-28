@@ -64,7 +64,7 @@ code{font-size:.9em} footer{max-width:1100px;margin:0 auto;padding:16px;color:va
 <div id=stale class=box role=status hidden style="border-left-color:var(--warn);max-width:1100px;margin:12px auto"></div>
 <script>
 (function(){ // the page is static: if the weekly check has stopped, say so instead of looking current
-  var c="2026-12-22", d=(Date.now()-Date.parse(c+"T00:00:00Z"))/864e5, el=document.getElementById("stale");
+  var c="2026-12-28", d=(Date.now()-Date.parse(c+"T00:00:00Z"))/864e5, el=document.getElementById("stale");
   if (d>21) { el.textContent="Not re-checked against OIG's sources since "+c+" ("+Math.floor(d)+" days ago). The weekly check may have stopped; recommendation statuses and new reports may be out of date."; el.hidden=false; }
 })();
 </script>
@@ -100,7 +100,7 @@ The second filter fixed in advance, payment years 2019 or earlier (filter b), <b
 <div class=stat><b>42</b><span>OIG audits in scope, issued 2019-04-30 to 2026-09-23 (41 single-plan, 1 national)</span></div>
 <div class=stat><b>7,895 of 10,319</b><span>sampled enrollee-years (or enrollees) whose high-risk codes the medical records did not support. Pooled; not an MA-wide error rate</span></div>
 <div class=stat><b>34%–100%</b><span>range of the per-audit unsupported rates (median 76%). Not comparable across plans: each audit tested a different mix of groups</span></div>
-<div class=stat><b>41 of 42</b><span>audits whose recommendations all still show "Open" on OIG's report pages (checked 2026-12-22; 1 all closed).
+<div class=stat><b>41 of 42</b><span>audits whose recommendations all still show "Open" on OIG's report pages (checked 2026-12-28; 1 all closed).
 "Open" does not mean money was not recovered: CMS decides any overpayment through its own audit and appeal process (<a href="#next">why</a>)</span></div>
 </div>
 
@@ -986,7 +986,7 @@ language model. <i>Status:</i> done for acute stroke; other groups not started.<
 (42 CFR 422.311, cited in 37 of the 42 reports). The 2023 rule allowing CMS to extrapolate audit findings was vacated by a federal court on
 2025-09-25 (N.D. Tex.); the government's appeal (5th Cir. No. 25-11293) was pending when last checked. OIG's tracker gives an
 expected-update date for each open recommendation, now shown in each row: the latest dates run from 2026-10-14 to 2027-05-10
-(2 of them had already passed on 2026-12-22). Each recommendation is recorded by OIG's own ID (e.g. 24-A-07-044.01) in
+(2 of them had already passed on 2026-12-28). Each recommendation is recorded by OIG's own ID (e.g. 24-A-07-044.01) in
 <a href="https://raw.githubusercontent.com/pon00050/ma-diagnosis-audit-ledger/main/data/recommendations.csv"><code>recommendations.csv</code></a>. Every change is recorded with its date in
 <a href="https://raw.githubusercontent.com/pon00050/ma-diagnosis-audit-ledger/main/data/recommendation_history.csv"><code>recommendation_history.csv</code></a>, and every weekly check in
 <a href="https://raw.githubusercontent.com/pon00050/ma-diagnosis-audit-ledger/main/data/check_log.csv"><code>check_log.csv</code></a>. Closed recommendations carry OIG's closing date. The record starts at a
@@ -1014,7 +1014,7 @@ and years than OIG's audits.</li>
 <p class=sub>Suggestions are welcome as <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger/issues">issues</a>.</p>
 
 </main>
-<footer>Last checked against OIG's sources 2026-12-22; re-checked weekly by an automated job. Built from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
+<footer>Last checked against OIG's sources 2026-12-28; re-checked weekly by an automated job. Built from OIG's public reports. Every figure links to the PDF page it came from. Check it yourself:
 <code>python -I -B -X utf8 tools/check.py</code> in the <a href="https://github.com/pon00050/ma-diagnosis-audit-ledger">repository</a>. Not affiliated with HHS-OIG, CMS or any plan.</footer>
 
 <script>
